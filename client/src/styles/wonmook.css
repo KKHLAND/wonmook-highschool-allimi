@@ -302,7 +302,7 @@ button, input, select, textarea { font-family: inherit; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transform: scale(1.06);
+  object-position: center 60%;
 }
 .hero::before {
   content: "";
@@ -310,8 +310,8 @@ button, input, select, textarea { font-family: inherit; }
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(180deg, rgba(6, 24, 18, 0.72) 0%, rgba(6, 24, 18, 0.52) 45%, rgba(6, 24, 18, 0.94) 100%),
-    radial-gradient(75% 65% at 15% 85%, rgba(11, 42, 32, 0.88), transparent 72%);
+    linear-gradient(180deg, rgba(6, 24, 18, 0.54) 0%, rgba(6, 24, 18, 0.32) 44%, rgba(6, 24, 18, 0.56) 78%, rgba(6, 24, 18, 0.82) 100%),
+    linear-gradient(90deg, rgba(6, 24, 18, 0.5) 0%, rgba(6, 24, 18, 0.16) 58%, rgba(6, 24, 18, 0.06) 100%);
 }
 .hero-inner {
   padding-block: clamp(42px, 6vw, 76px) clamp(28px, 4vw, 44px);
@@ -336,6 +336,7 @@ button, input, select, textarea { font-family: inherit; }
   font-size: var(--step-4);
   margin-top: 0.85rem;
   line-height: 1.2;
+  text-shadow: 0 2px 18px rgba(6, 24, 18, 0.55);
 }
 .hero h1 em {
   font-style: normal;

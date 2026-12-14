@@ -10,10 +10,10 @@ interface Props {
 }
 
 const SLIDES = [
-  { src: '/img/hero-building.jpg', cap: '푸른 숲과 함께하는 원묵고등학교 전경' },
-  { src: '/img/hero-garden-parasol.jpg', cap: '초록 그늘과 쉼이 있는 원묵 정원' },
-  { src: '/img/hyanghak-study.jpg', cap: '향학당 자기주도학습 공간' },
-  { src: '/img/reading.jpg', cap: '도서관 모둠 독서' },
+  { src: '/img/hero-building.jpg', cap: '푸른 숲과 함께하는 원묵고등학교 전경', pos: 'center 68%' },
+  { src: '/img/hero-garden-parasol.jpg', cap: '초록 그늘과 쉼이 있는 원묵 정원', pos: 'center 62%' },
+  { src: '/img/hyanghak-study.jpg', cap: '향학당 자기주도학습 공간', pos: 'center 56%' },
+  { src: '/img/reading.jpg', cap: '도서관 모둠 독서', pos: 'center 52%' },
 ];
 
 const QUICK_PROMPTS = [
@@ -55,7 +55,7 @@ export function HeroBanner({
         <div className="hero-slides">
           {SLIDES.map((s, idx) => (
             <div key={s.src} className={`hero-slide${idx === slideIdx ? ' on' : ''}`}>
-              <img src={s.src} alt={s.cap} />
+              <img src={s.src} alt={s.cap} style={{ objectPosition: s.pos }} />
             </div>
           ))}
         </div>
