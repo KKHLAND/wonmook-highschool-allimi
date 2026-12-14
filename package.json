@@ -7,24 +7,44 @@
   "engines": {
     "node": ">=20.0.0"
   },
-  "workspaces": [
-    "mcp-server",
-    "server",
-    "client"
-  ],
   "scripts": {
-    "build:mcp": "npm --workspace=mcp-server run build",
-    "build:server": "npm --workspace=server run build",
-    "build:client": "npm --workspace=client run build",
+    "build:mcp": "tsc -p mcp-server/tsconfig.json",
+    "build:server": "tsc -p server/tsconfig.json",
+    "build:client": "tsc -p client/tsconfig.json && vite build --config client/vite.config.ts",
     "build": "npm run build:mcp && npm run build:server && npm run build:client",
-    "dev:server": "npm --workspace=server run dev",
-    "dev:client": "npm --workspace=client run dev",
+    "dev:server": "tsx watch server/src/index.ts",
+    "dev:client": "vite --config client/vite.config.ts",
     "dev": "concurrently -n API,WEB -c green,yellow \"npm run dev:server\" \"npm run dev:client\"",
     "start": "node server/dist/index.js",
-    "sync": "npm --workspace=mcp-server run sync:dist",
+    "sync": "node mcp-server/dist/cli/sync.js",
     "verify:mcp": "node mcp-server/dist/cli/verify.js"
   },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "adm-zip": "^0.5.16",
+    "cfb": "^1.2.2",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "lucide-react": "^0.475.0",
+    "marked": "^15.0.7",
+    "pdfjs-dist": "^5.4.54",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "xlsx": "^0.18.5",
+    "zod": "^3.25.76"
+  },
   "devDependencies": {
-    "concurrently": "^9.1.2"
+    "@types/adm-zip": "^0.5.7",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.2.0"
   }
 }
