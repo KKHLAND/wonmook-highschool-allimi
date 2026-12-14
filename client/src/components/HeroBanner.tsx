@@ -10,8 +10,8 @@ interface Props {
 }
 
 const SLIDES = [
-  { src: '/img/hero-students.jpg', cap: '원묵의 하루, 소나무 정원에서' },
-  { src: '/img/garden-1.jpg', cap: '교목 소나무가 자라는 원묵 정원 산책로' },
+  { src: '/img/hero-building.jpg', cap: '푸른 숲과 함께하는 원묵고등학교 전경' },
+  { src: '/img/hero-garden-parasol.jpg', cap: '초록 그늘과 쉼이 있는 원묵 정원' },
   { src: '/img/hyanghak-study.jpg', cap: '향학당 자기주도학습 공간' },
   { src: '/img/reading.jpg', cap: '도서관 모둠 독서' },
 ];
