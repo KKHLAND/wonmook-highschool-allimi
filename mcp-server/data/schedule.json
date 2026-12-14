@@ -1,0 +1,4786 @@
+{
+  "syncedAt": "2026-12-13T09:30:19.229Z",
+  "fromYmd": "20240301",
+  "toYmd": "20270228",
+  "events": [
+    {
+      "date": "20250301",
+      "dateFormatted": "2025-03-01",
+      "eventName": "3·1절",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250303",
+      "dateFormatted": "2025-03-03",
+      "eventName": "대체공휴일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250304",
+      "dateFormatted": "2025-03-04",
+      "eventName": "입학식",
+      "eventContent": "입학식",
+      "gradeTargets": [
+        "1학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250304",
+      "dateFormatted": "2025-03-04",
+      "eventName": "개학식",
+      "eventContent": "개학식",
+      "gradeTargets": [
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250308",
+      "dateFormatted": "2025-03-08",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250315",
+      "dateFormatted": "2025-03-15",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250322",
+      "dateFormatted": "2025-03-22",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250326",
+      "dateFormatted": "2025-03-26",
+      "eventName": "학력평가(1,2,3)",
+      "eventContent": "학력평가(1,2,3)",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250329",
+      "dateFormatted": "2025-03-29",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250405",
+      "dateFormatted": "2025-04-05",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250412",
+      "dateFormatted": "2025-04-12",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250419",
+      "dateFormatted": "2025-04-19",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250423",
+      "dateFormatted": "2025-04-23",
+      "eventName": "중간고사",
+      "eventContent": "중간고사(1,2,3)",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250424",
+      "dateFormatted": "2025-04-24",
+      "eventName": "중간고사",
+      "eventContent": "중간고사(1,2,3)",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250425",
+      "dateFormatted": "2025-04-25",
+      "eventName": "중간고사",
+      "eventContent": "중간고사(1,2,3)",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250426",
+      "dateFormatted": "2025-04-26",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250428",
+      "dateFormatted": "2025-04-28",
+      "eventName": "중간고사",
+      "eventContent": "중간고사(1,2,3)",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250429",
+      "dateFormatted": "2025-04-29",
+      "eventName": "중간고사",
+      "eventContent": "중간고사(1,2,3)",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250501",
+      "dateFormatted": "2025-05-01",
+      "eventName": "재량휴업일",
+      "eventContent": "재량휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250503",
+      "dateFormatted": "2025-05-03",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250505",
+      "dateFormatted": "2025-05-05",
+      "eventName": "어린이날",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250506",
+      "dateFormatted": "2025-05-06",
+      "eventName": "대체공휴일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250508",
+      "dateFormatted": "2025-05-08",
+      "eventName": "학력평가(3)",
+      "eventContent": "학력평가(3)",
+      "gradeTargets": [
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250510",
+      "dateFormatted": "2025-05-10",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250516",
+      "dateFormatted": "2025-05-16",
+      "eventName": "문화체험",
+      "eventContent": "문화체험(3)",
+      "gradeTargets": [
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250516",
+      "dateFormatted": "2025-05-16",
+      "eventName": "체육한마당",
+      "eventContent": "체육한마당(1,2)",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250517",
+      "dateFormatted": "2025-05-17",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250524",
+      "dateFormatted": "2025-05-24",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250531",
+      "dateFormatted": "2025-05-31",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250603",
+      "dateFormatted": "2025-06-03",
+      "eventName": "대통령선거일",
+      "eventContent": "임시공휴일(대통령선거일)",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250604",
+      "dateFormatted": "2025-06-04",
+      "eventName": "학력평가(1,2,3)",
+      "eventContent": "학력평가(1,2,3)",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250606",
+      "dateFormatted": "2025-06-06",
+      "eventName": "현충일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250607",
+      "dateFormatted": "2025-06-07",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250614",
+      "dateFormatted": "2025-06-14",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250621",
+      "dateFormatted": "2025-06-21",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250628",
+      "dateFormatted": "2025-06-28",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250701",
+      "dateFormatted": "2025-07-01",
+      "eventName": "기말고사",
+      "eventContent": "기말고사(1,2,3)",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250702",
+      "dateFormatted": "2025-07-02",
+      "eventName": "기말고사",
+      "eventContent": "기말고사(1,2,3)",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250703",
+      "dateFormatted": "2025-07-03",
+      "eventName": "기말고사",
+      "eventContent": "기말고사(1,2,3)",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250704",
+      "dateFormatted": "2025-07-04",
+      "eventName": "기말고사",
+      "eventContent": "기말고사(1,2,3)",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250705",
+      "dateFormatted": "2025-07-05",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250707",
+      "dateFormatted": "2025-07-07",
+      "eventName": "기말고사",
+      "eventContent": "기말고사(1,2,3)",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250710",
+      "dateFormatted": "2025-07-10",
+      "eventName": "학력평가(3)",
+      "eventContent": "학력평가(3)",
+      "gradeTargets": [
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250712",
+      "dateFormatted": "2025-07-12",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250719",
+      "dateFormatted": "2025-07-19",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250721",
+      "dateFormatted": "2025-07-21",
+      "eventName": "방학식",
+      "eventContent": "방학식",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250722",
+      "dateFormatted": "2025-07-22",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250723",
+      "dateFormatted": "2025-07-23",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250724",
+      "dateFormatted": "2025-07-24",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250725",
+      "dateFormatted": "2025-07-25",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250726",
+      "dateFormatted": "2025-07-26",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250726",
+      "dateFormatted": "2025-07-26",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250727",
+      "dateFormatted": "2025-07-27",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250728",
+      "dateFormatted": "2025-07-28",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250729",
+      "dateFormatted": "2025-07-29",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250730",
+      "dateFormatted": "2025-07-30",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250731",
+      "dateFormatted": "2025-07-31",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250801",
+      "dateFormatted": "2025-08-01",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250802",
+      "dateFormatted": "2025-08-02",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250802",
+      "dateFormatted": "2025-08-02",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250803",
+      "dateFormatted": "2025-08-03",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250804",
+      "dateFormatted": "2025-08-04",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250805",
+      "dateFormatted": "2025-08-05",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250806",
+      "dateFormatted": "2025-08-06",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250807",
+      "dateFormatted": "2025-08-07",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250808",
+      "dateFormatted": "2025-08-08",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250809",
+      "dateFormatted": "2025-08-09",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250809",
+      "dateFormatted": "2025-08-09",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250810",
+      "dateFormatted": "2025-08-10",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250811",
+      "dateFormatted": "2025-08-11",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250812",
+      "dateFormatted": "2025-08-12",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250813",
+      "dateFormatted": "2025-08-13",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250814",
+      "dateFormatted": "2025-08-14",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250815",
+      "dateFormatted": "2025-08-15",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250815",
+      "dateFormatted": "2025-08-15",
+      "eventName": "광복절",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250816",
+      "dateFormatted": "2025-08-16",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250816",
+      "dateFormatted": "2025-08-16",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250817",
+      "dateFormatted": "2025-08-17",
+      "eventName": "여름방학",
+      "eventContent": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250818",
+      "dateFormatted": "2025-08-18",
+      "eventName": "개학식",
+      "eventContent": "개학식",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250823",
+      "dateFormatted": "2025-08-23",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250830",
+      "dateFormatted": "2025-08-30",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250903",
+      "dateFormatted": "2025-09-03",
+      "eventName": "학력평가(1,2,3)",
+      "eventContent": "학력평가(1,2,3)",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250906",
+      "dateFormatted": "2025-09-06",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250913",
+      "dateFormatted": "2025-09-13",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250920",
+      "dateFormatted": "2025-09-20",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20250927",
+      "dateFormatted": "2025-09-27",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251003",
+      "dateFormatted": "2025-10-03",
+      "eventName": "개천절",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251004",
+      "dateFormatted": "2025-10-04",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251005",
+      "dateFormatted": "2025-10-05",
+      "eventName": "추석",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251006",
+      "dateFormatted": "2025-10-06",
+      "eventName": "추석",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251007",
+      "dateFormatted": "2025-10-07",
+      "eventName": "추석",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251008",
+      "dateFormatted": "2025-10-08",
+      "eventName": "대체공휴일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251009",
+      "dateFormatted": "2025-10-09",
+      "eventName": "한글날",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251010",
+      "dateFormatted": "2025-10-10",
+      "eventName": "재량휴업일",
+      "eventContent": "재량휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251011",
+      "dateFormatted": "2025-10-11",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251014",
+      "dateFormatted": "2025-10-14",
+      "eventName": "학력평가",
+      "eventContent": "학력평가(1,2,3)",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251016",
+      "dateFormatted": "2025-10-16",
+      "eventName": "중간고사",
+      "eventContent": "중간고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251017",
+      "dateFormatted": "2025-10-17",
+      "eventName": "중간고사",
+      "eventContent": "중간고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251018",
+      "dateFormatted": "2025-10-18",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251020",
+      "dateFormatted": "2025-10-20",
+      "eventName": "중간고사",
+      "eventContent": "중간고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251021",
+      "dateFormatted": "2025-10-21",
+      "eventName": "중간고사",
+      "eventContent": "중간고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251022",
+      "dateFormatted": "2025-10-22",
+      "eventName": "중간고사",
+      "eventContent": "중간고사(3)",
+      "gradeTargets": [
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251025",
+      "dateFormatted": "2025-10-25",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251101",
+      "dateFormatted": "2025-11-01",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251105",
+      "dateFormatted": "2025-11-05",
+      "eventName": "수련교육활동",
+      "eventContent": "수련교육활동(1,2)",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251106",
+      "dateFormatted": "2025-11-06",
+      "eventName": "수련교육활동",
+      "eventContent": "수련교육활동(1,2)",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251107",
+      "dateFormatted": "2025-11-07",
+      "eventName": "수련교육활동",
+      "eventContent": "수련교육활동(1,2)",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251108",
+      "dateFormatted": "2025-11-08",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251113",
+      "dateFormatted": "2025-11-13",
+      "eventName": "재량휴업일",
+      "eventContent": "재량휴업일(1,2)",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251113",
+      "dateFormatted": "2025-11-13",
+      "eventName": "대학수학능력시험",
+      "eventContent": "대학수학능력시험",
+      "gradeTargets": [
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251114",
+      "dateFormatted": "2025-11-14",
+      "eventName": "재량휴업일",
+      "eventContent": "재량휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251115",
+      "dateFormatted": "2025-11-15",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251122",
+      "dateFormatted": "2025-11-22",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251129",
+      "dateFormatted": "2025-11-29",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251206",
+      "dateFormatted": "2025-12-06",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251213",
+      "dateFormatted": "2025-12-13",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251215",
+      "dateFormatted": "2025-12-15",
+      "eventName": "기말고사",
+      "eventContent": "기말고사(1,2)",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251216",
+      "dateFormatted": "2025-12-16",
+      "eventName": "기말고사",
+      "eventContent": "기말고사(1,2)",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251217",
+      "dateFormatted": "2025-12-17",
+      "eventName": "기말고사",
+      "eventContent": "기말고사(1,2)",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251218",
+      "dateFormatted": "2025-12-18",
+      "eventName": "기말고사",
+      "eventContent": "기말고사(1,2)",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251220",
+      "dateFormatted": "2025-12-20",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251225",
+      "dateFormatted": "2025-12-25",
+      "eventName": "성탄절",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251227",
+      "dateFormatted": "2025-12-27",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20251231",
+      "dateFormatted": "2025-12-31",
+      "eventName": "방학식",
+      "eventContent": "방학식",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260101",
+      "dateFormatted": "2026-01-01",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260101",
+      "dateFormatted": "2026-01-01",
+      "eventName": "신정",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260102",
+      "dateFormatted": "2026-01-02",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260103",
+      "dateFormatted": "2026-01-03",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260103",
+      "dateFormatted": "2026-01-03",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260104",
+      "dateFormatted": "2026-01-04",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260105",
+      "dateFormatted": "2026-01-05",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260106",
+      "dateFormatted": "2026-01-06",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260107",
+      "dateFormatted": "2026-01-07",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260108",
+      "dateFormatted": "2026-01-08",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260109",
+      "dateFormatted": "2026-01-09",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260110",
+      "dateFormatted": "2026-01-10",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260110",
+      "dateFormatted": "2026-01-10",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260111",
+      "dateFormatted": "2026-01-11",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260112",
+      "dateFormatted": "2026-01-12",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260113",
+      "dateFormatted": "2026-01-13",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260114",
+      "dateFormatted": "2026-01-14",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260115",
+      "dateFormatted": "2026-01-15",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260116",
+      "dateFormatted": "2026-01-16",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260117",
+      "dateFormatted": "2026-01-17",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260117",
+      "dateFormatted": "2026-01-17",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260118",
+      "dateFormatted": "2026-01-18",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260119",
+      "dateFormatted": "2026-01-19",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260120",
+      "dateFormatted": "2026-01-20",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260121",
+      "dateFormatted": "2026-01-21",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260122",
+      "dateFormatted": "2026-01-22",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260123",
+      "dateFormatted": "2026-01-23",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260124",
+      "dateFormatted": "2026-01-24",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260124",
+      "dateFormatted": "2026-01-24",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260125",
+      "dateFormatted": "2026-01-25",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260126",
+      "dateFormatted": "2026-01-26",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260127",
+      "dateFormatted": "2026-01-27",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260128",
+      "dateFormatted": "2026-01-28",
+      "eventName": "겨울방학",
+      "eventContent": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260129",
+      "dateFormatted": "2026-01-29",
+      "eventName": "개학식",
+      "eventContent": "개학식",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260131",
+      "dateFormatted": "2026-01-31",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260204",
+      "dateFormatted": "2026-02-04",
+      "eventName": "졸업식",
+      "eventContent": "졸업식(3)",
+      "gradeTargets": [
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260205",
+      "dateFormatted": "2026-02-05",
+      "eventName": "종업식",
+      "eventContent": "종업식(1,2)",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260206",
+      "dateFormatted": "2026-02-06",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260207",
+      "dateFormatted": "2026-02-07",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260207",
+      "dateFormatted": "2026-02-07",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260208",
+      "dateFormatted": "2026-02-08",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260209",
+      "dateFormatted": "2026-02-09",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260210",
+      "dateFormatted": "2026-02-10",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260211",
+      "dateFormatted": "2026-02-11",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260212",
+      "dateFormatted": "2026-02-12",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260213",
+      "dateFormatted": "2026-02-13",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260214",
+      "dateFormatted": "2026-02-14",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260214",
+      "dateFormatted": "2026-02-14",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260215",
+      "dateFormatted": "2026-02-15",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260216",
+      "dateFormatted": "2026-02-16",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260216",
+      "dateFormatted": "2026-02-16",
+      "eventName": "설날",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260217",
+      "dateFormatted": "2026-02-17",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260217",
+      "dateFormatted": "2026-02-17",
+      "eventName": "설날",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260218",
+      "dateFormatted": "2026-02-18",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260218",
+      "dateFormatted": "2026-02-18",
+      "eventName": "설날",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260219",
+      "dateFormatted": "2026-02-19",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260220",
+      "dateFormatted": "2026-02-20",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260221",
+      "dateFormatted": "2026-02-21",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260221",
+      "dateFormatted": "2026-02-21",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260222",
+      "dateFormatted": "2026-02-22",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260223",
+      "dateFormatted": "2026-02-23",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260224",
+      "dateFormatted": "2026-02-24",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260225",
+      "dateFormatted": "2026-02-25",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260226",
+      "dateFormatted": "2026-02-26",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260227",
+      "dateFormatted": "2026-02-27",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260228",
+      "dateFormatted": "2026-02-28",
+      "eventName": "봄방학",
+      "eventContent": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260228",
+      "dateFormatted": "2026-02-28",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2025"
+    },
+    {
+      "date": "20260301",
+      "dateFormatted": "2026-03-01",
+      "eventName": "3·1절",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260302",
+      "dateFormatted": "2026-03-02",
+      "eventName": "대체공휴일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260303",
+      "dateFormatted": "2026-03-03",
+      "eventName": "입학식",
+      "gradeTargets": [
+        "1학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260303",
+      "dateFormatted": "2026-03-03",
+      "eventName": "개학식",
+      "gradeTargets": [
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260307",
+      "dateFormatted": "2026-03-07",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260314",
+      "dateFormatted": "2026-03-14",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260321",
+      "dateFormatted": "2026-03-21",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260324",
+      "dateFormatted": "2026-03-24",
+      "eventName": "학력평가(1,2,3)",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260328",
+      "dateFormatted": "2026-03-28",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260404",
+      "dateFormatted": "2026-04-04",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260411",
+      "dateFormatted": "2026-04-11",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260418",
+      "dateFormatted": "2026-04-18",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260424",
+      "dateFormatted": "2026-04-24",
+      "eventName": "중간고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260425",
+      "dateFormatted": "2026-04-25",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260427",
+      "dateFormatted": "2026-04-27",
+      "eventName": "중간고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260428",
+      "dateFormatted": "2026-04-28",
+      "eventName": "중간고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260429",
+      "dateFormatted": "2026-04-29",
+      "eventName": "중간고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260430",
+      "dateFormatted": "2026-04-30",
+      "eventName": "중간고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260501",
+      "dateFormatted": "2026-05-01",
+      "eventName": "노동절",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260502",
+      "dateFormatted": "2026-05-02",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260504",
+      "dateFormatted": "2026-05-04",
+      "eventName": "재량휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260505",
+      "dateFormatted": "2026-05-05",
+      "eventName": "어린이날",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260507",
+      "dateFormatted": "2026-05-07",
+      "eventName": "학력평가(3)",
+      "gradeTargets": [
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260509",
+      "dateFormatted": "2026-05-09",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260516",
+      "dateFormatted": "2026-05-16",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260523",
+      "dateFormatted": "2026-05-23",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260524",
+      "dateFormatted": "2026-05-24",
+      "eventName": "석가탄신일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260525",
+      "dateFormatted": "2026-05-25",
+      "eventName": "대체공휴일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260530",
+      "dateFormatted": "2026-05-30",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260603",
+      "dateFormatted": "2026-06-03",
+      "eventName": "지방선거일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260604",
+      "dateFormatted": "2026-06-04",
+      "eventName": "대수능모의평가",
+      "gradeTargets": [
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260604",
+      "dateFormatted": "2026-06-04",
+      "eventName": "학력평가(1,2)",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260606",
+      "dateFormatted": "2026-06-06",
+      "eventName": "현충일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260613",
+      "dateFormatted": "2026-06-13",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260620",
+      "dateFormatted": "2026-06-20",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260627",
+      "dateFormatted": "2026-06-27",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260630",
+      "dateFormatted": "2026-06-30",
+      "eventName": "기말고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260701",
+      "dateFormatted": "2026-07-01",
+      "eventName": "기말고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260702",
+      "dateFormatted": "2026-07-02",
+      "eventName": "기말고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260703",
+      "dateFormatted": "2026-07-03",
+      "eventName": "기말고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260704",
+      "dateFormatted": "2026-07-04",
+      "eventName": "기말고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260704",
+      "dateFormatted": "2026-07-04",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260706",
+      "dateFormatted": "2026-07-06",
+      "eventName": "기말고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260708",
+      "dateFormatted": "2026-07-08",
+      "eventName": "학력평가(3)",
+      "gradeTargets": [
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260711",
+      "dateFormatted": "2026-07-11",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260717",
+      "dateFormatted": "2026-07-17",
+      "eventName": "제헌절",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260718",
+      "dateFormatted": "2026-07-18",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260720",
+      "dateFormatted": "2026-07-20",
+      "eventName": "방학식",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260721",
+      "dateFormatted": "2026-07-21",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260722",
+      "dateFormatted": "2026-07-22",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260723",
+      "dateFormatted": "2026-07-23",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260724",
+      "dateFormatted": "2026-07-24",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260725",
+      "dateFormatted": "2026-07-25",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260725",
+      "dateFormatted": "2026-07-25",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260726",
+      "dateFormatted": "2026-07-26",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260727",
+      "dateFormatted": "2026-07-27",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260728",
+      "dateFormatted": "2026-07-28",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260729",
+      "dateFormatted": "2026-07-29",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260730",
+      "dateFormatted": "2026-07-30",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260731",
+      "dateFormatted": "2026-07-31",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260801",
+      "dateFormatted": "2026-08-01",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260801",
+      "dateFormatted": "2026-08-01",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260802",
+      "dateFormatted": "2026-08-02",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260803",
+      "dateFormatted": "2026-08-03",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260804",
+      "dateFormatted": "2026-08-04",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260805",
+      "dateFormatted": "2026-08-05",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260806",
+      "dateFormatted": "2026-08-06",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260807",
+      "dateFormatted": "2026-08-07",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260808",
+      "dateFormatted": "2026-08-08",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260808",
+      "dateFormatted": "2026-08-08",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260809",
+      "dateFormatted": "2026-08-09",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260810",
+      "dateFormatted": "2026-08-10",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260811",
+      "dateFormatted": "2026-08-11",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260812",
+      "dateFormatted": "2026-08-12",
+      "eventName": "여름방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260815",
+      "dateFormatted": "2026-08-15",
+      "eventName": "광복절",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260817",
+      "dateFormatted": "2026-08-17",
+      "eventName": "대체공휴일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260822",
+      "dateFormatted": "2026-08-22",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260828",
+      "dateFormatted": "2026-08-28",
+      "eventName": "학교축제",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260829",
+      "dateFormatted": "2026-08-29",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260902",
+      "dateFormatted": "2026-09-02",
+      "eventName": "대수능모의평가",
+      "gradeTargets": [
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260902",
+      "dateFormatted": "2026-09-02",
+      "eventName": "학력평가(1,2)",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260904",
+      "dateFormatted": "2026-09-04",
+      "eventName": "교육과정박람회",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260905",
+      "dateFormatted": "2026-09-05",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260912",
+      "dateFormatted": "2026-09-12",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260919",
+      "dateFormatted": "2026-09-19",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260924",
+      "dateFormatted": "2026-09-24",
+      "eventName": "추석",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260925",
+      "dateFormatted": "2026-09-25",
+      "eventName": "추석",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260926",
+      "dateFormatted": "2026-09-26",
+      "eventName": "추석",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20260926",
+      "dateFormatted": "2026-09-26",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261001",
+      "dateFormatted": "2026-10-01",
+      "eventName": "중간고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261002",
+      "dateFormatted": "2026-10-02",
+      "eventName": "중간고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261003",
+      "dateFormatted": "2026-10-03",
+      "eventName": "개천절",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261005",
+      "dateFormatted": "2026-10-05",
+      "eventName": "대체공휴일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261006",
+      "dateFormatted": "2026-10-06",
+      "eventName": "중간고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261007",
+      "dateFormatted": "2026-10-07",
+      "eventName": "중간고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261008",
+      "dateFormatted": "2026-10-08",
+      "eventName": "중간고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261009",
+      "dateFormatted": "2026-10-09",
+      "eventName": "한글날",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261010",
+      "dateFormatted": "2026-10-10",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261014",
+      "dateFormatted": "2026-10-14",
+      "eventName": "수련교육활동",
+      "gradeTargets": [
+        "1학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261014",
+      "dateFormatted": "2026-10-14",
+      "eventName": "일일형 체험활동",
+      "gradeTargets": [
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261015",
+      "dateFormatted": "2026-10-15",
+      "eventName": "수련교육활동",
+      "gradeTargets": [
+        "1학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261015",
+      "dateFormatted": "2026-10-15",
+      "eventName": "일일형 체험활동",
+      "gradeTargets": [
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261016",
+      "dateFormatted": "2026-10-16",
+      "eventName": "수련교육활동",
+      "gradeTargets": [
+        "1학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261016",
+      "dateFormatted": "2026-10-16",
+      "eventName": "일일형 체험활동",
+      "gradeTargets": [
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261017",
+      "dateFormatted": "2026-10-17",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261020",
+      "dateFormatted": "2026-10-20",
+      "eventName": "학력평가(1,2,3)",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261024",
+      "dateFormatted": "2026-10-24",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261031",
+      "dateFormatted": "2026-10-31",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261107",
+      "dateFormatted": "2026-11-07",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261114",
+      "dateFormatted": "2026-11-14",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261119",
+      "dateFormatted": "2026-11-19",
+      "eventName": "재량휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261119",
+      "dateFormatted": "2026-11-19",
+      "eventName": "대학수학능력시험",
+      "gradeTargets": [
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261120",
+      "dateFormatted": "2026-11-20",
+      "eventName": "재량휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261121",
+      "dateFormatted": "2026-11-21",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261123",
+      "dateFormatted": "2026-11-23",
+      "eventName": "3학년 기말고사",
+      "gradeTargets": [
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261124",
+      "dateFormatted": "2026-11-24",
+      "eventName": "3학년 기말고사",
+      "gradeTargets": [
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261125",
+      "dateFormatted": "2026-11-25",
+      "eventName": "3학년 기말고사",
+      "gradeTargets": [
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261126",
+      "dateFormatted": "2026-11-26",
+      "eventName": "3학년 기말고사",
+      "gradeTargets": [
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261127",
+      "dateFormatted": "2026-11-27",
+      "eventName": "3학년 기말고사",
+      "gradeTargets": [
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261128",
+      "dateFormatted": "2026-11-28",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261205",
+      "dateFormatted": "2026-12-05",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261210",
+      "dateFormatted": "2026-12-10",
+      "eventName": "기말고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261211",
+      "dateFormatted": "2026-12-11",
+      "eventName": "기말고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261212",
+      "dateFormatted": "2026-12-12",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261214",
+      "dateFormatted": "2026-12-14",
+      "eventName": "기말고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261215",
+      "dateFormatted": "2026-12-15",
+      "eventName": "기말고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261216",
+      "dateFormatted": "2026-12-16",
+      "eventName": "기말고사",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261219",
+      "dateFormatted": "2026-12-19",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261225",
+      "dateFormatted": "2026-12-25",
+      "eventName": "성탄절",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261226",
+      "dateFormatted": "2026-12-26",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261230",
+      "dateFormatted": "2026-12-30",
+      "eventName": "방학식",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20261231",
+      "dateFormatted": "2026-12-31",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270101",
+      "dateFormatted": "2027-01-01",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270101",
+      "dateFormatted": "2027-01-01",
+      "eventName": "신정",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270102",
+      "dateFormatted": "2027-01-02",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270102",
+      "dateFormatted": "2027-01-02",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270103",
+      "dateFormatted": "2027-01-03",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270104",
+      "dateFormatted": "2027-01-04",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270105",
+      "dateFormatted": "2027-01-05",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270106",
+      "dateFormatted": "2027-01-06",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270107",
+      "dateFormatted": "2027-01-07",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270108",
+      "dateFormatted": "2027-01-08",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270109",
+      "dateFormatted": "2027-01-09",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270109",
+      "dateFormatted": "2027-01-09",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270110",
+      "dateFormatted": "2027-01-10",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270111",
+      "dateFormatted": "2027-01-11",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270112",
+      "dateFormatted": "2027-01-12",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270113",
+      "dateFormatted": "2027-01-13",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270114",
+      "dateFormatted": "2027-01-14",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270115",
+      "dateFormatted": "2027-01-15",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270116",
+      "dateFormatted": "2027-01-16",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270116",
+      "dateFormatted": "2027-01-16",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270117",
+      "dateFormatted": "2027-01-17",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270118",
+      "dateFormatted": "2027-01-18",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270119",
+      "dateFormatted": "2027-01-19",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270120",
+      "dateFormatted": "2027-01-20",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270121",
+      "dateFormatted": "2027-01-21",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270122",
+      "dateFormatted": "2027-01-22",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270123",
+      "dateFormatted": "2027-01-23",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270123",
+      "dateFormatted": "2027-01-23",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270124",
+      "dateFormatted": "2027-01-24",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270125",
+      "dateFormatted": "2027-01-25",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270126",
+      "dateFormatted": "2027-01-26",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270127",
+      "dateFormatted": "2027-01-27",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270128",
+      "dateFormatted": "2027-01-28",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270129",
+      "dateFormatted": "2027-01-29",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270130",
+      "dateFormatted": "2027-01-30",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270130",
+      "dateFormatted": "2027-01-30",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270131",
+      "dateFormatted": "2027-01-31",
+      "eventName": "겨울방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270203",
+      "dateFormatted": "2027-02-03",
+      "eventName": "졸업식",
+      "gradeTargets": [
+        "3학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270204",
+      "dateFormatted": "2027-02-04",
+      "eventName": "종업식",
+      "gradeTargets": [
+        "1학년",
+        "2학년"
+      ],
+      "dayType": "해당없음",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270205",
+      "dateFormatted": "2027-02-05",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270206",
+      "dateFormatted": "2027-02-06",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270206",
+      "dateFormatted": "2027-02-06",
+      "eventName": "설날",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270206",
+      "dateFormatted": "2027-02-06",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270207",
+      "dateFormatted": "2027-02-07",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270207",
+      "dateFormatted": "2027-02-07",
+      "eventName": "설날",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270208",
+      "dateFormatted": "2027-02-08",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270208",
+      "dateFormatted": "2027-02-08",
+      "eventName": "설날",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270209",
+      "dateFormatted": "2027-02-09",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270209",
+      "dateFormatted": "2027-02-09",
+      "eventName": "대체공휴일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "공휴일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270210",
+      "dateFormatted": "2027-02-10",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270211",
+      "dateFormatted": "2027-02-11",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270212",
+      "dateFormatted": "2027-02-12",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270213",
+      "dateFormatted": "2027-02-13",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270213",
+      "dateFormatted": "2027-02-13",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270214",
+      "dateFormatted": "2027-02-14",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270215",
+      "dateFormatted": "2027-02-15",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270216",
+      "dateFormatted": "2027-02-16",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270217",
+      "dateFormatted": "2027-02-17",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270218",
+      "dateFormatted": "2027-02-18",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270219",
+      "dateFormatted": "2027-02-19",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270220",
+      "dateFormatted": "2027-02-20",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270220",
+      "dateFormatted": "2027-02-20",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270221",
+      "dateFormatted": "2027-02-21",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270222",
+      "dateFormatted": "2027-02-22",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270223",
+      "dateFormatted": "2027-02-23",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270224",
+      "dateFormatted": "2027-02-24",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270225",
+      "dateFormatted": "2027-02-25",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270226",
+      "dateFormatted": "2027-02-26",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270227",
+      "dateFormatted": "2027-02-27",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270227",
+      "dateFormatted": "2027-02-27",
+      "eventName": "토요휴업일",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    },
+    {
+      "date": "20270228",
+      "dateFormatted": "2027-02-28",
+      "eventName": "봄방학",
+      "gradeTargets": [
+        "1학년",
+        "2학년",
+        "3학년"
+      ],
+      "dayType": "휴업일",
+      "academicYear": "2026"
+    }
+  ]
+}

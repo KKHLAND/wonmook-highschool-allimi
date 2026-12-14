@@ -1,0 +1,30 @@
+{
+  "name": "wonmook-highschool-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "원묵고등학교 학교알리미 MCP 서버 연동 웹 애플리케이션 (Local + Vercel Full-Stack)",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "workspaces": [
+    "mcp-server",
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "build:mcp": "npm --workspace=mcp-server run build",
+    "build:server": "npm --workspace=server run build",
+    "build:client": "npm --workspace=client run build",
+    "build": "npm run build:mcp && npm run build:server && npm run build:client",
+    "dev:server": "npm --workspace=server run dev",
+    "dev:client": "npm --workspace=client run dev",
+    "dev": "concurrently -n API,WEB -c green,yellow \"npm run dev:server\" \"npm run dev:client\"",
+    "start": "node server/dist/index.js",
+    "sync": "npm --workspace=mcp-server run sync:dist",
+    "verify:mcp": "node mcp-server/dist/cli/verify.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

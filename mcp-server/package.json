@@ -1,0 +1,41 @@
+{
+  "name": "wonmook-highschool-mcp",
+  "version": "1.0.0",
+  "description": "MCP server providing complete Schoolinfo (학교알리미) disclosure data and extracted attachment contents for Wonmook High School (원묵고등학교).",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "wonmook-highschool-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "sync": "tsx src/cli/sync.ts",
+    "sync:dist": "node dist/cli/sync.js",
+    "verify": "tsx src/cli/verify.ts"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "schoolinfo",
+    "학교알리미",
+    "원묵고등학교"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "adm-zip": "^0.5.16",
+    "cfb": "^1.2.2",
+    "cheerio": "^1.0.0",
+    "pdfjs-dist": "^5.4.54",
+    "xlsx": "^0.18.5",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.7",
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}

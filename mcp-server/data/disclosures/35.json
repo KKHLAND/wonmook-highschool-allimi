@@ -1,0 +1,376 @@
+{
+  "item": {
+    "categoryId": "2",
+    "categoryName": "교육여건",
+    "gsUrl": "/ei/pp/Pneipp_b35_s0p.do",
+    "gsHangmokCd": "35",
+    "gsHangmokNo": "15-바",
+    "gsHangmokNm": "직원 현황",
+    "gsBuryuCd": "JG240",
+    "jgBuryuCd": "JG150",
+    "jgHangmokCd": "68",
+    "jgGubun": "1"
+  },
+  "syncedAt": "2026-12-13T09:29:13.393Z",
+  "availableRounds": [
+    {
+      "value": "20262",
+      "year": "2026",
+      "chasu": "2",
+      "label": "(2차) 2026년 05월"
+    },
+    {
+      "value": "20252",
+      "year": "2025",
+      "chasu": "2",
+      "label": "(2차) 2025년 05월"
+    },
+    {
+      "value": "20242",
+      "year": "2024",
+      "chasu": "2",
+      "label": "(2차) 2024년 05월"
+    }
+  ],
+  "rounds": [
+    {
+      "roundKey": "20262",
+      "year": "2026",
+      "chasu": "2",
+      "label": "(2차) 2026년 05월",
+      "fetchedAt": "2026-12-13T09:29:19.820Z",
+      "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b35_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=35&GS_HANGMOK_NO=15-%EB%B0%94&GS_HANGMOK_NM=%EC%A7%81%EC%9B%90+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG240&JG_BURYU_CD=JG150&JG_HANGMOK_CD=68&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single",
+      "hasData": true,
+      "disclosureMeta": {},
+      "headings": [],
+      "tables": [
+        {
+          "caption": "일반직 및 교육공무직 직원 구성 현황",
+          "headers": [
+            "구 분",
+            "일반직",
+            "교육공무직(무기계약)"
+          ],
+          "headerRows": [
+            [
+              "구 분",
+              "일반직",
+              "교육공무직(무기계약)"
+            ]
+          ],
+          "rows": [
+            [
+              "남",
+              "1",
+              "1"
+            ],
+            [
+              "여",
+              "5",
+              "5"
+            ],
+            [
+              "계",
+              "6",
+              "6"
+            ]
+          ],
+          "records": [
+            {
+              "구 분": "남",
+              "일반직": "1",
+              "교육공무직(무기계약)": "1"
+            },
+            {
+              "구 분": "여",
+              "일반직": "5",
+              "교육공무직(무기계약)": "5"
+            },
+            {
+              "구 분": "계",
+              "일반직": "6",
+              "교육공무직(무기계약)": "6"
+            }
+          ]
+        },
+        {
+          "caption": "지역별 직원 1인당 학생 수 비교",
+          "headers": [
+            "구 분",
+            "직원 1인당 학생수"
+          ],
+          "headerRows": [
+            [
+              "구 분",
+              "직원 1인당 학생수"
+            ]
+          ],
+          "rows": [
+            [
+              "중랑구",
+              "48.3"
+            ],
+            [
+              "서울특별시",
+              "47.8"
+            ],
+            [
+              "전국",
+              "33.7"
+            ]
+          ],
+          "records": [
+            {
+              "구 분": "중랑구",
+              "직원 1인당 학생수": "48.3"
+            },
+            {
+              "구 분": "서울특별시",
+              "직원 1인당 학생수": "47.8"
+            },
+            {
+              "구 분": "전국",
+              "직원 1인당 학생수": "33.7"
+            }
+          ]
+        }
+      ],
+      "textSections": [
+        "15-바. 직원 현황",
+        "학교 : 원묵고등학교 |",
+        "작성자 : 김미선 |",
+        "확인자 : 김혜란",
+        "공시가이드"
+      ],
+      "footnotes": [],
+      "attachments": [],
+      "markdown": "# [15-바] 직원 현황 ((2차) 2026년 05월)\n- 분류: 교육여건\n- 항목코드: 35 (항목번호: 15-바)\n- 공시연도/차수: 2026 / (2차) 2026년 05월\n- 출처: https://www.schoolinfo.go.kr/ei/pp/Pneipp_b35_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=35&GS_HANGMOK_NO=15-%EB%B0%94&GS_HANGMOK_NM=%EC%A7%81%EC%9B%90+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG240&JG_BURYU_CD=JG150&JG_HANGMOK_CD=68&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single\n\n## 공시 표 데이터\n\n### 일반직 및 교육공무직 직원 구성 현황\n| 구 분 | 일반직 | 교육공무직(무기계약) |\n| --- | --- | --- |\n| 남 | 1 | 1 |\n| 여 | 5 | 5 |\n| 계 | 6 | 6 |\n\n### 지역별 직원 1인당 학생 수 비교\n| 구 분 | 직원 1인당 학생수 |\n| --- | --- |\n| 중랑구 | 48.3 |\n| 서울특별시 | 47.8 |\n| 전국 | 33.7 |\n\n## 본문 및 설명\n- 15-바. 직원 현황\n- 학교 : 원묵고등학교 |\n- 작성자 : 김미선 |\n- 확인자 : 김혜란\n- 공시가이드"
+    },
+    {
+      "roundKey": "20252",
+      "year": "2025",
+      "chasu": "2",
+      "label": "(2차) 2025년 05월",
+      "fetchedAt": "2026-12-13T09:29:19.887Z",
+      "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b35_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=35&GS_HANGMOK_NO=15-%EB%B0%94&GS_HANGMOK_NM=%EC%A7%81%EC%9B%90+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG240&JG_BURYU_CD=JG150&JG_HANGMOK_CD=68&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=2&POP_YN=",
+      "hasData": true,
+      "disclosureMeta": {},
+      "headings": [],
+      "tables": [
+        {
+          "caption": "일반직 및 교육공무직 직원 구성 현황",
+          "headers": [
+            "구 분",
+            "일반직",
+            "교육공무직(무기계약)"
+          ],
+          "headerRows": [
+            [
+              "구 분",
+              "일반직",
+              "교육공무직(무기계약)"
+            ]
+          ],
+          "rows": [
+            [
+              "남",
+              "1",
+              "1"
+            ],
+            [
+              "여",
+              "5",
+              "5"
+            ],
+            [
+              "계",
+              "6",
+              "6"
+            ]
+          ],
+          "records": [
+            {
+              "구 분": "남",
+              "일반직": "1",
+              "교육공무직(무기계약)": "1"
+            },
+            {
+              "구 분": "여",
+              "일반직": "5",
+              "교육공무직(무기계약)": "5"
+            },
+            {
+              "구 분": "계",
+              "일반직": "6",
+              "교육공무직(무기계약)": "6"
+            }
+          ]
+        },
+        {
+          "caption": "지역별 직원 1인당 학생 수 비교",
+          "headers": [
+            "구 분",
+            "직원 1인당 학생수"
+          ],
+          "headerRows": [
+            [
+              "구 분",
+              "직원 1인당 학생수"
+            ]
+          ],
+          "rows": [
+            [
+              "중랑구",
+              "51.4"
+            ],
+            [
+              "서울특별시",
+              "49.1"
+            ],
+            [
+              "전국",
+              "34.3"
+            ]
+          ],
+          "records": [
+            {
+              "구 분": "중랑구",
+              "직원 1인당 학생수": "51.4"
+            },
+            {
+              "구 분": "서울특별시",
+              "직원 1인당 학생수": "49.1"
+            },
+            {
+              "구 분": "전국",
+              "직원 1인당 학생수": "34.3"
+            }
+          ]
+        }
+      ],
+      "textSections": [
+        "15-바. 직원 현황",
+        "학교 : 원묵고등학교 |",
+        "작성자 : 김미선 |",
+        "확인자 : 황정현",
+        "공시가이드"
+      ],
+      "footnotes": [],
+      "attachments": [],
+      "markdown": "# [15-바] 직원 현황 ((2차) 2025년 05월)\n- 분류: 교육여건\n- 항목코드: 35 (항목번호: 15-바)\n- 공시연도/차수: 2025 / (2차) 2025년 05월\n- 출처: https://www.schoolinfo.go.kr/ei/pp/Pneipp_b35_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=35&GS_HANGMOK_NO=15-%EB%B0%94&GS_HANGMOK_NM=%EC%A7%81%EC%9B%90+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG240&JG_BURYU_CD=JG150&JG_HANGMOK_CD=68&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=2&POP_YN=\n\n## 공시 표 데이터\n\n### 일반직 및 교육공무직 직원 구성 현황\n| 구 분 | 일반직 | 교육공무직(무기계약) |\n| --- | --- | --- |\n| 남 | 1 | 1 |\n| 여 | 5 | 5 |\n| 계 | 6 | 6 |\n\n### 지역별 직원 1인당 학생 수 비교\n| 구 분 | 직원 1인당 학생수 |\n| --- | --- |\n| 중랑구 | 51.4 |\n| 서울특별시 | 49.1 |\n| 전국 | 34.3 |\n\n## 본문 및 설명\n- 15-바. 직원 현황\n- 학교 : 원묵고등학교 |\n- 작성자 : 김미선 |\n- 확인자 : 황정현\n- 공시가이드"
+    },
+    {
+      "roundKey": "20242",
+      "year": "2024",
+      "chasu": "2",
+      "label": "(2차) 2024년 05월",
+      "fetchedAt": "2026-12-13T09:29:19.950Z",
+      "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b35_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=35&GS_HANGMOK_NO=15-%EB%B0%94&GS_HANGMOK_NM=%EC%A7%81%EC%9B%90+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG240&JG_BURYU_CD=JG150&JG_HANGMOK_CD=68&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=2&POP_YN=",
+      "hasData": true,
+      "disclosureMeta": {},
+      "headings": [],
+      "tables": [
+        {
+          "caption": "일반직 및 교육공무직 직원 구성 현황",
+          "headers": [
+            "구 분",
+            "일반직",
+            "교육공무직(무기계약)"
+          ],
+          "headerRows": [
+            [
+              "구 분",
+              "일반직",
+              "교육공무직(무기계약)"
+            ]
+          ],
+          "rows": [
+            [
+              "남",
+              "1",
+              "0"
+            ],
+            [
+              "여",
+              "4",
+              "6"
+            ],
+            [
+              "계",
+              "5",
+              "6"
+            ]
+          ],
+          "records": [
+            {
+              "구 분": "남",
+              "일반직": "1",
+              "교육공무직(무기계약)": "0"
+            },
+            {
+              "구 분": "여",
+              "일반직": "4",
+              "교육공무직(무기계약)": "6"
+            },
+            {
+              "구 분": "계",
+              "일반직": "5",
+              "교육공무직(무기계약)": "6"
+            }
+          ]
+        },
+        {
+          "caption": "지역별 직원 1인당 학생 수 비교",
+          "headers": [
+            "구 분",
+            "직원 1인당 학생수"
+          ],
+          "headerRows": [
+            [
+              "구 분",
+              "직원 1인당 학생수"
+            ]
+          ],
+          "rows": [
+            [
+              "중랑구",
+              "46.6"
+            ],
+            [
+              "서울특별시",
+              "49.6"
+            ],
+            [
+              "전국",
+              "34.7"
+            ]
+          ],
+          "records": [
+            {
+              "구 분": "중랑구",
+              "직원 1인당 학생수": "46.6"
+            },
+            {
+              "구 분": "서울특별시",
+              "직원 1인당 학생수": "49.6"
+            },
+            {
+              "구 분": "전국",
+              "직원 1인당 학생수": "34.7"
+            }
+          ]
+        }
+      ],
+      "textSections": [
+        "15-바. 직원 현황",
+        "학교 : 원묵고등학교 |",
+        "작성자 : 우혜지 |",
+        "확인자 : 황정현",
+        "공시가이드"
+      ],
+      "footnotes": [],
+      "attachments": [],
+      "markdown": "# [15-바] 직원 현황 ((2차) 2024년 05월)\n- 분류: 교육여건\n- 항목코드: 35 (항목번호: 15-바)\n- 공시연도/차수: 2024 / (2차) 2024년 05월\n- 출처: https://www.schoolinfo.go.kr/ei/pp/Pneipp_b35_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=35&GS_HANGMOK_NO=15-%EB%B0%94&GS_HANGMOK_NM=%EC%A7%81%EC%9B%90+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG240&JG_BURYU_CD=JG150&JG_HANGMOK_CD=68&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=2&POP_YN=\n\n## 공시 표 데이터\n\n### 일반직 및 교육공무직 직원 구성 현황\n| 구 분 | 일반직 | 교육공무직(무기계약) |\n| --- | --- | --- |\n| 남 | 1 | 0 |\n| 여 | 4 | 6 |\n| 계 | 5 | 6 |\n\n### 지역별 직원 1인당 학생 수 비교\n| 구 분 | 직원 1인당 학생수 |\n| --- | --- |\n| 중랑구 | 46.6 |\n| 서울특별시 | 49.6 |\n| 전국 | 34.7 |\n\n## 본문 및 설명\n- 15-바. 직원 현황\n- 학교 : 원묵고등학교 |\n- 작성자 : 우혜지 |\n- 확인자 : 황정현\n- 공시가이드"
+    }
+  ]
+}

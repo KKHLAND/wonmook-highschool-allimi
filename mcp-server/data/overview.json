@@ -1,0 +1,656 @@
+{
+  "syncedAt": "2026-12-13T09:30:19.229Z",
+  "basicInfo": {
+    "schoolName": "원묵고등학교",
+    "hgCd": "B100005364",
+    "shlIdfCd": "c764ee83-d85c-4315-ac07-fd28c83d2463",
+    "sdSchulCode": "7010805",
+    "atptOfcdcScCode": "B10",
+    "establishmentType": "공립",
+    "establishmentForm": "단설",
+    "schoolCharacteristic": "일반고등학교",
+    "foundedDate": "2003년 12월 19일",
+    "phone": "02-3422-3573",
+    "fax": "02-3422-2578",
+    "adminOfficePhone": "02-3422-5700",
+    "teachersOfficePhone": "02-3422-3573",
+    "address": "서울특별시 중랑구 숙선옹주로 82",
+    "studentCountSummary": "638명 (남 341명 , 여 297명)",
+    "teacherCountSummary": "69명 (남 14명 , 여 55명)",
+    "gymSpace": "2실",
+    "educationOffice": "서울특별시교육청",
+    "homepage": "http://wonmook.sen.hs.kr",
+    "latitude": 37.6153204109,
+    "longitude": 127.0860308253,
+    "metaDescription": "학생수 : 638명, 교원수 : 69명, 설립구분 : 공립, 설립유형 : 단설, 설립일자 : 2003년 12월 19일, 대표번호 : 02-3422-3573, 팩스 : 02-3422-2578, 주소 : 서울특별시 중랑구 숙선옹주로 82, 체육집회공간 : 2실, 관할교육청 : 서울특별시교육청, 행정실 : 02-3422-5700, 교무실 : 02-3422-3573",
+    "sourceUrl": "https://www.schoolinfo.go.kr/ei/ss/Pneiss_b01_s0.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463"
+  },
+  "availableYears": [
+    "2026",
+    "2025",
+    "2024"
+  ],
+  "keyInfoCards": [
+    {
+      "title": "학생 현황",
+      "summaryText": "교원1인당 학생수: 11.6, 학급당학생수: 26.6",
+      "metrics": {
+        "교원1인당 학생수": 11.6,
+        "학급당학생수": 26.6
+      }
+    },
+    {
+      "title": "방과후학교 운영 계획 및 운영 지원현황",
+      "summaryText": "교과 > 학생수: 36, 교과 > 프로그램수: 3, 특기적성 > 학생수: 15, 특기적성 > 프로그램수: 2",
+      "metrics": {
+        "교과 > 학생수": 36,
+        "교과 > 프로그램수": 3,
+        "특기적성 > 학생수": 15,
+        "특기적성 > 프로그램수": 2
+      }
+    },
+    {
+      "title": "도서관 이용 현황(1인당)",
+      "summaryText": "장서수: 39.0, 대출자료수: 5.8",
+      "metrics": {
+        "장서수": 39,
+        "대출자료수": 5.8
+      }
+    },
+    {
+      "title": "성별학생수",
+      "summaryText": "남자: 341.0, 여자: 297.0",
+      "metrics": {
+        "남자": 341,
+        "여자": 297
+      }
+    }
+  ],
+  "nearbySchools": [
+    {
+      "name": "태릉고등학교",
+      "shlIdfCd": "3a2c088f-e9a5-4f55-b9a2-ee30112b5c2f"
+    },
+    {
+      "name": "신현고등학교",
+      "shlIdfCd": "79d10a0a-16af-40af-b056-234ff977a29d"
+    },
+    {
+      "name": "중화고등학교",
+      "shlIdfCd": "16d3756f-4e40-4b20-b5af-1cdf45c2fe4a"
+    }
+  ],
+  "catalog": [
+    {
+      "categoryId": "1",
+      "categoryName": "교육활동",
+      "gsUrl": "/ei/pp/Pneipp_b12_s0p.do",
+      "gsHangmokCd": "12",
+      "gsHangmokNo": "1-가",
+      "gsHangmokNm": "학교규칙 및 학교운영에 관한 규정",
+      "gsBuryuCd": "JG090",
+      "jgBuryuCd": "JG010",
+      "jgHangmokCd": "01",
+      "jgGubun": "2"
+    },
+    {
+      "categoryId": "1",
+      "categoryName": "교육활동",
+      "gsUrl": "/ei/pp/Pneipp_b14_s0p.do",
+      "gsHangmokCd": "14",
+      "gsHangmokNo": "2-가",
+      "gsHangmokNm": "학교교육과정 편성ㆍ운영 및 평가에 관한 사항",
+      "gsBuryuCd": "JG100",
+      "jgBuryuCd": "JG020",
+      "jgHangmokCd": "05",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "1",
+      "categoryName": "교육활동",
+      "gsUrl": "/ei/pp/Pneipp_b16_s0p.do",
+      "gsHangmokCd": "16",
+      "gsHangmokNo": "2-나",
+      "gsHangmokNm": "수업일수 및 수업시수 현황",
+      "gsBuryuCd": "JG100",
+      "jgBuryuCd": "JG020",
+      "jgHangmokCd": "08",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "1",
+      "categoryName": "교육활동",
+      "gsUrl": "/ei/pp/Pneipp_b50_s0p.do",
+      "gsHangmokCd": "50",
+      "gsHangmokNo": "2-다",
+      "gsHangmokNm": "수업공개 계획",
+      "gsBuryuCd": "JG100",
+      "jgBuryuCd": "JG020",
+      "jgHangmokCd": "82",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "1",
+      "categoryName": "교육활동",
+      "gsUrl": "/ei/pp/Pneipp_b20_s0p.do",
+      "gsHangmokCd": "20",
+      "gsHangmokNo": "2-라",
+      "gsHangmokNm": "교육운영 특색사업 계획",
+      "gsBuryuCd": "JG130",
+      "jgBuryuCd": "JG020",
+      "jgHangmokCd": "67",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "1",
+      "categoryName": "교육활동",
+      "gsUrl": "/ei/pp/Pneipp_b17_s0p.do",
+      "gsHangmokCd": "17",
+      "gsHangmokNo": "8-가",
+      "gsHangmokNm": "학교운영위원회 구성현황",
+      "gsBuryuCd": "JG120",
+      "jgBuryuCd": "JG080",
+      "jgHangmokCd": "31",
+      "jgGubun": "2"
+    },
+    {
+      "categoryId": "1",
+      "categoryName": "교육활동",
+      "gsUrl": "/ei/pp/Pneipp_b21_s0p.do",
+      "gsHangmokCd": "21",
+      "gsHangmokNo": "14-가",
+      "gsHangmokNm": "위반내용 및 조치결과",
+      "gsBuryuCd": "JG090",
+      "jgBuryuCd": "JG140",
+      "jgHangmokCd": "54",
+      "jgGubun": "2"
+    },
+    {
+      "categoryId": "1",
+      "categoryName": "교육활동",
+      "gsUrl": "/ei/pp/Pneipp_b19_s0p.do",
+      "gsHangmokCd": "19",
+      "gsHangmokNo": "15-나",
+      "gsHangmokNm": "동아리 활동 현황",
+      "gsBuryuCd": "JG130",
+      "jgBuryuCd": "JG150",
+      "jgHangmokCd": "56",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "1",
+      "categoryName": "교육활동",
+      "gsUrl": "/ei/pp/Pneipp_b73_s0p.do",
+      "gsHangmokCd": "73",
+      "gsHangmokNo": "15-라",
+      "gsHangmokNm": "방과후학교 운영 계획 및 운영ㆍ지원현황",
+      "gsBuryuCd": "JG130",
+      "jgBuryuCd": "JG150",
+      "jgHangmokCd": "59",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b24_s0p.do",
+      "gsHangmokCd": "24",
+      "gsHangmokNo": "5-가",
+      "gsHangmokNm": "학교용지 현황",
+      "gsBuryuCd": "JG140",
+      "jgBuryuCd": "JG050",
+      "jgHangmokCd": "16",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b25_s0p.do",
+      "gsHangmokCd": "25",
+      "gsHangmokNo": "5-나-1",
+      "gsHangmokNm": "교사(校舍) 현황",
+      "gsBuryuCd": "JG140",
+      "jgBuryuCd": "JG050",
+      "jgHangmokCd": "17",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b26_s0p.do",
+      "gsHangmokCd": "26",
+      "gsHangmokNo": "5-나-2",
+      "gsHangmokNm": "학생교육활동에 필요한 지원시설 현황",
+      "gsBuryuCd": "JG140",
+      "jgBuryuCd": "JG050",
+      "jgHangmokCd": "18",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b28_s0p.do",
+      "gsHangmokCd": "28",
+      "gsHangmokNo": "5-다",
+      "gsHangmokNm": "학교시설 개방에 관한 사항",
+      "gsBuryuCd": "JG140",
+      "jgBuryuCd": "JG050",
+      "jgHangmokCd": "20",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b27_s0p.do",
+      "gsHangmokCd": "27",
+      "gsHangmokNo": "5-라",
+      "gsHangmokNm": "장애인 편의시설 현황",
+      "gsBuryuCd": "JG140",
+      "jgBuryuCd": "JG050",
+      "jgHangmokCd": "21",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b30_s0p.do",
+      "gsHangmokCd": "30",
+      "gsHangmokNo": "9-가-1",
+      "gsHangmokNm": "급식 실시 현황",
+      "gsBuryuCd": "JG150",
+      "jgBuryuCd": "JG090",
+      "jgHangmokCd": "34",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b31_s0p.do",
+      "gsHangmokCd": "31",
+      "gsHangmokNo": "9-가-2",
+      "gsHangmokNm": "급식비 집행 실적",
+      "gsBuryuCd": "JG150",
+      "jgBuryuCd": "JG090",
+      "jgHangmokCd": "35",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b34_s0p.do",
+      "gsHangmokCd": "34",
+      "gsHangmokNo": "10-가",
+      "gsHangmokNm": "보건관리 현황",
+      "gsBuryuCd": "JG170",
+      "jgBuryuCd": "JG100",
+      "jgHangmokCd": "38",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b36_s0p.do",
+      "gsHangmokCd": "36",
+      "gsHangmokNo": "10-나",
+      "gsHangmokNm": "환경위생관리 현황",
+      "gsBuryuCd": "JG170",
+      "jgBuryuCd": "JG100",
+      "jgHangmokCd": "42",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b72_s0p.do",
+      "gsHangmokCd": "72",
+      "gsHangmokNo": "10-다",
+      "gsHangmokNm": "시설안전 점검 현황",
+      "gsBuryuCd": "JG170",
+      "jgBuryuCd": "JG100",
+      "jgHangmokCd": "44",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b70_s0p.do",
+      "gsHangmokCd": "70",
+      "gsHangmokNo": "10-라",
+      "gsHangmokNm": "안전교육 계획 및 실시현황",
+      "gsBuryuCd": "JG170",
+      "jgBuryuCd": "JG100",
+      "jgHangmokCd": "43",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b65_s0p.do",
+      "gsHangmokCd": "65",
+      "gsHangmokNo": "11-가-1",
+      "gsHangmokNm": "학교폭력 예방 및 대책 실시 계획",
+      "gsBuryuCd": "JG160",
+      "jgBuryuCd": "JG110",
+      "jgHangmokCd": "93",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b66_s0p.do",
+      "gsHangmokCd": "66",
+      "gsHangmokNo": "11-가-2",
+      "gsHangmokNm": "대상별 학교폭력 예방교육 실적",
+      "gsBuryuCd": "JG160",
+      "jgBuryuCd": "JG110",
+      "jgHangmokCd": "94",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b67_s0p.do",
+      "gsHangmokCd": "67",
+      "gsHangmokNo": "11-나",
+      "gsHangmokNm": "학교폭력 실태조사 결과",
+      "gsBuryuCd": "JG160",
+      "jgBuryuCd": "JG110",
+      "jgHangmokCd": "95",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b69_s0p.do",
+      "gsHangmokCd": "69",
+      "gsHangmokNo": "11-다",
+      "gsHangmokNm": "학교폭력대책심의위원회 심의 결과",
+      "gsBuryuCd": "JG160",
+      "jgBuryuCd": "JG110",
+      "jgHangmokCd": "97",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b75_s0p.do",
+      "gsHangmokCd": "75",
+      "gsHangmokNo": "11-라",
+      "gsHangmokNm": "학교의 장의 학교폭력사건 자체해결 결과",
+      "gsBuryuCd": "JG160",
+      "jgBuryuCd": "JG110",
+      "jgHangmokCd": "79",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b38_s0p.do",
+      "gsHangmokCd": "38",
+      "gsHangmokNo": "15-다",
+      "gsHangmokNm": "학교도서관 현황",
+      "gsBuryuCd": "JG180",
+      "jgBuryuCd": "JG150",
+      "jgHangmokCd": "58",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b33_s0p.do",
+      "gsHangmokCd": "33",
+      "gsHangmokNo": "15-마",
+      "gsHangmokNm": "학생·학부모 상담계획 및 실시 현황",
+      "gsBuryuCd": "JG160",
+      "jgBuryuCd": "JG150",
+      "jgHangmokCd": "61",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b35_s0p.do",
+      "gsHangmokCd": "35",
+      "gsHangmokNo": "15-바",
+      "gsHangmokNm": "직원 현황",
+      "gsBuryuCd": "JG240",
+      "jgBuryuCd": "JG150",
+      "jgHangmokCd": "68",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b59_s0p.do",
+      "gsHangmokCd": "59",
+      "gsHangmokNo": "15-차",
+      "gsHangmokNm": "학교평가지표 및 평가종합의견",
+      "gsBuryuCd": "JG300",
+      "jgBuryuCd": "JG150",
+      "jgHangmokCd": "91",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b60_s0p.do",
+      "gsHangmokCd": "60",
+      "gsHangmokNo": "15-카",
+      "gsHangmokNm": "교복 구매 유형 및 단가",
+      "gsBuryuCd": "JG290",
+      "jgBuryuCd": "JG150",
+      "jgHangmokCd": "73",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "2",
+      "categoryName": "교육여건",
+      "gsUrl": "/ei/pp/Pneipp_b46_s0p.do",
+      "gsHangmokCd": "46",
+      "gsHangmokNo": "16-가",
+      "gsHangmokNm": "자율공시",
+      "gsBuryuCd": "JG260",
+      "jgBuryuCd": "JG160",
+      "jgHangmokCd": "66",
+      "jgGubun": "2"
+    },
+    {
+      "categoryId": "3",
+      "categoryName": "학생현황",
+      "gsUrl": "/ei/pp/Pneipp_b01_s0p.do",
+      "gsHangmokCd": "01",
+      "gsHangmokNo": "3-가-1",
+      "gsHangmokNm": "학교 현황",
+      "gsBuryuCd": "JG010",
+      "jgBuryuCd": "JG030",
+      "jgHangmokCd": "62",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "3",
+      "categoryName": "학생현황",
+      "gsUrl": "/ei/pp/Pneipp_b02_s0p.do",
+      "gsHangmokCd": "02",
+      "gsHangmokNo": "3-가-2",
+      "gsHangmokNm": "성별 학생수",
+      "gsBuryuCd": "JG010",
+      "jgBuryuCd": "JG030",
+      "jgHangmokCd": "63",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "3",
+      "categoryName": "학생현황",
+      "gsUrl": "/ei/pp/Pneipp_b03_s0p.do",
+      "gsHangmokCd": "03",
+      "gsHangmokNo": "3-가-3",
+      "gsHangmokNm": "학년별·학급별 학생수",
+      "gsBuryuCd": "JG010",
+      "jgBuryuCd": "JG030",
+      "jgHangmokCd": "09",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "3",
+      "categoryName": "학생현황",
+      "gsUrl": "/ei/pp/Pneipp_b04_s0p.do",
+      "gsHangmokCd": "04",
+      "gsHangmokNo": "3-나",
+      "gsHangmokNm": "전·출입 및 학업중단 학생 수",
+      "gsBuryuCd": "JG020",
+      "jgBuryuCd": "JG030",
+      "jgHangmokCd": "10",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "3",
+      "categoryName": "학생현황",
+      "gsUrl": "/ei/pp/Pneipp_b71_s0p.do",
+      "gsHangmokCd": "71",
+      "gsHangmokNo": "13-가",
+      "gsHangmokNm": "입학전형 요강",
+      "gsBuryuCd": "JG030",
+      "jgBuryuCd": "JG130",
+      "jgHangmokCd": "57",
+      "jgGubun": "2"
+    },
+    {
+      "categoryId": "3",
+      "categoryName": "학생현황",
+      "gsUrl": "/ei/pp/Pneipp_b05_s0p.do",
+      "gsHangmokCd": "05",
+      "gsHangmokNo": "13-나",
+      "gsHangmokNm": "입학생 현황",
+      "gsBuryuCd": "JG030",
+      "jgBuryuCd": "JG130",
+      "jgHangmokCd": "51",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "3",
+      "categoryName": "학생현황",
+      "gsUrl": "/ei/pp/Pneipp_b06_s0p.do",
+      "gsHangmokCd": "06",
+      "gsHangmokNo": "13-다",
+      "gsHangmokNm": "졸업생의 진로 현황",
+      "gsBuryuCd": "JG040",
+      "jgBuryuCd": "JG130",
+      "jgHangmokCd": "52",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "3",
+      "categoryName": "학생현황",
+      "gsUrl": "/ei/pp/Pneipp_b07_s0p.do",
+      "gsHangmokCd": "07",
+      "gsHangmokNo": "15-가",
+      "gsHangmokNm": "장학금 수혜 현황",
+      "gsBuryuCd": "JG040",
+      "jgBuryuCd": "JG150",
+      "jgHangmokCd": "55",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "3",
+      "categoryName": "학생현황",
+      "gsUrl": "/ei/pp/Pneipp_b58_s0p.do",
+      "gsHangmokCd": "58",
+      "gsHangmokNo": "15-자",
+      "gsHangmokNm": "학생의 체력 증진에 관한 사항",
+      "gsBuryuCd": "JG310",
+      "jgBuryuCd": "JG150",
+      "jgHangmokCd": "90",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "4",
+      "categoryName": "교원현황",
+      "gsUrl": "/ei/pp/Pneipp_b08_s0p.do",
+      "gsHangmokCd": "08",
+      "gsHangmokNo": "6-가",
+      "gsHangmokNm": "직위별 교원 현황",
+      "gsBuryuCd": "JG050",
+      "jgBuryuCd": "JG060",
+      "jgHangmokCd": "22",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "4",
+      "categoryName": "교원현황",
+      "gsUrl": "/ei/pp/Pneipp_b09_s0p.do",
+      "gsHangmokCd": "09",
+      "gsHangmokNo": "6-나-1",
+      "gsHangmokNm": "자격종별 교원 현황",
+      "gsBuryuCd": "JG060",
+      "jgBuryuCd": "JG060",
+      "jgHangmokCd": "64",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "4",
+      "categoryName": "교원현황",
+      "gsUrl": "/ei/pp/Pneipp_b11_s0p.do",
+      "gsHangmokCd": "11",
+      "gsHangmokNo": "6-나-2",
+      "gsHangmokNm": "표시과목별 교원 현황",
+      "gsBuryuCd": "JG060",
+      "jgBuryuCd": "JG060",
+      "jgHangmokCd": "24",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "5",
+      "categoryName": "예결산현황",
+      "gsUrl": "/ei/pp/Pneipp_b39_s0p.do",
+      "gsHangmokCd": "39",
+      "gsHangmokNo": "7-가",
+      "gsHangmokNm": "학교회계 예·결산서(국공립)",
+      "gsBuryuCd": "JG190",
+      "jgBuryuCd": "JG070",
+      "jgHangmokCd": "27",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "5",
+      "categoryName": "예결산현황",
+      "gsUrl": "/ei/pp/Pneipp_b42_s0p.do",
+      "gsHangmokCd": "42",
+      "gsHangmokNo": "7-다",
+      "gsHangmokNm": "학교발전기금",
+      "gsBuryuCd": "JG210",
+      "jgBuryuCd": "JG070",
+      "jgHangmokCd": "30",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "6",
+      "categoryName": "학업성취사항",
+      "gsUrl": "/ei/pp/Pneipp_b43_s0p.do",
+      "gsHangmokCd": "43",
+      "gsHangmokNo": "4-가",
+      "gsHangmokNm": "교과별(학년별) 교수ㆍ학습 및 평가계획에 관한 사항",
+      "gsBuryuCd": "JG110",
+      "jgBuryuCd": "JG040",
+      "jgHangmokCd": "14",
+      "jgGubun": "1"
+    },
+    {
+      "categoryId": "6",
+      "categoryName": "학업성취사항",
+      "gsUrl": "/ei/pp/Pneipp_b44_s0p.do",
+      "gsHangmokCd": "44",
+      "gsHangmokNo": "4-나",
+      "gsHangmokNm": "교과별 학업성취 사항",
+      "gsBuryuCd": "JG220",
+      "jgBuryuCd": "JG040",
+      "jgHangmokCd": "15",
+      "jgGubun": "1"
+    }
+  ],
+  "stats": {
+    "totalCategories": 6,
+    "totalItems": 47,
+    "totalRoundsCollected": 151,
+    "totalAttachments": 217,
+    "extractedAttachments": 216
+  }
+}

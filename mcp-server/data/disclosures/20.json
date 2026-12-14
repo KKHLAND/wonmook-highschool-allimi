@@ -1,0 +1,493 @@
+{
+  "item": {
+    "categoryId": "1",
+    "categoryName": "교육활동",
+    "gsUrl": "/ei/pp/Pneipp_b20_s0p.do",
+    "gsHangmokCd": "20",
+    "gsHangmokNo": "2-라",
+    "gsHangmokNm": "교육운영 특색사업 계획",
+    "gsBuryuCd": "JG130",
+    "jgBuryuCd": "JG020",
+    "jgHangmokCd": "67",
+    "jgGubun": "1"
+  },
+  "syncedAt": "2026-12-13T09:30:19.229Z",
+  "availableRounds": [
+    {
+      "value": "20261",
+      "year": "2026",
+      "chasu": "1",
+      "label": "(1차) 2026년 04월"
+    },
+    {
+      "value": "20251",
+      "year": "2025",
+      "chasu": "1",
+      "label": "(1차) 2025년 04월"
+    },
+    {
+      "value": "20241",
+      "year": "2024",
+      "chasu": "1",
+      "label": "(1차) 2024년 04월"
+    }
+  ],
+  "rounds": [
+    {
+      "roundKey": "20261",
+      "year": "2026",
+      "chasu": "1",
+      "label": "(1차) 2026년 04월",
+      "fetchedAt": "2026-12-13T09:30:19.592Z",
+      "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b20_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=20&GS_HANGMOK_NO=2-%EB%9D%BC&GS_HANGMOK_NM=%EA%B5%90%EC%9C%A1%EC%9A%B4%EC%98%81+%ED%8A%B9%EC%83%89%EC%82%AC%EC%97%85+%EA%B3%84%ED%9A%8D&GS_BURYU_CD=JG130&JG_BURYU_CD=JG020&JG_HANGMOK_CD=67&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single",
+      "hasData": true,
+      "disclosureMeta": {},
+      "headings": [],
+      "tables": [
+        {
+          "caption": "자율학교 및 수준별 수업 운영 여부",
+          "headers": [
+            "2026학년도 > 구분",
+            "2026학년도 > 교과교실제(지정·운영)",
+            "2026학년도 > 자율학교(지정·운영)",
+            "2026학년도 > 수준별 수업(운영)"
+          ],
+          "headerRows": [
+            [
+              "2026학년도",
+              "2026학년도",
+              "2026학년도",
+              "2026학년도"
+            ],
+            [
+              "구분",
+              "교과교실제(지정·운영)",
+              "자율학교(지정·운영)",
+              "수준별 수업(운영)"
+            ]
+          ],
+          "rows": [
+            [
+              "지정·운영여부",
+              "X",
+              "X",
+              "X"
+            ]
+          ],
+          "records": [
+            {
+              "2026학년도 > 구분": "지정·운영여부",
+              "2026학년도 > 교과교실제(지정·운영)": "X",
+              "2026학년도 > 자율학교(지정·운영)": "X",
+              "2026학년도 > 수준별 수업(운영)": "X"
+            }
+          ]
+        },
+        {
+          "caption": "지역별 자율학교 및 수준별 수업 운영 비율 비교",
+          "headers": [
+            "구 분",
+            "교과교실제 지정 운영 비율(%)",
+            "자율학교 지정 운영 비율(%)",
+            "수준별 수업 운영 비율(%)"
+          ],
+          "headerRows": [
+            [
+              "구 분",
+              "교과교실제 지정 운영 비율(%)",
+              "자율학교 지정 운영 비율(%)",
+              "수준별 수업 운영 비율(%)"
+            ]
+          ],
+          "rows": [
+            [
+              "중랑구",
+              "20.0",
+              "10.0",
+              "0.0"
+            ],
+            [
+              "서울특별시",
+              "27.0",
+              "12.5",
+              "6.9"
+            ],
+            [
+              "전국",
+              "25.2",
+              "26.4",
+              "4.2"
+            ]
+          ],
+          "records": [
+            {
+              "구 분": "중랑구",
+              "교과교실제 지정 운영 비율(%)": "20.0",
+              "자율학교 지정 운영 비율(%)": "10.0",
+              "수준별 수업 운영 비율(%)": "0.0"
+            },
+            {
+              "구 분": "서울특별시",
+              "교과교실제 지정 운영 비율(%)": "27.0",
+              "자율학교 지정 운영 비율(%)": "12.5",
+              "수준별 수업 운영 비율(%)": "6.9"
+            },
+            {
+              "구 분": "전국",
+              "교과교실제 지정 운영 비율(%)": "25.2",
+              "자율학교 지정 운영 비율(%)": "26.4",
+              "수준별 수업 운영 비율(%)": "4.2"
+            }
+          ]
+        }
+      ],
+      "textSections": [
+        "2-라. 교육운영 특색사업 계획",
+        "① 주요정책사업 지정·운영 현황",
+        "② 주요정책사업",
+        "③ 기타 교육운영 특색사업",
+        "학교 : 원묵고등학교 |",
+        "작성자 : 이춘신 |",
+        "확인자 : 임수진",
+        "공시가이드"
+      ],
+      "footnotes": [],
+      "attachments": [
+        {
+          "id": "20_2026_1_0",
+          "gsHangmokCd": "20",
+          "gsHangmokNo": "2-라",
+          "gsHangmokNm": "교육운영 특색사업 계획",
+          "year": "2026",
+          "chasu": "1",
+          "roundLabel": "(1차) 2026년 04월",
+          "fileSeq": "0",
+          "fileName": "2026학년도 원묵 특색 프로그램.pdf",
+          "extension": ".pdf",
+          "downloadUrl": "https://www.schoolinfo.go.kr/servlets/EiFileDownLoad.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&JG_BURYU_CD=JG020&JG_HANGMOK_CD=67&JG_GUBUN=1&JG_YEAR=2026&JG_CHASU=1&USE_YN=Y&FILE_SEQ=0",
+          "downloadParams": {
+            "SHL_IDF_CD": "c764ee83-d85c-4315-ac07-fd28c83d2463",
+            "JG_BURYU_CD": "JG020",
+            "JG_HANGMOK_CD": "67",
+            "JG_GUBUN": "1",
+            "JG_YEAR": "2026",
+            "JG_CHASU": "1",
+            "USE_YN": "Y",
+            "FILE_SEQ": "0"
+          },
+          "sizeBytes": 585485,
+          "localFilePath": "files\\20_2026_1_0.pdf",
+          "extractionStatus": "extracted",
+          "textFilePath": "attachments-text\\20_2026_1_0.txt",
+          "textLength": 15911,
+          "textPreview": "--- Page 1 ---\nI. I. I. 원묵 특색 프로그램 원묵 특색 프로그램 원묵 특색 프로그램\n1. 창의상상 심화아카데미(인문사회)\n2. 창의상상 심화아카데미(자연과학)\n3. 학생 자율주제 진로탐구활동 ‘몽땅 프로젝트’\n4. 일상에서 실천하는 생활화된 봉사활동\n5. 학생의 흥미•진로•적성을 반영한 학생 선택 교육과정 운영\n6. 학교 자율교육과정 운영\n7. 서로 소통하는 협력적 교직원 문화 조성\n8. ‘나눔•성장 수업 문화 확산’을 위한 자율장학 지원\n9. 함께 성장하는 자발적인 교원 연구 문화 조성\n10. 자율적 학교규정 준"
+        }
+      ],
+      "markdown": "# [2-라] 교육운영 특색사업 계획 ((1차) 2026년 04월)\n- 분류: 교육활동\n- 항목코드: 20 (항목번호: 2-라)\n- 공시연도/차수: 2026 / (1차) 2026년 04월\n- 출처: https://www.schoolinfo.go.kr/ei/pp/Pneipp_b20_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=20&GS_HANGMOK_NO=2-%EB%9D%BC&GS_HANGMOK_NM=%EA%B5%90%EC%9C%A1%EC%9A%B4%EC%98%81+%ED%8A%B9%EC%83%89%EC%82%AC%EC%97%85+%EA%B3%84%ED%9A%8D&GS_BURYU_CD=JG130&JG_BURYU_CD=JG020&JG_HANGMOK_CD=67&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single\n\n## 공시 표 데이터\n\n### 자율학교 및 수준별 수업 운영 여부\n| 2026학년도 > 구분 | 2026학년도 > 교과교실제(지정·운영) | 2026학년도 > 자율학교(지정·운영) | 2026학년도 > 수준별 수업(운영) |\n| --- | --- | --- | --- |\n| 지정·운영여부 | X | X | X |\n\n### 지역별 자율학교 및 수준별 수업 운영 비율 비교\n| 구 분 | 교과교실제 지정 운영 비율(%) | 자율학교 지정 운영 비율(%) | 수준별 수업 운영 비율(%) |\n| --- | --- | --- | --- |\n| 중랑구 | 20.0 | 10.0 | 0.0 |\n| 서울특별시 | 27.0 | 12.5 | 6.9 |\n| 전국 | 25.2 | 26.4 | 4.2 |\n\n## 첨부파일 (1건)\n- `20_2026_1_0` **2026학년도 원묵 특색 프로그램.pdf**\n\n## 본문 및 설명\n- 2-라. 교육운영 특색사업 계획\n- ① 주요정책사업 지정·운영 현황\n- ② 주요정책사업\n- ③ 기타 교육운영 특색사업\n- 학교 : 원묵고등학교 |\n- 작성자 : 이춘신 |\n- 확인자 : 임수진\n- 공시가이드"
+    },
+    {
+      "roundKey": "20251",
+      "year": "2025",
+      "chasu": "1",
+      "label": "(1차) 2025년 04월",
+      "fetchedAt": "2026-12-13T09:30:19.669Z",
+      "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b20_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=20&GS_HANGMOK_NO=2-%EB%9D%BC&GS_HANGMOK_NM=%EA%B5%90%EC%9C%A1%EC%9A%B4%EC%98%81+%ED%8A%B9%EC%83%89%EC%82%AC%EC%97%85+%EA%B3%84%ED%9A%8D&GS_BURYU_CD=JG130&JG_BURYU_CD=JG020&JG_HANGMOK_CD=67&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=",
+      "hasData": true,
+      "disclosureMeta": {},
+      "headings": [],
+      "tables": [
+        {
+          "caption": "자율학교 및 수준별 수업 운영 여부",
+          "headers": [
+            "2025학년도 > 구분",
+            "2025학년도 > 교과교실제(지정·운영)",
+            "2025학년도 > 자율학교(지정·운영)",
+            "2025학년도 > 수준별 수업(운영)"
+          ],
+          "headerRows": [
+            [
+              "2025학년도",
+              "2025학년도",
+              "2025학년도",
+              "2025학년도"
+            ],
+            [
+              "구분",
+              "교과교실제(지정·운영)",
+              "자율학교(지정·운영)",
+              "수준별 수업(운영)"
+            ]
+          ],
+          "rows": [
+            [
+              "지정·운영여부",
+              "X",
+              "X",
+              "X"
+            ]
+          ],
+          "records": [
+            {
+              "2025학년도 > 구분": "지정·운영여부",
+              "2025학년도 > 교과교실제(지정·운영)": "X",
+              "2025학년도 > 자율학교(지정·운영)": "X",
+              "2025학년도 > 수준별 수업(운영)": "X"
+            }
+          ]
+        },
+        {
+          "caption": "지역별 자율학교 및 수준별 수업 운영 비율 비교",
+          "headers": [
+            "구 분",
+            "교과교실제 지정 운영 비율(%)",
+            "자율학교 지정 운영 비율(%)",
+            "수준별 수업 운영 비율(%)"
+          ],
+          "headerRows": [
+            [
+              "구 분",
+              "교과교실제 지정 운영 비율(%)",
+              "자율학교 지정 운영 비율(%)",
+              "수준별 수업 운영 비율(%)"
+            ]
+          ],
+          "rows": [
+            [
+              "중랑구",
+              "30.0",
+              "10.0",
+              "0.0"
+            ],
+            [
+              "서울특별시",
+              "29.6",
+              "11.6",
+              "9.7"
+            ],
+            [
+              "전국",
+              "35.1",
+              "27.8",
+              "5.5"
+            ]
+          ],
+          "records": [
+            {
+              "구 분": "중랑구",
+              "교과교실제 지정 운영 비율(%)": "30.0",
+              "자율학교 지정 운영 비율(%)": "10.0",
+              "수준별 수업 운영 비율(%)": "0.0"
+            },
+            {
+              "구 분": "서울특별시",
+              "교과교실제 지정 운영 비율(%)": "29.6",
+              "자율학교 지정 운영 비율(%)": "11.6",
+              "수준별 수업 운영 비율(%)": "9.7"
+            },
+            {
+              "구 분": "전국",
+              "교과교실제 지정 운영 비율(%)": "35.1",
+              "자율학교 지정 운영 비율(%)": "27.8",
+              "수준별 수업 운영 비율(%)": "5.5"
+            }
+          ]
+        }
+      ],
+      "textSections": [
+        "2-라. 교육운영 특색사업 계획",
+        "① 주요정책사업 지정·운영 현황",
+        "② 주요정책사업",
+        "③ 기타 교육운영 특색사업",
+        "학교 : 원묵고등학교 |",
+        "작성자 : 이춘신 |",
+        "확인자 : 황혜숙",
+        "공시가이드"
+      ],
+      "footnotes": [],
+      "attachments": [
+        {
+          "id": "20_2025_1_1",
+          "gsHangmokCd": "20",
+          "gsHangmokNo": "2-라",
+          "gsHangmokNm": "교육운영 특색사업 계획",
+          "year": "2025",
+          "chasu": "1",
+          "roundLabel": "(1차) 2025년 04월",
+          "fileSeq": "1",
+          "fileName": "2025학년도 원묵고 특색 프로그램.pdf",
+          "extension": ".pdf",
+          "downloadUrl": "https://www.schoolinfo.go.kr/servlets/EiFileDownLoad.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&JG_BURYU_CD=JG020&JG_HANGMOK_CD=67&JG_GUBUN=1&JG_YEAR=2025&JG_CHASU=1&USE_YN=Y&FILE_SEQ=1",
+          "downloadParams": {
+            "SHL_IDF_CD": "c764ee83-d85c-4315-ac07-fd28c83d2463",
+            "JG_BURYU_CD": "JG020",
+            "JG_HANGMOK_CD": "67",
+            "JG_GUBUN": "1",
+            "JG_YEAR": "2025",
+            "JG_CHASU": "1",
+            "USE_YN": "Y",
+            "FILE_SEQ": "1"
+          },
+          "sizeBytes": 627044,
+          "localFilePath": "files\\20_2025_1_1.pdf",
+          "extractionStatus": "extracted",
+          "textFilePath": "attachments-text\\20_2025_1_1.txt",
+          "textLength": 21614,
+          "textPreview": "--- Page 1 ---\n- 1 -\nI. I. I. 원묵 특색 프로그램 원묵 특색 프로그램 원묵 특색 프로그램\n1. 창의상상 심화아카데미(인문사회)\n2. 창의상상 심화아카데미(자연과학)\n3. 학생 자율주제 진로탐구활동 ‘몽땅 프로젝트’\n4. 일상에서 실천하는 생활화된 봉사활동\n5. 학생의 흥미•진로•적성을 반영한 학생 선택 교육과정 운영\n6. 학교 자율교육과정 운영\n7. 토론이 있는 교직원 문화 조성 관리 지원\n8. ‘나눔•성장 수업 문화 확산’을 위한 자율장학 지원\n9. 함께 연구하고 성장하는 교원학습공동체 활성화\n10. 상벌점"
+        }
+      ],
+      "markdown": "# [2-라] 교육운영 특색사업 계획 ((1차) 2025년 04월)\n- 분류: 교육활동\n- 항목코드: 20 (항목번호: 2-라)\n- 공시연도/차수: 2025 / (1차) 2025년 04월\n- 출처: https://www.schoolinfo.go.kr/ei/pp/Pneipp_b20_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=20&GS_HANGMOK_NO=2-%EB%9D%BC&GS_HANGMOK_NM=%EA%B5%90%EC%9C%A1%EC%9A%B4%EC%98%81+%ED%8A%B9%EC%83%89%EC%82%AC%EC%97%85+%EA%B3%84%ED%9A%8D&GS_BURYU_CD=JG130&JG_BURYU_CD=JG020&JG_HANGMOK_CD=67&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=\n\n## 공시 표 데이터\n\n### 자율학교 및 수준별 수업 운영 여부\n| 2025학년도 > 구분 | 2025학년도 > 교과교실제(지정·운영) | 2025학년도 > 자율학교(지정·운영) | 2025학년도 > 수준별 수업(운영) |\n| --- | --- | --- | --- |\n| 지정·운영여부 | X | X | X |\n\n### 지역별 자율학교 및 수준별 수업 운영 비율 비교\n| 구 분 | 교과교실제 지정 운영 비율(%) | 자율학교 지정 운영 비율(%) | 수준별 수업 운영 비율(%) |\n| --- | --- | --- | --- |\n| 중랑구 | 30.0 | 10.0 | 0.0 |\n| 서울특별시 | 29.6 | 11.6 | 9.7 |\n| 전국 | 35.1 | 27.8 | 5.5 |\n\n## 첨부파일 (1건)\n- `20_2025_1_1` **2025학년도 원묵고 특색 프로그램.pdf**\n\n## 본문 및 설명\n- 2-라. 교육운영 특색사업 계획\n- ① 주요정책사업 지정·운영 현황\n- ② 주요정책사업\n- ③ 기타 교육운영 특색사업\n- 학교 : 원묵고등학교 |\n- 작성자 : 이춘신 |\n- 확인자 : 황혜숙\n- 공시가이드"
+    },
+    {
+      "roundKey": "20241",
+      "year": "2024",
+      "chasu": "1",
+      "label": "(1차) 2024년 04월",
+      "fetchedAt": "2026-12-13T09:30:19.727Z",
+      "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b20_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=20&GS_HANGMOK_NO=2-%EB%9D%BC&GS_HANGMOK_NM=%EA%B5%90%EC%9C%A1%EC%9A%B4%EC%98%81+%ED%8A%B9%EC%83%89%EC%82%AC%EC%97%85+%EA%B3%84%ED%9A%8D&GS_BURYU_CD=JG130&JG_BURYU_CD=JG020&JG_HANGMOK_CD=67&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=",
+      "hasData": true,
+      "disclosureMeta": {},
+      "headings": [],
+      "tables": [
+        {
+          "caption": "자율학교 및 수준별 수업 운영 여부",
+          "headers": [
+            "2024학년도 > 구분",
+            "2024학년도 > 교과교실제(지정·운영)",
+            "2024학년도 > 자율학교(지정·운영)",
+            "2024학년도 > 수준별 수업(운영)"
+          ],
+          "headerRows": [
+            [
+              "2024학년도",
+              "2024학년도",
+              "2024학년도",
+              "2024학년도"
+            ],
+            [
+              "구분",
+              "교과교실제(지정·운영)",
+              "자율학교(지정·운영)",
+              "수준별 수업(운영)"
+            ]
+          ],
+          "rows": [
+            [
+              "지정·운영여부",
+              "X",
+              "X",
+              "X"
+            ]
+          ],
+          "records": [
+            {
+              "2024학년도 > 구분": "지정·운영여부",
+              "2024학년도 > 교과교실제(지정·운영)": "X",
+              "2024학년도 > 자율학교(지정·운영)": "X",
+              "2024학년도 > 수준별 수업(운영)": "X"
+            }
+          ]
+        },
+        {
+          "caption": "지역별 자율학교 및 수준별 수업 운영 비율 비교",
+          "headers": [
+            "구 분",
+            "교과교실제 지정 운영 비율(%)",
+            "자율학교 지정 운영 비율(%)",
+            "수준별 수업 운영 비율(%)"
+          ],
+          "headerRows": [
+            [
+              "구 분",
+              "교과교실제 지정 운영 비율(%)",
+              "자율학교 지정 운영 비율(%)",
+              "수준별 수업 운영 비율(%)"
+            ]
+          ],
+          "rows": [
+            [
+              "중랑구",
+              "50.0",
+              "30.0",
+              "20.0"
+            ],
+            [
+              "서울특별시",
+              "26.1",
+              "14.2",
+              "12.6"
+            ],
+            [
+              "전국",
+              "34.9",
+              "29.9",
+              "6.6"
+            ]
+          ],
+          "records": [
+            {
+              "구 분": "중랑구",
+              "교과교실제 지정 운영 비율(%)": "50.0",
+              "자율학교 지정 운영 비율(%)": "30.0",
+              "수준별 수업 운영 비율(%)": "20.0"
+            },
+            {
+              "구 분": "서울특별시",
+              "교과교실제 지정 운영 비율(%)": "26.1",
+              "자율학교 지정 운영 비율(%)": "14.2",
+              "수준별 수업 운영 비율(%)": "12.6"
+            },
+            {
+              "구 분": "전국",
+              "교과교실제 지정 운영 비율(%)": "34.9",
+              "자율학교 지정 운영 비율(%)": "29.9",
+              "수준별 수업 운영 비율(%)": "6.6"
+            }
+          ]
+        }
+      ],
+      "textSections": [
+        "2-라. 교육운영 특색사업 계획",
+        "① 주요정책사업 지정·운영 현황",
+        "② 주요정책사업",
+        "③ 기타 교육운영 특색사업",
+        "학교 : 원묵고등학교 |",
+        "작성자 : 김미자 |",
+        "확인자 : 황혜숙",
+        "공시가이드"
+      ],
+      "footnotes": [],
+      "attachments": [
+        {
+          "id": "20_2024_1_0",
+          "gsHangmokCd": "20",
+          "gsHangmokNo": "2-라",
+          "gsHangmokNm": "교육운영 특색사업 계획",
+          "year": "2024",
+          "chasu": "1",
+          "roundLabel": "(1차) 2024년 04월",
+          "fileSeq": "0",
+          "fileName": "특색사업(원묵고).pdf",
+          "extension": ".pdf",
+          "downloadUrl": "https://www.schoolinfo.go.kr/servlets/EiFileDownLoad.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&JG_BURYU_CD=JG020&JG_HANGMOK_CD=67&JG_GUBUN=1&JG_YEAR=2024&JG_CHASU=1&USE_YN=Y&FILE_SEQ=0",
+          "downloadParams": {
+            "SHL_IDF_CD": "c764ee83-d85c-4315-ac07-fd28c83d2463",
+            "JG_BURYU_CD": "JG020",
+            "JG_HANGMOK_CD": "67",
+            "JG_GUBUN": "1",
+            "JG_YEAR": "2024",
+            "JG_CHASU": "1",
+            "USE_YN": "Y",
+            "FILE_SEQ": "0"
+          },
+          "sizeBytes": 409072,
+          "localFilePath": "files\\20_2024_1_0.pdf",
+          "extractionStatus": "extracted",
+          "textFilePath": "attachments-text\\20_2024_1_0.txt",
+          "textLength": 16405,
+          "textPreview": "--- Page 1 ---\nSelf-confident Student\nMulti-dimensional Service\nAuthoritative Teacher\nReflective Interaction\nTop of the public Schools\nⅢ\nP A R T\nS 〮 M 〮 A 〮 R 〮 T\n원묵 특색 프로그램\nwonmook.sen.hs.kr\n2024학년도\n원묵고등학교\n학교교육계획\n모두가 행복한 학교, 함께 성장하는 학교\n\n--- Page 2 ---\n43 원묵고등학교 42 모두가 행복한 학교, 함께 성장하는 학교\n2024 학교교육계획"
+        }
+      ],
+      "markdown": "# [2-라] 교육운영 특색사업 계획 ((1차) 2024년 04월)\n- 분류: 교육활동\n- 항목코드: 20 (항목번호: 2-라)\n- 공시연도/차수: 2024 / (1차) 2024년 04월\n- 출처: https://www.schoolinfo.go.kr/ei/pp/Pneipp_b20_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=20&GS_HANGMOK_NO=2-%EB%9D%BC&GS_HANGMOK_NM=%EA%B5%90%EC%9C%A1%EC%9A%B4%EC%98%81+%ED%8A%B9%EC%83%89%EC%82%AC%EC%97%85+%EA%B3%84%ED%9A%8D&GS_BURYU_CD=JG130&JG_BURYU_CD=JG020&JG_HANGMOK_CD=67&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=\n\n## 공시 표 데이터\n\n### 자율학교 및 수준별 수업 운영 여부\n| 2024학년도 > 구분 | 2024학년도 > 교과교실제(지정·운영) | 2024학년도 > 자율학교(지정·운영) | 2024학년도 > 수준별 수업(운영) |\n| --- | --- | --- | --- |\n| 지정·운영여부 | X | X | X |\n\n### 지역별 자율학교 및 수준별 수업 운영 비율 비교\n| 구 분 | 교과교실제 지정 운영 비율(%) | 자율학교 지정 운영 비율(%) | 수준별 수업 운영 비율(%) |\n| --- | --- | --- | --- |\n| 중랑구 | 50.0 | 30.0 | 20.0 |\n| 서울특별시 | 26.1 | 14.2 | 12.6 |\n| 전국 | 34.9 | 29.9 | 6.6 |\n\n## 첨부파일 (1건)\n- `20_2024_1_0` **특색사업(원묵고).pdf**\n\n## 본문 및 설명\n- 2-라. 교육운영 특색사업 계획\n- ① 주요정책사업 지정·운영 현황\n- ② 주요정책사업\n- ③ 기타 교육운영 특색사업\n- 학교 : 원묵고등학교 |\n- 작성자 : 김미자 |\n- 확인자 : 황혜숙\n- 공시가이드"
+    }
+  ]
+}

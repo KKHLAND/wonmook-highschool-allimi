@@ -1,0 +1,6 @@
+.git
+.github
+mcp-server/data/files
+*.log
+.env
+.env.local

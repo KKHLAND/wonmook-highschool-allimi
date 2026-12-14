@@ -1,0 +1,286 @@
+{
+  "item": {
+    "categoryId": "2",
+    "categoryName": "교육여건",
+    "gsUrl": "/ei/pp/Pneipp_b59_s0p.do",
+    "gsHangmokCd": "59",
+    "gsHangmokNo": "15-차",
+    "gsHangmokNm": "학교평가지표 및 평가종합의견",
+    "gsBuryuCd": "JG300",
+    "jgBuryuCd": "JG150",
+    "jgHangmokCd": "91",
+    "jgGubun": "1"
+  },
+  "syncedAt": "2026-12-13T09:30:19.229Z",
+  "availableRounds": [
+    {
+      "value": "20261",
+      "year": "2026",
+      "chasu": "1",
+      "label": "(1차) 2026년 04월"
+    },
+    {
+      "value": "20251",
+      "year": "2025",
+      "chasu": "1",
+      "label": "(1차) 2025년 04월"
+    },
+    {
+      "value": "20241",
+      "year": "2024",
+      "chasu": "1",
+      "label": "(1차) 2024년 04월"
+    }
+  ],
+  "rounds": [
+    {
+      "roundKey": "20261",
+      "year": "2026",
+      "chasu": "1",
+      "label": "(1차) 2026년 04월",
+      "fetchedAt": "2026-12-13T09:30:19.613Z",
+      "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b59_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=59&GS_HANGMOK_NO=15-%EC%B0%A8&GS_HANGMOK_NM=%ED%95%99%EA%B5%90%ED%8F%89%EA%B0%80%EC%A7%80%ED%91%9C+%EB%B0%8F+%ED%8F%89%EA%B0%80%EC%A2%85%ED%95%A9%EC%9D%98%EA%B2%AC&GS_BURYU_CD=JG300&JG_BURYU_CD=JG150&JG_HANGMOK_CD=91&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single",
+      "hasData": true,
+      "disclosureMeta": {},
+      "headings": [],
+      "tables": [],
+      "textSections": [
+        "15-차. 학교평가지표 및 평가종합의견",
+        "① 학교평가 영역 및 평가 지표",
+        "② 학교평가 결과보고서 중 종합의견 부분",
+        "학교 : 원묵고등학교 |",
+        "작성자 : 이춘신 |",
+        "확인자 : 임수진",
+        "공시가이드"
+      ],
+      "footnotes": [],
+      "attachments": [
+        {
+          "id": "59_2026_1_0",
+          "gsHangmokCd": "59",
+          "gsHangmokNo": "15-차",
+          "gsHangmokNm": "학교평가지표 및 평가종합의견",
+          "year": "2026",
+          "chasu": "1",
+          "roundLabel": "(1차) 2026년 04월",
+          "fileSeq": "0",
+          "fileName": "원묵고 학교평가 지표(2025).hwp",
+          "extension": ".hwp",
+          "downloadUrl": "https://www.schoolinfo.go.kr/servlets/EiFileDownLoad.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&JG_BURYU_CD=JG150&JG_HANGMOK_CD=91&JG_GUBUN=1&JG_YEAR=2026&JG_CHASU=1&USE_YN=Y&FILE_SEQ=0",
+          "downloadParams": {
+            "SHL_IDF_CD": "c764ee83-d85c-4315-ac07-fd28c83d2463",
+            "JG_BURYU_CD": "JG150",
+            "JG_HANGMOK_CD": "91",
+            "JG_GUBUN": "1",
+            "JG_YEAR": "2026",
+            "JG_CHASU": "1",
+            "USE_YN": "Y",
+            "FILE_SEQ": "0"
+          },
+          "sizeBytes": 79872,
+          "localFilePath": "files\\59_2026_1_0.hwp",
+          "textFilePath": "attachments-text\\59_2026_1_0.txt",
+          "extractionStatus": "extracted",
+          "textLength": 1291,
+          "textPreview": "2025학년도 원묵고등학교 학교평가 평가지표\n영역\n세부영역\n평가지표 (총 28개)\n담당 부서\n평가주체\n학생\n학부모\n교원\n직원\nⅠ.\n협력적\n학교자치\n문화\nI-1.\n소통과\n협력의 학교자치 기반 조성\n1. 학교 비전을 공유하는 학교문화 조성\n연구부\n창의체험부\n○\n○\n○\n○\n2. 토론이 있는 교직원 문화 조성\n교무부\n행정실\n○\n○\n3. 학교 업무 재구조화를 통한 교육활동\n집중 여건 조성\n교무부\n○\n○\nI-2.\n학부모 및 지역사회 연계\n4. 학부모 학교교육 참여 활성화\n2학년부\n○\n○\n5. 마을 연계 협력 사업 활성화\n창의체험부\n2학년부\n○"
+        },
+        {
+          "id": "59_2026_1_1",
+          "gsHangmokCd": "59",
+          "gsHangmokNo": "15-차",
+          "gsHangmokNm": "학교평가지표 및 평가종합의견",
+          "year": "2026",
+          "chasu": "1",
+          "roundLabel": "(1차) 2026년 04월",
+          "fileSeq": "1",
+          "fileName": "2025학년도 학교평가 결과보고서 중 종합의견 부분.hwp",
+          "extension": ".hwp",
+          "downloadUrl": "https://www.schoolinfo.go.kr/servlets/EiFileDownLoad.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&JG_BURYU_CD=JG150&JG_HANGMOK_CD=91&JG_GUBUN=1&JG_YEAR=2026&JG_CHASU=1&USE_YN=Y&FILE_SEQ=1",
+          "downloadParams": {
+            "SHL_IDF_CD": "c764ee83-d85c-4315-ac07-fd28c83d2463",
+            "JG_BURYU_CD": "JG150",
+            "JG_HANGMOK_CD": "91",
+            "JG_GUBUN": "1",
+            "JG_YEAR": "2026",
+            "JG_CHASU": "1",
+            "USE_YN": "Y",
+            "FILE_SEQ": "1"
+          },
+          "sizeBytes": 110592,
+          "localFilePath": "files\\59_2026_1_1.hwp",
+          "textFilePath": "attachments-text\\59_2026_1_1.txt",
+          "extractionStatus": "extracted",
+          "textLength": 3333,
+          "textPreview": "2025학년도 학교평가 결과 분석 및 종합의견\n영역\n우수한 점\n개선할 점 및 향후 추진계획\nⅠ.\n학교자치문화\n- 모든 문항 우수 또는 매우 우수\n1. 학생 만족도 1위 항목\n- 학생들에게 지역사회와 연계된 다양한 프로그램 제공(3.93)\n2. 학부모 만족도 1위 항목\n- 지역사회와 연계된 다양한 프로그램 제공(4.15)\n3. 교원 만족도 1위 항목\n- 학부모에게 학교 운영에 대한 정보 제공, 학부모의 교육적 요구를 교육 활동에 반영(4.62)\n4. 직원 만족도 1위 항목\n행정실과 교사 간 업무 분배 및 협조 원활(4.55)\n* 전체"
+        }
+      ],
+      "markdown": "# [15-차] 학교평가지표 및 평가종합의견 ((1차) 2026년 04월)\n- 분류: 교육여건\n- 항목코드: 59 (항목번호: 15-차)\n- 공시연도/차수: 2026 / (1차) 2026년 04월\n- 출처: https://www.schoolinfo.go.kr/ei/pp/Pneipp_b59_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=59&GS_HANGMOK_NO=15-%EC%B0%A8&GS_HANGMOK_NM=%ED%95%99%EA%B5%90%ED%8F%89%EA%B0%80%EC%A7%80%ED%91%9C+%EB%B0%8F+%ED%8F%89%EA%B0%80%EC%A2%85%ED%95%A9%EC%9D%98%EA%B2%AC&GS_BURYU_CD=JG300&JG_BURYU_CD=JG150&JG_HANGMOK_CD=91&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single\n\n## 첨부파일 (2건)\n- `59_2026_1_0` **원묵고 학교평가 지표(2025).hwp**\n- `59_2026_1_1` **2025학년도 학교평가 결과보고서 중 종합의견 부분.hwp**\n\n## 본문 및 설명\n- 15-차. 학교평가지표 및 평가종합의견\n- ① 학교평가 영역 및 평가 지표\n- ② 학교평가 결과보고서 중 종합의견 부분\n- 학교 : 원묵고등학교 |\n- 작성자 : 이춘신 |\n- 확인자 : 임수진\n- 공시가이드"
+    },
+    {
+      "roundKey": "20251",
+      "year": "2025",
+      "chasu": "1",
+      "label": "(1차) 2025년 04월",
+      "fetchedAt": "2026-12-13T09:30:19.736Z",
+      "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b59_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=59&GS_HANGMOK_NO=15-%EC%B0%A8&GS_HANGMOK_NM=%ED%95%99%EA%B5%90%ED%8F%89%EA%B0%80%EC%A7%80%ED%91%9C+%EB%B0%8F+%ED%8F%89%EA%B0%80%EC%A2%85%ED%95%A9%EC%9D%98%EA%B2%AC&GS_BURYU_CD=JG300&JG_BURYU_CD=JG150&JG_HANGMOK_CD=91&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=",
+      "hasData": true,
+      "disclosureMeta": {},
+      "headings": [],
+      "tables": [],
+      "textSections": [
+        "15-차. 학교평가지표 및 평가종합의견",
+        "① 학교평가 영역 및 평가 지표",
+        "② 학교평가 결과보고서 중 종합의견 부분",
+        "학교 : 원묵고등학교 |",
+        "작성자 : 이춘신 |",
+        "확인자 : 황혜숙",
+        "공시가이드"
+      ],
+      "footnotes": [],
+      "attachments": [
+        {
+          "id": "59_2025_1_0",
+          "gsHangmokCd": "59",
+          "gsHangmokNo": "15-차",
+          "gsHangmokNm": "학교평가지표 및 평가종합의견",
+          "year": "2025",
+          "chasu": "1",
+          "roundLabel": "(1차) 2025년 04월",
+          "fileSeq": "0",
+          "fileName": "2025학년도 원묵고 학교평가 평가지표.pdf",
+          "extension": ".pdf",
+          "downloadUrl": "https://www.schoolinfo.go.kr/servlets/EiFileDownLoad.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&JG_BURYU_CD=JG150&JG_HANGMOK_CD=91&JG_GUBUN=1&JG_YEAR=2025&JG_CHASU=1&USE_YN=Y&FILE_SEQ=0",
+          "downloadParams": {
+            "SHL_IDF_CD": "c764ee83-d85c-4315-ac07-fd28c83d2463",
+            "JG_BURYU_CD": "JG150",
+            "JG_HANGMOK_CD": "91",
+            "JG_GUBUN": "1",
+            "JG_YEAR": "2025",
+            "JG_CHASU": "1",
+            "USE_YN": "Y",
+            "FILE_SEQ": "0"
+          },
+          "sizeBytes": 56720,
+          "localFilePath": "files\\59_2025_1_0.pdf",
+          "extractionStatus": "extracted",
+          "textFilePath": "attachments-text\\59_2025_1_0.txt",
+          "textLength": 1294,
+          "textPreview": "--- Page 1 ---\n- 1 -\n2025학년도 원묵고등학교 학교평가 평가지표\n영역 세부영역 평가지표 (총 28개) 담당 부서\n평가주체\n학생 학부모 교원 직원\nⅠ.\n학교자치\nI-1.\n학교자율\n운영체제\n1. 학교 비전을 공유하는 학교문화 조성\n연구부\n창의체험부\n○ ○ ○ ○\n2. 토론이 있는 교직원 문화 조성\n교무부\n행정실\n○ ○\n3. 학교 업무 재구조화를 통한 교육활동\n집중 여건 조성\n교무부 ○ ○\nI-2.\n학부모 및\n지역사회\n연계\n4. 학부모 학교교육 참여 활성화 2학년부 ○ ○\n5. 마을 연계 협력 사업 활성화\n창의체험부\n2"
+        },
+        {
+          "id": "59_2025_1_1",
+          "gsHangmokCd": "59",
+          "gsHangmokNo": "15-차",
+          "gsHangmokNm": "학교평가지표 및 평가종합의견",
+          "year": "2025",
+          "chasu": "1",
+          "roundLabel": "(1차) 2025년 04월",
+          "fileSeq": "1",
+          "fileName": "2024학년도 원묵고 학교교육활동평가 결과 분석 종합의견.hwpx",
+          "extension": ".hwpx",
+          "downloadUrl": "https://www.schoolinfo.go.kr/servlets/EiFileDownLoad.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&JG_BURYU_CD=JG150&JG_HANGMOK_CD=91&JG_GUBUN=1&JG_YEAR=2025&JG_CHASU=1&USE_YN=Y&FILE_SEQ=1",
+          "downloadParams": {
+            "SHL_IDF_CD": "c764ee83-d85c-4315-ac07-fd28c83d2463",
+            "JG_BURYU_CD": "JG150",
+            "JG_HANGMOK_CD": "91",
+            "JG_GUBUN": "1",
+            "JG_YEAR": "2025",
+            "JG_CHASU": "1",
+            "USE_YN": "Y",
+            "FILE_SEQ": "1"
+          },
+          "sizeBytes": 45330,
+          "localFilePath": "files\\59_2025_1_1.hwpx",
+          "textFilePath": "attachments-text\\59_2025_1_1.txt",
+          "extractionStatus": "extracted",
+          "textLength": 1024,
+          "textPreview": "원묵고등학교 교육연구부2024학년도 2학기 학교교육활동평가 결과 분석 종합의견\n원묵고등학교 교육연구부\n2024학년도 2학기 학교교육활동평가 결과 분석 종합의견\n종합의견- 2024년 학교평가 결과 각 주체별(학생, 학부모, 교직원)로 결과가 우수하여 학교 교육 활동에 대한 만족도가 높은 것을 판단됨.- 학교 운영이 전반적으로 잘 되고 있으나, 작년과 다르게 평점이 다소 낮아진 이유에 대해 생각해 본 결과, 작년과 다르게 1, 2학년 학생 전체와 교원 전체가 참여한 평가였기에 점수가 전반적으로 낮아졌을 수 있다고 판단됨. 이를 통해 학"
+        }
+      ],
+      "markdown": "# [15-차] 학교평가지표 및 평가종합의견 ((1차) 2025년 04월)\n- 분류: 교육여건\n- 항목코드: 59 (항목번호: 15-차)\n- 공시연도/차수: 2025 / (1차) 2025년 04월\n- 출처: https://www.schoolinfo.go.kr/ei/pp/Pneipp_b59_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=59&GS_HANGMOK_NO=15-%EC%B0%A8&GS_HANGMOK_NM=%ED%95%99%EA%B5%90%ED%8F%89%EA%B0%80%EC%A7%80%ED%91%9C+%EB%B0%8F+%ED%8F%89%EA%B0%80%EC%A2%85%ED%95%A9%EC%9D%98%EA%B2%AC&GS_BURYU_CD=JG300&JG_BURYU_CD=JG150&JG_HANGMOK_CD=91&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=\n\n## 첨부파일 (2건)\n- `59_2025_1_0` **2025학년도 원묵고 학교평가 평가지표.pdf**\n- `59_2025_1_1` **2024학년도 원묵고 학교교육활동평가 결과 분석 종합의견.hwpx**\n\n## 본문 및 설명\n- 15-차. 학교평가지표 및 평가종합의견\n- ① 학교평가 영역 및 평가 지표\n- ② 학교평가 결과보고서 중 종합의견 부분\n- 학교 : 원묵고등학교 |\n- 작성자 : 이춘신 |\n- 확인자 : 황혜숙\n- 공시가이드"
+    },
+    {
+      "roundKey": "20241",
+      "year": "2024",
+      "chasu": "1",
+      "label": "(1차) 2024년 04월",
+      "fetchedAt": "2026-12-13T09:30:19.770Z",
+      "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b59_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=59&GS_HANGMOK_NO=15-%EC%B0%A8&GS_HANGMOK_NM=%ED%95%99%EA%B5%90%ED%8F%89%EA%B0%80%EC%A7%80%ED%91%9C+%EB%B0%8F+%ED%8F%89%EA%B0%80%EC%A2%85%ED%95%A9%EC%9D%98%EA%B2%AC&GS_BURYU_CD=JG300&JG_BURYU_CD=JG150&JG_HANGMOK_CD=91&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=",
+      "hasData": true,
+      "disclosureMeta": {},
+      "headings": [],
+      "tables": [],
+      "textSections": [
+        "15-차. 학교평가지표 및 평가종합의견",
+        "① 학교평가 영역 및 평가 지표",
+        "② 학교평가 결과보고서 중 종합의견 부분",
+        "학교 : 원묵고등학교 |",
+        "작성자 : 김미자 |",
+        "확인자 : 황혜숙",
+        "공시가이드"
+      ],
+      "footnotes": [],
+      "attachments": [
+        {
+          "id": "59_2024_1_0",
+          "gsHangmokCd": "59",
+          "gsHangmokNo": "15-차",
+          "gsHangmokNm": "학교평가지표 및 평가종합의견",
+          "year": "2024",
+          "chasu": "1",
+          "roundLabel": "(1차) 2024년 04월",
+          "fileSeq": "0",
+          "fileName": "2023 원묵고 학교평가 영역 및 지표.hwp",
+          "extension": ".hwp",
+          "downloadUrl": "https://www.schoolinfo.go.kr/servlets/EiFileDownLoad.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&JG_BURYU_CD=JG150&JG_HANGMOK_CD=91&JG_GUBUN=1&JG_YEAR=2024&JG_CHASU=1&USE_YN=Y&FILE_SEQ=0",
+          "downloadParams": {
+            "SHL_IDF_CD": "c764ee83-d85c-4315-ac07-fd28c83d2463",
+            "JG_BURYU_CD": "JG150",
+            "JG_HANGMOK_CD": "91",
+            "JG_GUBUN": "1",
+            "JG_YEAR": "2024",
+            "JG_CHASU": "1",
+            "USE_YN": "Y",
+            "FILE_SEQ": "0"
+          },
+          "sizeBytes": 88576,
+          "localFilePath": "files\\59_2024_1_0.hwp",
+          "textFilePath": "attachments-text\\59_2024_1_0.txt",
+          "extractionStatus": "extracted",
+          "textLength": 1250,
+          "textPreview": "Ⅵ\n2023학년도 학교평가 평가지표\n영역\n세부영역\n평가지표 (총 27개)\n담당 부서\n평가주체\n학생\n학부모\n교원\n직원\nⅠ.\n학교자치\nI-1. 학교자율운영체제\n1. 학교비전을 공유하는 학교문화 조성\n교육연구부\n창의체험교육부\n○\n○\n○\n○\n2. 토론이 있는 교직원 문화 조성\n교무기획부\n행정실\n○\n○\n3. 학교 업무 재구조화를 통한 교육활동 집중 여건 조성\n교무기획부\n○\n○\nI-2. 학부모 및 지역사회 연계\n4. 학부모 학교교육 참여 활성화\n2학년교육부\n○\n○\n5. 마을 연계 협력 사업 활성화\n창의체험교육부\n2학년교육부\n○\n○\n○\nI-3."
+        },
+        {
+          "id": "59_2024_1_1",
+          "gsHangmokCd": "59",
+          "gsHangmokNo": "15-차",
+          "gsHangmokNm": "학교평가지표 및 평가종합의견",
+          "year": "2024",
+          "chasu": "1",
+          "roundLabel": "(1차) 2024년 04월",
+          "fileSeq": "1",
+          "fileName": "2023 원묵고 학교평가 결과 중 종합의견.hwp",
+          "extension": ".hwp",
+          "downloadUrl": "https://www.schoolinfo.go.kr/servlets/EiFileDownLoad.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&JG_BURYU_CD=JG150&JG_HANGMOK_CD=91&JG_GUBUN=1&JG_YEAR=2024&JG_CHASU=1&USE_YN=Y&FILE_SEQ=1",
+          "downloadParams": {
+            "SHL_IDF_CD": "c764ee83-d85c-4315-ac07-fd28c83d2463",
+            "JG_BURYU_CD": "JG150",
+            "JG_HANGMOK_CD": "91",
+            "JG_GUBUN": "1",
+            "JG_YEAR": "2024",
+            "JG_CHASU": "1",
+            "USE_YN": "Y",
+            "FILE_SEQ": "1"
+          },
+          "sizeBytes": 91648,
+          "localFilePath": "files\\59_2024_1_1.hwp",
+          "textFilePath": "attachments-text\\59_2024_1_1.txt",
+          "extractionStatus": "extracted",
+          "textLength": 2685,
+          "textPreview": "원묵고등학교 교육연구부\n원묵고등학교 교육연구부\n2023학년도 2학기 [학교평가] 결과 분석\n1. 2023학년도 2학기 학교평가결과 보고\n가. 학교평가 주체별 만족도 결과 평균점수(5점 만점)\n학생\n학부모\n교원\n직원\n2023\n4.1\n4.4\n4.9\n4.6\n2022\n3.66\n4.2\n4.7\n4.6\n나. 학교평가 영역별 만족도 결과 평균점수(5점 만점)\n영역\n학생\n학부모\n교원\n직원\n매우\n우수\n우수\n보통\n미흡\n매우\n우수\n우수\n보통\n미흡\n매우\n우수\n우수\n보통\n미흡\n매우\n우수\n우수\n보통\n미흡\nⅠ. 학교자치문화\n✔\n4.0\n✔\n4.4\n✔\n4.9\n✔\n"
+        }
+      ],
+      "markdown": "# [15-차] 학교평가지표 및 평가종합의견 ((1차) 2024년 04월)\n- 분류: 교육여건\n- 항목코드: 59 (항목번호: 15-차)\n- 공시연도/차수: 2024 / (1차) 2024년 04월\n- 출처: https://www.schoolinfo.go.kr/ei/pp/Pneipp_b59_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=59&GS_HANGMOK_NO=15-%EC%B0%A8&GS_HANGMOK_NM=%ED%95%99%EA%B5%90%ED%8F%89%EA%B0%80%EC%A7%80%ED%91%9C+%EB%B0%8F+%ED%8F%89%EA%B0%80%EC%A2%85%ED%95%A9%EC%9D%98%EA%B2%AC&GS_BURYU_CD=JG300&JG_BURYU_CD=JG150&JG_HANGMOK_CD=91&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=\n\n## 첨부파일 (2건)\n- `59_2024_1_0` **2023 원묵고 학교평가 영역 및 지표.hwp**\n- `59_2024_1_1` **2023 원묵고 학교평가 결과 중 종합의견.hwp**\n\n## 본문 및 설명\n- 15-차. 학교평가지표 및 평가종합의견\n- ① 학교평가 영역 및 평가 지표\n- ② 학교평가 결과보고서 중 종합의견 부분\n- 학교 : 원묵고등학교 |\n- 작성자 : 김미자 |\n- 확인자 : 황혜숙\n- 공시가이드"
+    }
+  ]
+}

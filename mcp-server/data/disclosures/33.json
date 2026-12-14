@@ -1,0 +1,623 @@
+{
+  "item": {
+    "categoryId": "2",
+    "categoryName": "교육여건",
+    "gsUrl": "/ei/pp/Pneipp_b33_s0p.do",
+    "gsHangmokCd": "33",
+    "gsHangmokNo": "15-마",
+    "gsHangmokNm": "학생·학부모 상담계획 및 실시 현황",
+    "gsBuryuCd": "JG160",
+    "jgBuryuCd": "JG150",
+    "jgHangmokCd": "61",
+    "jgGubun": "1"
+  },
+  "syncedAt": "2026-12-13T09:30:19.229Z",
+  "availableRounds": [
+    {
+      "value": "20261",
+      "year": "2026",
+      "chasu": "1",
+      "label": "(1차) 2026년 04월"
+    },
+    {
+      "value": "20251",
+      "year": "2025",
+      "chasu": "1",
+      "label": "(1차) 2025년 04월"
+    },
+    {
+      "value": "20241",
+      "year": "2024",
+      "chasu": "1",
+      "label": "(1차) 2024년 04월"
+    }
+  ],
+  "rounds": [
+    {
+      "roundKey": "20261",
+      "year": "2026",
+      "chasu": "1",
+      "label": "(1차) 2026년 04월",
+      "fetchedAt": "2026-12-13T09:30:19.634Z",
+      "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b33_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=33&GS_HANGMOK_NO=15-%EB%A7%88&GS_HANGMOK_NM=%ED%95%99%EC%83%9D%C2%B7%ED%95%99%EB%B6%80%EB%AA%A8+%EC%83%81%EB%8B%B4%EA%B3%84%ED%9A%8D+%EB%B0%8F+%EC%8B%A4%EC%8B%9C+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG160&JG_BURYU_CD=JG150&JG_HANGMOK_CD=61&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single",
+      "hasData": true,
+      "disclosureMeta": {},
+      "headings": [],
+      "tables": [
+        {
+          "caption": "Wee클래스 설치 및 상담전문가 상담 실시 현황",
+          "headers": [
+            "2025학년도",
+            "2025학년도 (2)",
+            "2025학년도 (3)"
+          ],
+          "headerRows": [
+            [
+              "2025학년도",
+              "2025학년도",
+              "2025학년도"
+            ]
+          ],
+          "rows": [
+            [
+              "구 분",
+              "설치여부",
+              "설치여부"
+            ],
+            [
+              "교내 Wee클래스",
+              "Y",
+              "Y"
+            ],
+            [
+              "구 분",
+              "실시여부",
+              "상담실적"
+            ],
+            [
+              "내부상담전문가",
+              "Y",
+              "619"
+            ],
+            [
+              "외부상담전문가",
+              "N",
+              "0"
+            ]
+          ],
+          "records": [
+            {
+              "2025학년도": "구 분",
+              "2025학년도 (2)": "설치여부",
+              "2025학년도 (3)": "설치여부"
+            },
+            {
+              "2025학년도": "교내 Wee클래스",
+              "2025학년도 (2)": "Y",
+              "2025학년도 (3)": "Y"
+            },
+            {
+              "2025학년도": "구 분",
+              "2025학년도 (2)": "실시여부",
+              "2025학년도 (3)": "상담실적"
+            },
+            {
+              "2025학년도": "내부상담전문가",
+              "2025학년도 (2)": "Y",
+              "2025학년도 (3)": "619"
+            },
+            {
+              "2025학년도": "외부상담전문가",
+              "2025학년도 (2)": "N",
+              "2025학년도 (3)": "0"
+            }
+          ]
+        },
+        {
+          "caption": "지역별 내부·외부 상담전문가 상담 실적 현황",
+          "headers": [
+            "구 분",
+            "내부상담사 상담실적",
+            "외부상담사 상담실적"
+          ],
+          "headerRows": [
+            [
+              "구 분",
+              "내부상담사 상담실적",
+              "외부상담사 상담실적"
+            ]
+          ],
+          "rows": [
+            [
+              "중랑구",
+              "504",
+              "31"
+            ],
+            [
+              "서울특별시",
+              "431",
+              "33"
+            ],
+            [
+              "전국",
+              "348",
+              "27"
+            ]
+          ],
+          "records": [
+            {
+              "구 분": "중랑구",
+              "내부상담사 상담실적": "504",
+              "외부상담사 상담실적": "31"
+            },
+            {
+              "구 분": "서울특별시",
+              "내부상담사 상담실적": "431",
+              "외부상담사 상담실적": "33"
+            },
+            {
+              "구 분": "전국",
+              "내부상담사 상담실적": "348",
+              "외부상담사 상담실적": "27"
+            }
+          ]
+        }
+      ],
+      "textSections": [
+        "15-마. 학생·학부모 상담계획 및 실시 현황",
+        "① 학생·학부모 상담 실시현황",
+        "② 학생·학부모 상담계획 및 학부모 상담주간 운영 계획",
+        "학교 : 원묵고등학교 |",
+        "작성자 : 최서연 |",
+        "확인자 : 전근완",
+        "공시가이드"
+      ],
+      "footnotes": [],
+      "attachments": [
+        {
+          "id": "33_2026_1_0",
+          "gsHangmokCd": "33",
+          "gsHangmokNo": "15-마",
+          "gsHangmokNm": "학생·학부모 상담계획 및 실시 현황",
+          "year": "2026",
+          "chasu": "1",
+          "roundLabel": "(1차) 2026년 04월",
+          "fileSeq": "0",
+          "fileName": "2026학년도 원묵고등학교 상담주간 운영 계획.hwp",
+          "extension": ".hwp",
+          "downloadUrl": "https://www.schoolinfo.go.kr/servlets/EiFileDownLoad.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&JG_BURYU_CD=JG150&JG_HANGMOK_CD=61&JG_GUBUN=1&JG_YEAR=2026&JG_CHASU=1&USE_YN=Y&FILE_SEQ=0",
+          "downloadParams": {
+            "SHL_IDF_CD": "c764ee83-d85c-4315-ac07-fd28c83d2463",
+            "JG_BURYU_CD": "JG150",
+            "JG_HANGMOK_CD": "61",
+            "JG_GUBUN": "1",
+            "JG_YEAR": "2026",
+            "JG_CHASU": "1",
+            "USE_YN": "Y",
+            "FILE_SEQ": "0"
+          },
+          "sizeBytes": 53248,
+          "localFilePath": "files\\33_2026_1_0.hwp",
+          "textFilePath": "attachments-text\\33_2026_1_0.txt",
+          "extractionStatus": "extracted",
+          "textLength": 1663,
+          "textPreview": "학생의 성장을 돕고, 보호자와 신뢰를 쌓는\n『학교상담주간』 운영 계획\n원묵고등학교\n추진 근거\n• 초·중등교육법 시행령 제36조의5 제3항\n• 교육관련기관의 정보공개에 관한 특례법 시행령 제3조\n• 2026 서울초등교육 및 서울중등교육\n추진 목적\n• 신학기 초 학생들의 학교생활 적응을 돕고, 마음건강이 우려되는 학생을 파악하여 심리적 안정을 찾고 소속감을 가질 수 있도록 지원, 필요시 위(Wee) 클래스나 외부기관 연계\n• 학교폭력 예방 및 아동학대, 가정폭력 등 가정 내 어려움을 겪는 학생을 조기 발견하여 안정적인 학교생활 및 가정"
+        },
+        {
+          "id": "33_2026_1_1",
+          "gsHangmokCd": "33",
+          "gsHangmokNo": "15-마",
+          "gsHangmokNm": "학생·학부모 상담계획 및 실시 현황",
+          "year": "2026",
+          "chasu": "1",
+          "roundLabel": "(1차) 2026년 04월",
+          "fileSeq": "1",
+          "fileName": "2026학년도 원묵고 위(Wee) 클래스 운영 계획.hwp",
+          "extension": ".hwp",
+          "downloadUrl": "https://www.schoolinfo.go.kr/servlets/EiFileDownLoad.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&JG_BURYU_CD=JG150&JG_HANGMOK_CD=61&JG_GUBUN=1&JG_YEAR=2026&JG_CHASU=1&USE_YN=Y&FILE_SEQ=1",
+          "downloadParams": {
+            "SHL_IDF_CD": "c764ee83-d85c-4315-ac07-fd28c83d2463",
+            "JG_BURYU_CD": "JG150",
+            "JG_HANGMOK_CD": "61",
+            "JG_GUBUN": "1",
+            "JG_YEAR": "2026",
+            "JG_CHASU": "1",
+            "USE_YN": "Y",
+            "FILE_SEQ": "1"
+          },
+          "sizeBytes": 279040,
+          "localFilePath": "files\\33_2026_1_1.hwp",
+          "textFilePath": "attachments-text\\33_2026_1_1.txt",
+          "extractionStatus": "extracted",
+          "textLength": 10776,
+          "textPreview": "2026학년도\n원묵고 위(Wee) 클래스 운영 계획\n2026. 3.\n원묵고등학교\n[ 상담복지부 ]\n1\n추진 근거\n위(Wee) 프로젝트 사업 관리‧운영에 관한 규정(교육부 훈령 제329호)\n초‧중등교육법 제19조의2(전문상담(순회)교사 배치)\n학생맞춤통합지원법 제11조(학생맞춤통합지원 등) 제1항의2\n2026년 학생성장 통합지원 사업(국가시책 특별교부금) 계획 안내\n(교육부 학생맞춤통합지원과-4138, 2025.11.3.)\n2026년 국가시책 특별교부금 사업(5-21 학폭대응) 계획 알림\n(교육부 학교폭력대책과-2897, 2025.1"
+        }
+      ],
+      "markdown": "# [15-마] 학생·학부모 상담계획 및 실시 현황 ((1차) 2026년 04월)\n- 분류: 교육여건\n- 항목코드: 33 (항목번호: 15-마)\n- 공시연도/차수: 2026 / (1차) 2026년 04월\n- 출처: https://www.schoolinfo.go.kr/ei/pp/Pneipp_b33_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=33&GS_HANGMOK_NO=15-%EB%A7%88&GS_HANGMOK_NM=%ED%95%99%EC%83%9D%C2%B7%ED%95%99%EB%B6%80%EB%AA%A8+%EC%83%81%EB%8B%B4%EA%B3%84%ED%9A%8D+%EB%B0%8F+%EC%8B%A4%EC%8B%9C+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG160&JG_BURYU_CD=JG150&JG_HANGMOK_CD=61&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single\n\n## 공시 표 데이터\n\n### Wee클래스 설치 및 상담전문가 상담 실시 현황\n| 2025학년도 | 2025학년도 (2) | 2025학년도 (3) |\n| --- | --- | --- |\n| 구 분 | 설치여부 | 설치여부 |\n| 교내 Wee클래스 | Y | Y |\n| 구 분 | 실시여부 | 상담실적 |\n| 내부상담전문가 | Y | 619 |\n| 외부상담전문가 | N | 0 |\n\n### 지역별 내부·외부 상담전문가 상담 실적 현황\n| 구 분 | 내부상담사 상담실적 | 외부상담사 상담실적 |\n| --- | --- | --- |\n| 중랑구 | 504 | 31 |\n| 서울특별시 | 431 | 33 |\n| 전국 | 348 | 27 |\n\n## 첨부파일 (2건)\n- `33_2026_1_0` **2026학년도 원묵고등학교 상담주간 운영 계획.hwp**\n- `33_2026_1_1` **2026학년도 원묵고 위(Wee) 클래스 운영 계획.hwp**\n\n## 본문 및 설명\n- 15-마. 학생·학부모 상담계획 및 실시 현황\n- ① 학생·학부모 상담 실시현황\n- ② 학생·학부모 상담계획 및 학부모 상담주간 운영 계획\n- 학교 : 원묵고등학교 |\n- 작성자 : 최서연 |\n- 확인자 : 전근완\n- 공시가이드"
+    },
+    {
+      "roundKey": "20251",
+      "year": "2025",
+      "chasu": "1",
+      "label": "(1차) 2025년 04월",
+      "fetchedAt": "2026-12-13T09:30:19.703Z",
+      "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b33_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=33&GS_HANGMOK_NO=15-%EB%A7%88&GS_HANGMOK_NM=%ED%95%99%EC%83%9D%C2%B7%ED%95%99%EB%B6%80%EB%AA%A8+%EC%83%81%EB%8B%B4%EA%B3%84%ED%9A%8D+%EB%B0%8F+%EC%8B%A4%EC%8B%9C+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG160&JG_BURYU_CD=JG150&JG_HANGMOK_CD=61&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=",
+      "hasData": true,
+      "disclosureMeta": {},
+      "headings": [],
+      "tables": [
+        {
+          "caption": "Wee클래스 설치 및 상담전문가 상담 실시 현황",
+          "headers": [
+            "2024학년도",
+            "2024학년도 (2)",
+            "2024학년도 (3)"
+          ],
+          "headerRows": [
+            [
+              "2024학년도",
+              "2024학년도",
+              "2024학년도"
+            ]
+          ],
+          "rows": [
+            [
+              "구 분",
+              "설치여부",
+              "설치여부"
+            ],
+            [
+              "교내 Wee클래스",
+              "Y",
+              "Y"
+            ],
+            [
+              "구 분",
+              "실시여부",
+              "상담실적"
+            ],
+            [
+              "내부상담전문가",
+              "Y",
+              "464"
+            ],
+            [
+              "외부상담전문가",
+              "Y",
+              "5"
+            ]
+          ],
+          "records": [
+            {
+              "2024학년도": "구 분",
+              "2024학년도 (2)": "설치여부",
+              "2024학년도 (3)": "설치여부"
+            },
+            {
+              "2024학년도": "교내 Wee클래스",
+              "2024학년도 (2)": "Y",
+              "2024학년도 (3)": "Y"
+            },
+            {
+              "2024학년도": "구 분",
+              "2024학년도 (2)": "실시여부",
+              "2024학년도 (3)": "상담실적"
+            },
+            {
+              "2024학년도": "내부상담전문가",
+              "2024학년도 (2)": "Y",
+              "2024학년도 (3)": "464"
+            },
+            {
+              "2024학년도": "외부상담전문가",
+              "2024학년도 (2)": "Y",
+              "2024학년도 (3)": "5"
+            }
+          ]
+        },
+        {
+          "caption": "지역별 내부·외부 상담전문가 상담 실적 현황",
+          "headers": [
+            "구 분",
+            "내부상담사 상담실적",
+            "외부상담사 상담실적"
+          ],
+          "headerRows": [
+            [
+              "구 분",
+              "내부상담사 상담실적",
+              "외부상담사 상담실적"
+            ]
+          ],
+          "rows": [
+            [
+              "중랑구",
+              "499",
+              "30"
+            ],
+            [
+              "서울특별시",
+              "436",
+              "37"
+            ],
+            [
+              "전국",
+              "347",
+              "25"
+            ]
+          ],
+          "records": [
+            {
+              "구 분": "중랑구",
+              "내부상담사 상담실적": "499",
+              "외부상담사 상담실적": "30"
+            },
+            {
+              "구 분": "서울특별시",
+              "내부상담사 상담실적": "436",
+              "외부상담사 상담실적": "37"
+            },
+            {
+              "구 분": "전국",
+              "내부상담사 상담실적": "347",
+              "외부상담사 상담실적": "25"
+            }
+          ]
+        }
+      ],
+      "textSections": [
+        "15-마. 학생·학부모 상담계획 및 실시 현황",
+        "① 학생·학부모 상담 실시현황",
+        "② 학생·학부모 상담계획 및 학부모 상담주간 운영 계획",
+        "학교 : 원묵고등학교 |",
+        "작성자 : 이선숙 |",
+        "확인자 : 전근완",
+        "공시가이드"
+      ],
+      "footnotes": [],
+      "attachments": [
+        {
+          "id": "33_2025_1_0",
+          "gsHangmokCd": "33",
+          "gsHangmokNo": "15-마",
+          "gsHangmokNm": "학생·학부모 상담계획 및 실시 현황",
+          "year": "2025",
+          "chasu": "1",
+          "roundLabel": "(1차) 2025년 04월",
+          "fileSeq": "0",
+          "fileName": "2025학년도 원묵고등학교 상담주간 운영 계획_정보공시.pdf",
+          "extension": ".pdf",
+          "downloadUrl": "https://www.schoolinfo.go.kr/servlets/EiFileDownLoad.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&JG_BURYU_CD=JG150&JG_HANGMOK_CD=61&JG_GUBUN=1&JG_YEAR=2025&JG_CHASU=1&USE_YN=Y&FILE_SEQ=0",
+          "downloadParams": {
+            "SHL_IDF_CD": "c764ee83-d85c-4315-ac07-fd28c83d2463",
+            "JG_BURYU_CD": "JG150",
+            "JG_HANGMOK_CD": "61",
+            "JG_GUBUN": "1",
+            "JG_YEAR": "2025",
+            "JG_CHASU": "1",
+            "USE_YN": "Y",
+            "FILE_SEQ": "0"
+          },
+          "sizeBytes": 215776,
+          "localFilePath": "files\\33_2025_1_0.pdf",
+          "extractionStatus": "extracted",
+          "textFilePath": "attachments-text\\33_2025_1_0.txt",
+          "textLength": 2317,
+          "textPreview": "--- Page 1 ---\n학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 , , , , , , , , , , , , , , , , , , 학생의 성장을 돕고, 보호자와 보호자와 보호자와 보호자와 보호자와 보호자와 보호자와 보호자와"
+        },
+        {
+          "id": "33_2025_1_1",
+          "gsHangmokCd": "33",
+          "gsHangmokNo": "15-마",
+          "gsHangmokNm": "학생·학부모 상담계획 및 실시 현황",
+          "year": "2025",
+          "chasu": "1",
+          "roundLabel": "(1차) 2025년 04월",
+          "fileSeq": "1",
+          "fileName": "2025년도 원묵 위(Wee) 클래스 운영 계획_정보공시.pdf",
+          "extension": ".pdf",
+          "downloadUrl": "https://www.schoolinfo.go.kr/servlets/EiFileDownLoad.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&JG_BURYU_CD=JG150&JG_HANGMOK_CD=61&JG_GUBUN=1&JG_YEAR=2025&JG_CHASU=1&USE_YN=Y&FILE_SEQ=1",
+          "downloadParams": {
+            "SHL_IDF_CD": "c764ee83-d85c-4315-ac07-fd28c83d2463",
+            "JG_BURYU_CD": "JG150",
+            "JG_HANGMOK_CD": "61",
+            "JG_GUBUN": "1",
+            "JG_YEAR": "2025",
+            "JG_CHASU": "1",
+            "USE_YN": "Y",
+            "FILE_SEQ": "1"
+          },
+          "sizeBytes": 527764,
+          "localFilePath": "files\\33_2025_1_1.pdf",
+          "extractionStatus": "extracted",
+          "textFilePath": "attachments-text\\33_2025_1_1.txt",
+          "textLength": 4427,
+          "textPreview": "--- Page 1 ---\n2025년도\n원묵 위(Wee) 클래스 운영 계획\n2025. 3.\n원 묵 고 등 학 교\n[ 상담복지부 ]\n\n--- Page 2 ---\n- 2 -\n1 추진 근거\n위(Wee) 프로젝트 사업 관리‧운영에 관한 규정(교육부 훈령 제329호)\n초‧중등교육법 제19조의2(전문상담(순회)교사 배치)\n학생 맞춤형 마음건강 통합지원방안(교육부 사회정서지원과, 2024.8.16.)\n2025년 국가시책 특별교부금 사업(5-23 학폭대응) 계획 알림\n(교육부 학교폭력대책과-2701, 2024.9.19.)\n2025년 학생성장 통합"
+        }
+      ],
+      "markdown": "# [15-마] 학생·학부모 상담계획 및 실시 현황 ((1차) 2025년 04월)\n- 분류: 교육여건\n- 항목코드: 33 (항목번호: 15-마)\n- 공시연도/차수: 2025 / (1차) 2025년 04월\n- 출처: https://www.schoolinfo.go.kr/ei/pp/Pneipp_b33_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=33&GS_HANGMOK_NO=15-%EB%A7%88&GS_HANGMOK_NM=%ED%95%99%EC%83%9D%C2%B7%ED%95%99%EB%B6%80%EB%AA%A8+%EC%83%81%EB%8B%B4%EA%B3%84%ED%9A%8D+%EB%B0%8F+%EC%8B%A4%EC%8B%9C+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG160&JG_BURYU_CD=JG150&JG_HANGMOK_CD=61&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=\n\n## 공시 표 데이터\n\n### Wee클래스 설치 및 상담전문가 상담 실시 현황\n| 2024학년도 | 2024학년도 (2) | 2024학년도 (3) |\n| --- | --- | --- |\n| 구 분 | 설치여부 | 설치여부 |\n| 교내 Wee클래스 | Y | Y |\n| 구 분 | 실시여부 | 상담실적 |\n| 내부상담전문가 | Y | 464 |\n| 외부상담전문가 | Y | 5 |\n\n### 지역별 내부·외부 상담전문가 상담 실적 현황\n| 구 분 | 내부상담사 상담실적 | 외부상담사 상담실적 |\n| --- | --- | --- |\n| 중랑구 | 499 | 30 |\n| 서울특별시 | 436 | 37 |\n| 전국 | 347 | 25 |\n\n## 첨부파일 (2건)\n- `33_2025_1_0` **2025학년도 원묵고등학교 상담주간 운영 계획_정보공시.pdf**\n- `33_2025_1_1` **2025년도 원묵 위(Wee) 클래스 운영 계획_정보공시.pdf**\n\n## 본문 및 설명\n- 15-마. 학생·학부모 상담계획 및 실시 현황\n- ① 학생·학부모 상담 실시현황\n- ② 학생·학부모 상담계획 및 학부모 상담주간 운영 계획\n- 학교 : 원묵고등학교 |\n- 작성자 : 이선숙 |\n- 확인자 : 전근완\n- 공시가이드"
+    },
+    {
+      "roundKey": "20241",
+      "year": "2024",
+      "chasu": "1",
+      "label": "(1차) 2024년 04월",
+      "fetchedAt": "2026-12-13T09:30:20.080Z",
+      "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b33_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=33&GS_HANGMOK_NO=15-%EB%A7%88&GS_HANGMOK_NM=%ED%95%99%EC%83%9D%C2%B7%ED%95%99%EB%B6%80%EB%AA%A8+%EC%83%81%EB%8B%B4%EA%B3%84%ED%9A%8D+%EB%B0%8F+%EC%8B%A4%EC%8B%9C+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG160&JG_BURYU_CD=JG150&JG_HANGMOK_CD=61&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=",
+      "hasData": true,
+      "disclosureMeta": {},
+      "headings": [],
+      "tables": [
+        {
+          "caption": "Wee클래스 설치 및 상담전문가 상담 실시 현황",
+          "headers": [
+            "2023학년도",
+            "2023학년도 (2)",
+            "2023학년도 (3)"
+          ],
+          "headerRows": [
+            [
+              "2023학년도",
+              "2023학년도",
+              "2023학년도"
+            ]
+          ],
+          "rows": [
+            [
+              "구 분",
+              "실시여부",
+              "상담실적"
+            ],
+            [
+              "내부상담전문가",
+              "Y",
+              "430"
+            ],
+            [
+              "외부상담전문가",
+              "Y",
+              "4"
+            ]
+          ],
+          "records": [
+            {
+              "2023학년도": "구 분",
+              "2023학년도 (2)": "실시여부",
+              "2023학년도 (3)": "상담실적"
+            },
+            {
+              "2023학년도": "내부상담전문가",
+              "2023학년도 (2)": "Y",
+              "2023학년도 (3)": "430"
+            },
+            {
+              "2023학년도": "외부상담전문가",
+              "2023학년도 (2)": "Y",
+              "2023학년도 (3)": "4"
+            }
+          ]
+        },
+        {
+          "caption": "지역별 내부·외부 상담전문가 상담 실적 현황",
+          "headers": [
+            "구 분",
+            "내부상담사 상담실적",
+            "외부상담사 상담실적"
+          ],
+          "headerRows": [
+            [
+              "구 분",
+              "내부상담사 상담실적",
+              "외부상담사 상담실적"
+            ]
+          ],
+          "rows": [
+            [
+              "중랑구",
+              "481",
+              "34"
+            ],
+            [
+              "서울특별시",
+              "435",
+              "39"
+            ],
+            [
+              "전국",
+              "346",
+              "28"
+            ]
+          ],
+          "records": [
+            {
+              "구 분": "중랑구",
+              "내부상담사 상담실적": "481",
+              "외부상담사 상담실적": "34"
+            },
+            {
+              "구 분": "서울특별시",
+              "내부상담사 상담실적": "435",
+              "외부상담사 상담실적": "39"
+            },
+            {
+              "구 분": "전국",
+              "내부상담사 상담실적": "346",
+              "외부상담사 상담실적": "28"
+            }
+          ]
+        }
+      ],
+      "textSections": [
+        "15-마. 학생·학부모 상담계획 및 실시 현황",
+        "① 학생·학부모 상담 실시현황",
+        "② 학생·학부모 상담계획 및 학부모 상담주간 운영 계획",
+        "학교 : 원묵고등학교 |",
+        "작성자 : 이선숙 |",
+        "확인자 : 김재완",
+        "공시가이드"
+      ],
+      "footnotes": [],
+      "attachments": [
+        {
+          "id": "33_2024_1_0",
+          "gsHangmokCd": "33",
+          "gsHangmokNo": "15-마",
+          "gsHangmokNm": "학생·학부모 상담계획 및 실시 현황",
+          "year": "2024",
+          "chasu": "1",
+          "roundLabel": "(1차) 2024년 04월",
+          "fileSeq": "0",
+          "fileName": "2024학년도 원묵고 학부모 상담주간 운영계획.hwp",
+          "extension": ".hwp",
+          "downloadUrl": "https://www.schoolinfo.go.kr/servlets/EiFileDownLoad.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&JG_BURYU_CD=JG150&JG_HANGMOK_CD=61&JG_GUBUN=1&JG_YEAR=2024&JG_CHASU=1&USE_YN=Y&FILE_SEQ=0",
+          "downloadParams": {
+            "SHL_IDF_CD": "c764ee83-d85c-4315-ac07-fd28c83d2463",
+            "JG_BURYU_CD": "JG150",
+            "JG_HANGMOK_CD": "61",
+            "JG_GUBUN": "1",
+            "JG_YEAR": "2024",
+            "JG_CHASU": "1",
+            "USE_YN": "Y",
+            "FILE_SEQ": "0"
+          },
+          "sizeBytes": 180224,
+          "localFilePath": "files\\33_2024_1_0.hwp",
+          "textFilePath": "attachments-text\\33_2024_1_0.txt",
+          "extractionStatus": "extracted",
+          "textLength": 3107,
+          "textPreview": "학생의 성장을 돕고, 보호자와 신뢰를 쌓는\n『학교상담주간』 운영 계획\n원묵고등학교 생활안전부\n추진 근거\n○ 초·중등교육법 시행령 제36조의5 제3항\n○ 교육관련기관의 정보공개에 관한 특례법 시행령 제3조\n○ 2024학년도 위(Wee) 클래스 운영 계획\n추진 목적\n○ 신학년 학생들의 학교생활 적응 지원을 위해 학생·보호자 대상 대면·비대면 상담 실시\n○ 마음건강이 염려되는 학생을 선제적으로 파악하여 심리적 안정 지원 및 소속감 함양, 필요 시 위(Wee) 클래스 또는 외부기관 연계를 통한 지원\n○ 학교폭력 예방 및 아동학대, 가정폭력"
+        },
+        {
+          "id": "33_2024_1_1",
+          "gsHangmokCd": "33",
+          "gsHangmokNo": "15-마",
+          "gsHangmokNm": "학생·학부모 상담계획 및 실시 현황",
+          "year": "2024",
+          "chasu": "1",
+          "roundLabel": "(1차) 2024년 04월",
+          "fileSeq": "1",
+          "fileName": "2024학년도 원묵고 학생학부모 상담계획.hwp",
+          "extension": ".hwp",
+          "downloadUrl": "https://www.schoolinfo.go.kr/servlets/EiFileDownLoad.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&JG_BURYU_CD=JG150&JG_HANGMOK_CD=61&JG_GUBUN=1&JG_YEAR=2024&JG_CHASU=1&USE_YN=Y&FILE_SEQ=1",
+          "downloadParams": {
+            "SHL_IDF_CD": "c764ee83-d85c-4315-ac07-fd28c83d2463",
+            "JG_BURYU_CD": "JG150",
+            "JG_HANGMOK_CD": "61",
+            "JG_GUBUN": "1",
+            "JG_YEAR": "2024",
+            "JG_CHASU": "1",
+            "USE_YN": "Y",
+            "FILE_SEQ": "1"
+          },
+          "sizeBytes": 487424,
+          "localFilePath": "files\\33_2024_1_1.hwp",
+          "textFilePath": "attachments-text\\33_2024_1_1.txt",
+          "extractionStatus": "extracted",
+          "textLength": 4459,
+          "textPreview": "2024년도\n원묵 위(Wee) 클래스 운영 계획\n2024. 3.\n원묵고등학교\n[ 생활안전교육부 ]\n1\n추진 근거\n『학교안전통합시스템 구축(Wee 프로젝트)』 국정과제 선정(2008.4)\n교육부 훈령 제329호「위(Wee) 프로젝트 사업 관리・운영에 관한 규정」\n초・중등교육법 제19조의2(전문상담(순회)교사 배치)\n학교폭력예방 및 대책에 관한 법률 제14조의1(전문상담교사 배치 및 상담실 설치)\n2024 서울교육 주요업무(정책·안전기획관-55, 2024.1.2.)\n2024 위(Wee) 프로젝트 운영 계획\n2\n추진 목적\n학교폭력, 부적"
+        }
+      ],
+      "markdown": "# [15-마] 학생·학부모 상담계획 및 실시 현황 ((1차) 2024년 04월)\n- 분류: 교육여건\n- 항목코드: 33 (항목번호: 15-마)\n- 공시연도/차수: 2024 / (1차) 2024년 04월\n- 출처: https://www.schoolinfo.go.kr/ei/pp/Pneipp_b33_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=33&GS_HANGMOK_NO=15-%EB%A7%88&GS_HANGMOK_NM=%ED%95%99%EC%83%9D%C2%B7%ED%95%99%EB%B6%80%EB%AA%A8+%EC%83%81%EB%8B%B4%EA%B3%84%ED%9A%8D+%EB%B0%8F+%EC%8B%A4%EC%8B%9C+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG160&JG_BURYU_CD=JG150&JG_HANGMOK_CD=61&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=\n\n## 공시 표 데이터\n\n### Wee클래스 설치 및 상담전문가 상담 실시 현황\n| 2023학년도 | 2023학년도 (2) | 2023학년도 (3) |\n| --- | --- | --- |\n| 구 분 | 실시여부 | 상담실적 |\n| 내부상담전문가 | Y | 430 |\n| 외부상담전문가 | Y | 4 |\n\n### 지역별 내부·외부 상담전문가 상담 실적 현황\n| 구 분 | 내부상담사 상담실적 | 외부상담사 상담실적 |\n| --- | --- | --- |\n| 중랑구 | 481 | 34 |\n| 서울특별시 | 435 | 39 |\n| 전국 | 346 | 28 |\n\n## 첨부파일 (2건)\n- `33_2024_1_0` **2024학년도 원묵고 학부모 상담주간 운영계획.hwp**\n- `33_2024_1_1` **2024학년도 원묵고 학생학부모 상담계획.hwp**\n\n## 본문 및 설명\n- 15-마. 학생·학부모 상담계획 및 실시 현황\n- ① 학생·학부모 상담 실시현황\n- ② 학생·학부모 상담계획 및 학부모 상담주간 운영 계획\n- 학교 : 원묵고등학교 |\n- 작성자 : 이선숙 |\n- 확인자 : 김재완\n- 공시가이드"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "item": {
+    "categoryId": "6",
+    "categoryName": "학업성취사항",
+    "gsUrl": "/ei/pp/Pneipp_b44_s0p.do",
+    "gsHangmokCd": "44",
+    "gsHangmokNo": "4-나",
+    "gsHangmokNm": "교과별 학업성취 사항",
+    "gsBuryuCd": "JG220",
+    "jgBuryuCd": "JG040",
+    "jgHangmokCd": "15",
+    "jgGubun": "1"
+  },
+  "syncedAt": "2026-12-13T09:29:13.393Z",
+  "availableRounds": [],
+  "rounds": [
+    {
+      "roundKey": "2026",
+      "year": "2026",
+      "chasu": "",
+      "label": "2026년",
+      "fetchedAt": "2026-12-13T09:29:21.373Z",
+      "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b44_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=44&GS_HANGMOK_NO=4-%EB%82%98&GS_HANGMOK_NM=%EA%B5%90%EA%B3%BC%EB%B3%84+%ED%95%99%EC%97%85%EC%84%B1%EC%B7%A8+%EC%82%AC%ED%95%AD&GS_BURYU_CD=JG220&JG_BURYU_CD=JG040&JG_HANGMOK_CD=15&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single",
+      "hasData": false,
+      "disclosureMeta": {},
+      "headings": [],
+      "tables": [],
+      "textSections": [],
+      "footnotes": [],
+      "attachments": [],
+      "markdown": "# [4-나] 교과별 학업성취 사항 (2026년)\n- 분류: 학업성취사항\n- 항목코드: 44 (항목번호: 4-나)\n- 공시연도/차수: 2026 / 2026년\n- 출처: https://www.schoolinfo.go.kr/ei/pp/Pneipp_b44_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=44&GS_HANGMOK_NO=4-%EB%82%98&GS_HANGMOK_NM=%EA%B5%90%EA%B3%BC%EB%B3%84+%ED%95%99%EC%97%85%EC%84%B1%EC%B7%A8+%EC%82%AC%ED%95%AD&GS_BURYU_CD=JG220&JG_BURYU_CD=JG040&JG_HANGMOK_CD=15&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single"
+    },
+    {
+      "roundKey": "2025",
+      "year": "2025",
+      "chasu": "",
+      "label": "2025년",
+      "fetchedAt": "2026-12-13T09:29:21.444Z",
+      "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b44_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=44&GS_HANGMOK_NO=4-%EB%82%98&GS_HANGMOK_NM=%EA%B5%90%EA%B3%BC%EB%B3%84+%ED%95%99%EC%97%85%EC%84%B1%EC%B7%A8+%EC%82%AC%ED%95%AD&GS_BURYU_CD=JG220&JG_BURYU_CD=JG040&JG_HANGMOK_CD=15&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single",
+      "hasData": false,
+      "disclosureMeta": {},
+      "headings": [],
+      "tables": [],
+      "textSections": [],
+      "footnotes": [],
+      "attachments": [],
+      "markdown": "# [4-나] 교과별 학업성취 사항 (2025년)\n- 분류: 학업성취사항\n- 항목코드: 44 (항목번호: 4-나)\n- 공시연도/차수: 2025 / 2025년\n- 출처: https://www.schoolinfo.go.kr/ei/pp/Pneipp_b44_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=44&GS_HANGMOK_NO=4-%EB%82%98&GS_HANGMOK_NM=%EA%B5%90%EA%B3%BC%EB%B3%84+%ED%95%99%EC%97%85%EC%84%B1%EC%B7%A8+%EC%82%AC%ED%95%AD&GS_BURYU_CD=JG220&JG_BURYU_CD=JG040&JG_HANGMOK_CD=15&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single"
+    },
+    {
+      "roundKey": "2024",
+      "year": "2024",
+      "chasu": "",
+      "label": "2024년",
+      "fetchedAt": "2026-12-13T09:29:21.491Z",
+      "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b44_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=44&GS_HANGMOK_NO=4-%EB%82%98&GS_HANGMOK_NM=%EA%B5%90%EA%B3%BC%EB%B3%84+%ED%95%99%EC%97%85%EC%84%B1%EC%B7%A8+%EC%82%AC%ED%95%AD&GS_BURYU_CD=JG220&JG_BURYU_CD=JG040&JG_HANGMOK_CD=15&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single",
+      "hasData": false,
+      "disclosureMeta": {},
+      "headings": [],
+      "tables": [],
+      "textSections": [],
+      "footnotes": [],
+      "attachments": [],
+      "markdown": "# [4-나] 교과별 학업성취 사항 (2024년)\n- 분류: 학업성취사항\n- 항목코드: 44 (항목번호: 4-나)\n- 공시연도/차수: 2024 / 2024년\n- 출처: https://www.schoolinfo.go.kr/ei/pp/Pneipp_b44_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=44&GS_HANGMOK_NO=4-%EB%82%98&GS_HANGMOK_NM=%EA%B5%90%EA%B3%BC%EB%B3%84+%ED%95%99%EC%97%85%EC%84%B1%EC%B7%A8+%EC%82%AC%ED%95%AD&GS_BURYU_CD=JG220&JG_BURYU_CD=JG040&JG_HANGMOK_CD=15&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single"
+    }
+  ]
+}
