@@ -11,7 +11,7 @@
     "jgHangmokCd": "82",
     "jgGubun": "1"
   },
-  "syncedAt": "2026-12-13T09:29:13.393Z",
+  "syncedAt": "2026-12-20T21:59:41.621Z",
   "availableRounds": [
     {
       "value": "20263",
@@ -56,7 +56,7 @@
       "year": "2026",
       "chasu": "3",
       "label": "(3차) 2026년 09월",
-      "fetchedAt": "2026-12-13T09:29:13.803Z",
+      "fetchedAt": "2026-12-20T21:59:46.100Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b50_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=50&GS_HANGMOK_NO=2-%EB%8B%A4&GS_HANGMOK_NM=%EC%88%98%EC%97%85%EA%B3%B5%EA%B0%9C+%EA%B3%84%ED%9A%8D&GS_BURYU_CD=JG100&JG_BURYU_CD=JG020&JG_HANGMOK_CD=82&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single",
       "hasData": true,
       "disclosureMeta": {},
@@ -94,9 +94,9 @@
             "FILE_SEQ": "0"
           },
           "sizeBytes": 164864,
-          "localFilePath": "files\\50_2026_3_0.hwp",
+          "localFilePath": "files/50_2026_3_0.hwp",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\50_2026_3_0.txt",
+          "textFilePath": "attachments-text/50_2026_3_0.txt",
           "textLength": 1584,
           "textPreview": "제26-142호\n가 정 통 신\n전\n화\n교무실\n02-3422-3573\n연구부\n행정실\n02-3422-5700\n2026학년도 2학기 수업 공개의 날 운영 안내\n학부모님 안녕하십니까?\n우리 학교의 교육활동에 항상 협조와 응원을 아끼지 않는 학부모님의 사랑과 관심에 진심으로 감사드립니다.\n교육활동에 참여하는 자녀의 모습을 학부모님께 공개하는 행사에 관하여 안내 드립니다. 본교에서는 평소 궁금해하시는 자녀의 학교생활에 관하여 유익한 정보를 제공하고자, 아래와 같은 일정으로 「수업 공개의 날」을 준비하고 있습니다. 이번 행사를 통해 학교 교육에"
         }
@@ -108,7 +108,7 @@
       "year": "2026",
       "chasu": "1",
       "label": "(1차) 2026년 04월",
-      "fetchedAt": "2026-12-13T09:29:13.881Z",
+      "fetchedAt": "2026-12-20T21:59:46.274Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b50_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=50&GS_HANGMOK_NO=2-%EB%8B%A4&GS_HANGMOK_NM=%EC%88%98%EC%97%85%EA%B3%B5%EA%B0%9C+%EA%B3%84%ED%9A%8D&GS_BURYU_CD=JG100&JG_BURYU_CD=JG020&JG_HANGMOK_CD=82&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=",
       "hasData": true,
       "disclosureMeta": {},
@@ -146,9 +146,9 @@
             "FILE_SEQ": "1"
           },
           "sizeBytes": 62976,
-          "localFilePath": "files\\50_2026_1_1.hwp",
+          "localFilePath": "files/50_2026_1_1.hwp",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\50_2026_1_1.txt",
+          "textFilePath": "attachments-text/50_2026_1_1.txt",
           "textLength": 1289,
           "textPreview": "2026학년도\n수업 공개 계획 (안)\n연구부\nI\n추진 근거\n2026학년도 원묵고등학교 학교 교육 계획\n2\n추진 배경 및 목적\n행복한 수업을 위한 교사들의 자발적인 수업 혁신 노력 지원\n3\n추진 방침\n자기 장학 및 동료 장학을 위한 수업 동영상 촬영\n4\n세부 추진계획\n‘수업 나눔·성장’을 위한 수업 동영상 촬영 또는 실제 수업 공개 및 촬영\n1) 기간: 2026년 3월~12월\n2) 운영: 해당 연도 부임 교사 및 신청 교사를 대상으로 교실 현장 수업 동영상 촬영(연1회)\n3) 방법: 학년 초 교과협의회를 통해 수업 촬영 교사에 대한 "
         }
@@ -160,7 +160,7 @@
       "year": "2025",
       "chasu": "3",
       "label": "(3차) 2025년 09월",
-      "fetchedAt": "2026-12-13T09:29:13.913Z",
+      "fetchedAt": "2026-12-20T21:59:46.445Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b50_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=50&GS_HANGMOK_NO=2-%EB%8B%A4&GS_HANGMOK_NM=%EC%88%98%EC%97%85%EA%B3%B5%EA%B0%9C+%EA%B3%84%ED%9A%8D&GS_BURYU_CD=JG100&JG_BURYU_CD=JG020&JG_HANGMOK_CD=82&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=3&POP_YN=",
       "hasData": true,
       "disclosureMeta": {},
@@ -198,9 +198,9 @@
             "FILE_SEQ": "0"
           },
           "sizeBytes": 58368,
-          "localFilePath": "files\\50_2025_3_0.hwp",
+          "localFilePath": "files/50_2025_3_0.hwp",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\50_2025_3_0.txt",
+          "textFilePath": "attachments-text/50_2025_3_0.txt",
           "textLength": 1620,
           "textPreview": "2025학년도\n수업 공개 계획(안)\n연구부\nI\n추진 근거\n2025학년도 원묵고등학교 학교 교육 계획\n2025학년도 원묵고등학교 자율장학 계획(안)\n2\n추진 배경 및 목적\n행복한 수업을 위한 교사들의 자발적인 수업 혁신 노력 지원\n3\n추진 방침\n자기 장학 및 동료 장학을 위한 수업 동영상 촬영\n4\n세부 추진계획\n‘수업 나눔·성장’을 위한 수업 동영상 촬영 또는 실제 수업 공개 및 촬영\n1) 기간: 2025년 3월~12월\n2) 운영: 해당 년도 부임 교사 및 신청 교사를 대상으로 교실 현장 수업 동영상 촬영(연 1회)\n3) 방법: 학년"
         }
@@ -212,7 +212,7 @@
       "year": "2025",
       "chasu": "1",
       "label": "(1차) 2025년 04월",
-      "fetchedAt": "2026-12-13T09:29:13.965Z",
+      "fetchedAt": "2026-12-20T21:59:48.018Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b50_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=50&GS_HANGMOK_NO=2-%EB%8B%A4&GS_HANGMOK_NM=%EC%88%98%EC%97%85%EA%B3%B5%EA%B0%9C+%EA%B3%84%ED%9A%8D&GS_BURYU_CD=JG100&JG_BURYU_CD=JG020&JG_HANGMOK_CD=82&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=",
       "hasData": true,
       "disclosureMeta": {},
@@ -250,9 +250,9 @@
             "FILE_SEQ": "2"
           },
           "sizeBytes": 58368,
-          "localFilePath": "files\\50_2025_1_2.hwp",
+          "localFilePath": "files/50_2025_1_2.hwp",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\50_2025_1_2.txt",
+          "textFilePath": "attachments-text/50_2025_1_2.txt",
           "textLength": 1620,
           "textPreview": "2025학년도\n수업 공개 계획(안)\n연구부\nI\n추진 근거\n2025학년도 원묵고등학교 학교 교육 계획\n2025학년도 원묵고등학교 자율장학 계획(안)\n2\n추진 배경 및 목적\n행복한 수업을 위한 교사들의 자발적인 수업 혁신 노력 지원\n3\n추진 방침\n자기 장학 및 동료 장학을 위한 수업 동영상 촬영\n4\n세부 추진계획\n‘수업 나눔·성장’을 위한 수업 동영상 촬영 또는 실제 수업 공개 및 촬영\n1) 기간: 2025년 3월~12월\n2) 운영: 해당 년도 부임 교사 및 신청 교사를 대상으로 교실 현장 수업 동영상 촬영(연 1회)\n3) 방법: 학년"
         }
@@ -264,7 +264,7 @@
       "year": "2024",
       "chasu": "3",
       "label": "(3차) 2024년 09월",
-      "fetchedAt": "2026-12-13T09:29:14.002Z",
+      "fetchedAt": "2026-12-20T21:59:48.198Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b50_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=50&GS_HANGMOK_NO=2-%EB%8B%A4&GS_HANGMOK_NM=%EC%88%98%EC%97%85%EA%B3%B5%EA%B0%9C+%EA%B3%84%ED%9A%8D&GS_BURYU_CD=JG100&JG_BURYU_CD=JG020&JG_HANGMOK_CD=82&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=3&POP_YN=",
       "hasData": true,
       "disclosureMeta": {},
@@ -302,9 +302,9 @@
             "FILE_SEQ": "0"
           },
           "sizeBytes": 63488,
-          "localFilePath": "files\\50_2024_3_0.hwp",
+          "localFilePath": "files/50_2024_3_0.hwp",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\50_2024_3_0.txt",
+          "textFilePath": "attachments-text/50_2024_3_0.txt",
           "textLength": 1663,
           "textPreview": "2024학년도\n원묵고등학교 수업 공개 계획(안)\n교육연구부\nI\n추진 근거\n2024학년도 원묵고등학교 학교 교육 계획\n2024학년도 원묵고등학교 자율장학 계획(안)\n2\n추진 배경 및 목적\n행복한 수업을 위한 교사들의 자발적인 수업 혁신 노력 지원\n3\n추진 방침\n자기 장학 및 동료 장학을 위한 수업 동영상 촬영\n4\n세부 추진계획\n‘수업 나눔·성장’을 위한 수업 동영상 촬영 또는 실제 수업 공개 및 촬영\n1) 기간: 2024년 3월~12월\n2) 운영: 해당 년도 부임 교사 및 신청 교사를 대상으로 교실 현장 수업 동영상 촬영(연 1회)\n"
         }
@@ -316,7 +316,7 @@
       "year": "2024",
       "chasu": "1",
       "label": "(1차) 2024년 04월",
-      "fetchedAt": "2026-12-13T09:29:17.995Z",
+      "fetchedAt": "2026-12-20T21:59:48.387Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b50_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=50&GS_HANGMOK_NO=2-%EB%8B%A4&GS_HANGMOK_NM=%EC%88%98%EC%97%85%EA%B3%B5%EA%B0%9C+%EA%B3%84%ED%9A%8D&GS_BURYU_CD=JG100&JG_BURYU_CD=JG020&JG_HANGMOK_CD=82&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=",
       "hasData": true,
       "disclosureMeta": {},
@@ -354,9 +354,9 @@
             "FILE_SEQ": "0"
           },
           "sizeBytes": 60416,
-          "localFilePath": "files\\50_2024_1_0.hwp",
+          "localFilePath": "files/50_2024_1_0.hwp",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\50_2024_1_0.txt",
+          "textFilePath": "attachments-text/50_2024_1_0.txt",
           "textLength": 1663,
           "textPreview": "2024학년도\n원묵고등학교 수업 공개 계획(안)\n교육연구부\nI\n추진 근거\n2024학년도 원묵고등학교 학교 교육 계획\n2024학년도 원묵고등학교 자율장학 계획(안)\n2\n추진 배경 및 목적\n행복한 수업을 위한 교사들의 자발적인 수업 혁신 노력 지원\n3\n추진 방침\n자기 장학 및 동료 장학을 위한 수업 동영상 촬영\n4\n세부 추진계획\n‘수업 나눔·성장’을 위한 수업 동영상 촬영 또는 실제 수업 공개 및 촬영\n1) 기간: 2024년 3월~12월\n2) 운영: 해당 년도 부임 교사 및 신청 교사를 대상으로 교실 현장 수업 동영상 촬영(연 1회)\n"
         }

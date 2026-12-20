@@ -11,7 +11,7 @@
     "jgHangmokCd": "20",
     "jgGubun": "1"
   },
-  "syncedAt": "2026-12-13T09:29:13.393Z",
+  "syncedAt": "2026-12-20T21:59:41.621Z",
   "availableRounds": [
     {
       "value": "20262",
@@ -38,7 +38,7 @@
       "year": "2026",
       "chasu": "2",
       "label": "(2차) 2026년 05월",
-      "fetchedAt": "2026-12-13T09:29:18.664Z",
+      "fetchedAt": "2026-12-20T21:59:50.395Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b28_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=28&GS_HANGMOK_NO=5-%EB%8B%A4&GS_HANGMOK_NM=%ED%95%99%EA%B5%90%EC%8B%9C%EC%84%A4+%EA%B0%9C%EB%B0%A9%EC%97%90+%EA%B4%80%ED%95%9C+%EC%82%AC%ED%95%AD&GS_BURYU_CD=JG140&JG_BURYU_CD=JG050&JG_HANGMOK_CD=20&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single",
       "hasData": true,
       "disclosureMeta": {},
@@ -124,9 +124,9 @@
             "FILE_SEQ": "1"
           },
           "sizeBytes": 98304,
-          "localFilePath": "files\\28_2026_2_1.hwp",
+          "localFilePath": "files/28_2026_2_1.hwp",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\28_2026_2_1.txt",
+          "textFilePath": "attachments-text/28_2026_2_1.txt",
           "textLength": 401,
           "textPreview": "학교시설 일시사용 허가 신청서\n신  청  인\n성 명\n영안교회\n전 화\n주 소\n서울시 중랑구 묵1동 21\nFAX\n사용 시설명\n1층주차장 및 운동장\n사용 목적\n주차\n사용 기간\n2026. 3. 1. ~ 2027. 2. 28 (매주 일요일)\n대상별\n1층주차장\n운동장\n사용시간\n09:00 ~ 14:00 (5시간)\n16:30 ~ 18:30 (2시간)\n09:00 ~ 14:00(5시간)\n사용대수\n87대\n80대\n「원묵고등학교 시설의 개방 및 이용에 관한 규정」 제11조(사용자의 의무 및 책임)의 규정을 지킬 것을 서약하고, 동 규정 제4조에 의하여 위"
         }
@@ -138,7 +138,7 @@
       "year": "2025",
       "chasu": "2",
       "label": "(2차) 2025년 05월",
-      "fetchedAt": "2026-12-13T09:29:18.688Z",
+      "fetchedAt": "2026-12-20T21:59:50.568Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b28_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=28&GS_HANGMOK_NO=5-%EB%8B%A4&GS_HANGMOK_NM=%ED%95%99%EA%B5%90%EC%8B%9C%EC%84%A4+%EA%B0%9C%EB%B0%A9%EC%97%90+%EA%B4%80%ED%95%9C+%EC%82%AC%ED%95%AD&GS_BURYU_CD=JG140&JG_BURYU_CD=JG050&JG_HANGMOK_CD=20&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=2&POP_YN=",
       "hasData": true,
       "disclosureMeta": {},
@@ -224,9 +224,9 @@
             "FILE_SEQ": "1"
           },
           "sizeBytes": 94720,
-          "localFilePath": "files\\28_2025_2_1.hwp",
+          "localFilePath": "files/28_2025_2_1.hwp",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\28_2025_2_1.txt",
+          "textFilePath": "attachments-text/28_2025_2_1.txt",
           "textLength": 401,
           "textPreview": "학교시설 일시사용 허가 신청서\n신  청  인\n성 명\n영안교회\n전 화\n주 소\n서울시 중랑구 묵1동 21\nFAX\n사용 시설명\n1층주차장 및 운동장\n사용 목적\n주차\n사용 기간\n2025. 3. 3. ~ 2026. 2. 28 (매주 일요일)\n대상별\n1층주차장\n운동장\n사용시간\n09:00 ~ 14:00 (5시간)\n16:30 ~ 18:30 (2시간)\n09:00 ~ 14:00(5시간)\n사용대수\n87대\n80대\n「원묵고등학교 시설의 개방 및 이용에 관한 규정」 제11조(사용자의 의무 및 책임)의 규정을 지킬 것을 서약하고, 동 규정 제4조에 의하여 위"
         }
@@ -238,7 +238,7 @@
       "year": "2024",
       "chasu": "2",
       "label": "(2차) 2024년 05월",
-      "fetchedAt": "2026-12-13T09:29:18.717Z",
+      "fetchedAt": "2026-12-20T21:59:50.741Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b28_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=28&GS_HANGMOK_NO=5-%EB%8B%A4&GS_HANGMOK_NM=%ED%95%99%EA%B5%90%EC%8B%9C%EC%84%A4+%EA%B0%9C%EB%B0%A9%EC%97%90+%EA%B4%80%ED%95%9C+%EC%82%AC%ED%95%AD&GS_BURYU_CD=JG140&JG_BURYU_CD=JG050&JG_HANGMOK_CD=20&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=2&POP_YN=",
       "hasData": true,
       "disclosureMeta": {},
@@ -324,9 +324,9 @@
             "FILE_SEQ": "0"
           },
           "sizeBytes": 108032,
-          "localFilePath": "files\\28_2024_2_0.hwp",
+          "localFilePath": "files/28_2024_2_0.hwp",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\28_2024_2_0.txt",
+          "textFilePath": "attachments-text/28_2024_2_0.txt",
           "textLength": 2800,
           "textPreview": "13. 원묵고등학교 시설의 개방 및 이용에 관한 규정\nII. 일반 업무 - 13. 원묵고등학교 시설의 개방 및 이용에 관한 규정\n제   정 2012.01.04.\n1차개정 2012.04.10.\n2차개정 2014.12.23.\n3차개정 2017.04.07.\n4차개정 2018.05.28.\n5차개정 2022.04.14.\n제1조(목적) 이 규정은 「서울특별시립학교시설의 개방 및 이용에 관한 조례」(이하 “조례”라 한다)와 관련하여 학교 운동장 개방시간을 정하고, 학교장에게 위임된 시설에 대한 사용료를 정함을 목적으로 한다.\n제2조(개방시간) "
         }

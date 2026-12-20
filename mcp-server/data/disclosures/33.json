@@ -11,7 +11,7 @@
     "jgHangmokCd": "61",
     "jgGubun": "1"
   },
-  "syncedAt": "2026-12-13T09:30:19.229Z",
+  "syncedAt": "2026-12-20T21:59:41.621Z",
   "availableRounds": [
     {
       "value": "20261",
@@ -38,7 +38,7 @@
       "year": "2026",
       "chasu": "1",
       "label": "(1차) 2026년 04월",
-      "fetchedAt": "2026-12-13T09:30:19.634Z",
+      "fetchedAt": "2026-12-20T21:59:54.020Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b33_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=33&GS_HANGMOK_NO=15-%EB%A7%88&GS_HANGMOK_NM=%ED%95%99%EC%83%9D%C2%B7%ED%95%99%EB%B6%80%EB%AA%A8+%EC%83%81%EB%8B%B4%EA%B3%84%ED%9A%8D+%EB%B0%8F+%EC%8B%A4%EC%8B%9C+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG160&JG_BURYU_CD=JG150&JG_HANGMOK_CD=61&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single",
       "hasData": true,
       "disclosureMeta": {},
@@ -197,9 +197,9 @@
             "FILE_SEQ": "0"
           },
           "sizeBytes": 53248,
-          "localFilePath": "files\\33_2026_1_0.hwp",
-          "textFilePath": "attachments-text\\33_2026_1_0.txt",
+          "localFilePath": "files/33_2026_1_0.hwp",
           "extractionStatus": "extracted",
+          "textFilePath": "attachments-text/33_2026_1_0.txt",
           "textLength": 1663,
           "textPreview": "학생의 성장을 돕고, 보호자와 신뢰를 쌓는\n『학교상담주간』 운영 계획\n원묵고등학교\n추진 근거\n• 초·중등교육법 시행령 제36조의5 제3항\n• 교육관련기관의 정보공개에 관한 특례법 시행령 제3조\n• 2026 서울초등교육 및 서울중등교육\n추진 목적\n• 신학기 초 학생들의 학교생활 적응을 돕고, 마음건강이 우려되는 학생을 파악하여 심리적 안정을 찾고 소속감을 가질 수 있도록 지원, 필요시 위(Wee) 클래스나 외부기관 연계\n• 학교폭력 예방 및 아동학대, 가정폭력 등 가정 내 어려움을 겪는 학생을 조기 발견하여 안정적인 학교생활 및 가정"
         },
@@ -226,9 +226,9 @@
             "FILE_SEQ": "1"
           },
           "sizeBytes": 279040,
-          "localFilePath": "files\\33_2026_1_1.hwp",
-          "textFilePath": "attachments-text\\33_2026_1_1.txt",
+          "localFilePath": "files/33_2026_1_1.hwp",
           "extractionStatus": "extracted",
+          "textFilePath": "attachments-text/33_2026_1_1.txt",
           "textLength": 10776,
           "textPreview": "2026학년도\n원묵고 위(Wee) 클래스 운영 계획\n2026. 3.\n원묵고등학교\n[ 상담복지부 ]\n1\n추진 근거\n위(Wee) 프로젝트 사업 관리‧운영에 관한 규정(교육부 훈령 제329호)\n초‧중등교육법 제19조의2(전문상담(순회)교사 배치)\n학생맞춤통합지원법 제11조(학생맞춤통합지원 등) 제1항의2\n2026년 학생성장 통합지원 사업(국가시책 특별교부금) 계획 안내\n(교육부 학생맞춤통합지원과-4138, 2025.11.3.)\n2026년 국가시책 특별교부금 사업(5-21 학폭대응) 계획 알림\n(교육부 학교폭력대책과-2897, 2025.1"
         }
@@ -240,7 +240,7 @@
       "year": "2025",
       "chasu": "1",
       "label": "(1차) 2025년 04월",
-      "fetchedAt": "2026-12-13T09:30:19.703Z",
+      "fetchedAt": "2026-12-20T21:59:54.211Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b33_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=33&GS_HANGMOK_NO=15-%EB%A7%88&GS_HANGMOK_NM=%ED%95%99%EC%83%9D%C2%B7%ED%95%99%EB%B6%80%EB%AA%A8+%EC%83%81%EB%8B%B4%EA%B3%84%ED%9A%8D+%EB%B0%8F+%EC%8B%A4%EC%8B%9C+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG160&JG_BURYU_CD=JG150&JG_HANGMOK_CD=61&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=",
       "hasData": true,
       "disclosureMeta": {},
@@ -399,9 +399,9 @@
             "FILE_SEQ": "0"
           },
           "sizeBytes": 215776,
-          "localFilePath": "files\\33_2025_1_0.pdf",
+          "localFilePath": "files/33_2025_1_0.pdf",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\33_2025_1_0.txt",
+          "textFilePath": "attachments-text/33_2025_1_0.txt",
           "textLength": 2317,
           "textPreview": "--- Page 1 ---\n학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 학생의 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 성장을 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 돕고 , , , , , , , , , , , , , , , , , , 학생의 성장을 돕고, 보호자와 보호자와 보호자와 보호자와 보호자와 보호자와 보호자와 보호자와"
         },
@@ -428,9 +428,9 @@
             "FILE_SEQ": "1"
           },
           "sizeBytes": 527764,
-          "localFilePath": "files\\33_2025_1_1.pdf",
+          "localFilePath": "files/33_2025_1_1.pdf",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\33_2025_1_1.txt",
+          "textFilePath": "attachments-text/33_2025_1_1.txt",
           "textLength": 4427,
           "textPreview": "--- Page 1 ---\n2025년도\n원묵 위(Wee) 클래스 운영 계획\n2025. 3.\n원 묵 고 등 학 교\n[ 상담복지부 ]\n\n--- Page 2 ---\n- 2 -\n1 추진 근거\n위(Wee) 프로젝트 사업 관리‧운영에 관한 규정(교육부 훈령 제329호)\n초‧중등교육법 제19조의2(전문상담(순회)교사 배치)\n학생 맞춤형 마음건강 통합지원방안(교육부 사회정서지원과, 2024.8.16.)\n2025년 국가시책 특별교부금 사업(5-23 학폭대응) 계획 알림\n(교육부 학교폭력대책과-2701, 2024.9.19.)\n2025년 학생성장 통합"
         }
@@ -442,7 +442,7 @@
       "year": "2024",
       "chasu": "1",
       "label": "(1차) 2024년 04월",
-      "fetchedAt": "2026-12-13T09:30:20.080Z",
+      "fetchedAt": "2026-12-20T21:59:54.400Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b33_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=33&GS_HANGMOK_NO=15-%EB%A7%88&GS_HANGMOK_NM=%ED%95%99%EC%83%9D%C2%B7%ED%95%99%EB%B6%80%EB%AA%A8+%EC%83%81%EB%8B%B4%EA%B3%84%ED%9A%8D+%EB%B0%8F+%EC%8B%A4%EC%8B%9C+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG160&JG_BURYU_CD=JG150&JG_HANGMOK_CD=61&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=",
       "hasData": true,
       "disclosureMeta": {},
@@ -581,9 +581,9 @@
             "FILE_SEQ": "0"
           },
           "sizeBytes": 180224,
-          "localFilePath": "files\\33_2024_1_0.hwp",
-          "textFilePath": "attachments-text\\33_2024_1_0.txt",
+          "localFilePath": "files/33_2024_1_0.hwp",
           "extractionStatus": "extracted",
+          "textFilePath": "attachments-text/33_2024_1_0.txt",
           "textLength": 3107,
           "textPreview": "학생의 성장을 돕고, 보호자와 신뢰를 쌓는\n『학교상담주간』 운영 계획\n원묵고등학교 생활안전부\n추진 근거\n○ 초·중등교육법 시행령 제36조의5 제3항\n○ 교육관련기관의 정보공개에 관한 특례법 시행령 제3조\n○ 2024학년도 위(Wee) 클래스 운영 계획\n추진 목적\n○ 신학년 학생들의 학교생활 적응 지원을 위해 학생·보호자 대상 대면·비대면 상담 실시\n○ 마음건강이 염려되는 학생을 선제적으로 파악하여 심리적 안정 지원 및 소속감 함양, 필요 시 위(Wee) 클래스 또는 외부기관 연계를 통한 지원\n○ 학교폭력 예방 및 아동학대, 가정폭력"
         },
@@ -610,9 +610,9 @@
             "FILE_SEQ": "1"
           },
           "sizeBytes": 487424,
-          "localFilePath": "files\\33_2024_1_1.hwp",
-          "textFilePath": "attachments-text\\33_2024_1_1.txt",
+          "localFilePath": "files/33_2024_1_1.hwp",
           "extractionStatus": "extracted",
+          "textFilePath": "attachments-text/33_2024_1_1.txt",
           "textLength": 4459,
           "textPreview": "2024년도\n원묵 위(Wee) 클래스 운영 계획\n2024. 3.\n원묵고등학교\n[ 생활안전교육부 ]\n1\n추진 근거\n『학교안전통합시스템 구축(Wee 프로젝트)』 국정과제 선정(2008.4)\n교육부 훈령 제329호「위(Wee) 프로젝트 사업 관리・운영에 관한 규정」\n초・중등교육법 제19조의2(전문상담(순회)교사 배치)\n학교폭력예방 및 대책에 관한 법률 제14조의1(전문상담교사 배치 및 상담실 설치)\n2024 서울교육 주요업무(정책·안전기획관-55, 2024.1.2.)\n2024 위(Wee) 프로젝트 운영 계획\n2\n추진 목적\n학교폭력, 부적"
         }

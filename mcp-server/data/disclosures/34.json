@@ -11,7 +11,7 @@
     "jgHangmokCd": "38",
     "jgGubun": "1"
   },
-  "syncedAt": "2026-12-13T09:29:13.393Z",
+  "syncedAt": "2026-12-20T21:59:41.621Z",
   "availableRounds": [
     {
       "value": "20261",
@@ -38,7 +38,7 @@
       "year": "2026",
       "chasu": "1",
       "label": "(1차) 2026년 04월",
-      "fetchedAt": "2026-12-13T09:29:18.784Z",
+      "fetchedAt": "2026-12-20T21:59:51.063Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b34_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=34&GS_HANGMOK_NO=10-%EA%B0%80&GS_HANGMOK_NM=%EB%B3%B4%EA%B1%B4%EA%B4%80%EB%A6%AC+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG170&JG_BURYU_CD=JG100&JG_HANGMOK_CD=38&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single",
       "hasData": true,
       "disclosureMeta": {},
@@ -159,9 +159,9 @@
             "FILE_SEQ": "0"
           },
           "sizeBytes": 1072809,
-          "localFilePath": "files\\34_2026_1_0.hwpx",
+          "localFilePath": "files/34_2026_1_0.hwpx",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\34_2026_1_0.txt",
+          "textFilePath": "attachments-text/34_2026_1_0.txt",
           "textLength": 37004,
           "textPreview": "2026학년도 학교보건 및 학생건강증진 계획\n2026학년도 학교보건 및 학생건강증진 계획\n2026. 3.\n원 묵 고 등 학 교\n보 건 실\n목차\n목차\nI. 보건실 운영  1\n[1] 보건실 이용절차 [2] 보건실 의약품 관리 [3] 보건일지 관리 [4] 보건교사 부재 시 대책 [5] 보건실 예산관리\n[1] 보건실 이용절차\n[2] 보건실 의약품 관리\n[3] 보건일지 관리\n[4] 보건교사 부재 시 대책\n[5] 보건실 예산관리\nII. 학생 건강검사 실시 및 건강기록부 관리  3\n[1] 학생 건강기록부 관리 [2] 신체발달상황 조사 [3] 학"
         }
@@ -173,7 +173,7 @@
       "year": "2025",
       "chasu": "1",
       "label": "(1차) 2025년 04월",
-      "fetchedAt": "2026-12-13T09:29:18.833Z",
+      "fetchedAt": "2026-12-20T21:59:51.259Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b34_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=34&GS_HANGMOK_NO=10-%EA%B0%80&GS_HANGMOK_NM=%EB%B3%B4%EA%B1%B4%EA%B4%80%EB%A6%AC+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG170&JG_BURYU_CD=JG100&JG_HANGMOK_CD=38&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=",
       "hasData": true,
       "disclosureMeta": {},
@@ -294,9 +294,9 @@
             "FILE_SEQ": "0"
           },
           "sizeBytes": 686592,
-          "localFilePath": "files\\34_2025_1_0.hwp",
+          "localFilePath": "files/34_2025_1_0.hwp",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\34_2025_1_0.txt",
+          "textFilePath": "attachments-text/34_2025_1_0.txt",
           "textLength": 37332,
           "textPreview": "2025년도\n학교 보건 및 건강증진 연간 계획\n보 건 실\n원 묵 고 등 학 교\n2025학년도 학교보건 기본방향 주요 변경사항\n※ 간단한 문구 수정사항 및 경미한 법규 개정사항은 주요 변경내용에서 생략\n구 분\n2024학년도\n2025학년도 변경내용\n비 고\n학교\n보건실\n시설·설비\n개선\n가. 기본방침\n◦ 보건실의 내부를 처치실, 안정실, 건강상담실, 보건업무실, 기타 공간으로 구분ㆍ설치하고, 보건실 옆(인접교실)에 보건교육실 설치 권장\n가. 기본방침\n◦ 보건실의 내부를 처치실, 안정실, 건강상담실, 보건업무실, 기타 공간으로  구분ㆍ설치하"
         }
@@ -308,7 +308,7 @@
       "year": "2024",
       "chasu": "1",
       "label": "(1차) 2024년 04월",
-      "fetchedAt": "2026-12-13T09:29:18.879Z",
+      "fetchedAt": "2026-12-20T21:59:51.457Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b34_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=34&GS_HANGMOK_NO=10-%EA%B0%80&GS_HANGMOK_NM=%EB%B3%B4%EA%B1%B4%EA%B4%80%EB%A6%AC+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG170&JG_BURYU_CD=JG100&JG_HANGMOK_CD=38&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=",
       "hasData": true,
       "disclosureMeta": {},
@@ -429,9 +429,9 @@
             "FILE_SEQ": "0"
           },
           "sizeBytes": 686592,
-          "localFilePath": "files\\34_2024_1_0.hwp",
+          "localFilePath": "files/34_2024_1_0.hwp",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\34_2024_1_0.txt",
+          "textFilePath": "attachments-text/34_2024_1_0.txt",
           "textLength": 33879,
           "textPreview": "2024학년도\n학교 보건 및 건강증진 연간 계획\n보 건 실\n원 묵 고 등 학 교\n「2024학년도 학교보건 기본방향」 주요 변경사항\n구분\n2023학년도\n2024학년도 변경내용\n비고\n2. 학생\n건강검사\n(나) 학생건강검진 실시기관 만족도 조사결과를\n학교 홈페이지 등에 공지(검진기관명을 제외한 만족도 결과만 공지)하여 지역사회와 학교 간 공유하고 학생검진의 내실화 도모\n(다) 교육지원청 및 단위학교에서는 건강검진 관련 민원이 발생할 경우 검진기관 방문 등을 통하여 해당 민원에 대한 설명 및 개선 요청하고 필요시 학생 및 학부모 등을 대상"
         }

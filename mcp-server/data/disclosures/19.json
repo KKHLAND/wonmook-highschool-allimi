@@ -11,7 +11,7 @@
     "jgHangmokCd": "56",
     "jgGubun": "1"
   },
-  "syncedAt": "2026-12-13T09:29:13.393Z",
+  "syncedAt": "2026-12-20T21:59:41.621Z",
   "availableRounds": [
     {
       "value": "20262",
@@ -38,7 +38,7 @@
       "year": "2026",
       "chasu": "2",
       "label": "(2차) 2026년 05월",
-      "fetchedAt": "2026-12-13T09:29:18.304Z",
+      "fetchedAt": "2026-12-20T21:59:49.126Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b19_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=19&GS_HANGMOK_NO=15-%EB%82%98&GS_HANGMOK_NM=%EB%8F%99%EC%95%84%EB%A6%AC+%ED%99%9C%EB%8F%99+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG130&JG_BURYU_CD=JG150&JG_HANGMOK_CD=56&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single",
       "hasData": true,
       "disclosureMeta": {},
@@ -201,9 +201,9 @@
             "FILE_SEQ": "3"
           },
           "sizeBytes": 13264,
-          "localFilePath": "files\\19_2026_2_3.xlsx",
+          "localFilePath": "files/19_2026_2_3.xlsx",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\19_2026_2_3.txt",
+          "textFilePath": "attachments-text/19_2026_2_3.txt",
           "textLength": 1059,
           "textPreview": "=== Sheet: 원묵고 동아리  ===\n연번 | 배정 | 대상 | 인원 | 구분\n1 | 국제문화교류반 | 1,2학년 | 13 | 상설\n2 | 스포츠탐구반 | 1,2학년 | 12 |\n3 | 자연과학탐구반(수학,과학) | 1,2학년 | 11 |\n4 | 독서토론반(독토리) | 1,2학년 | 20 |\n5 | 또래상담반(틴솔) | 1,2학년 | 13 |\n6 | 로봇반 | 1,2학년 | 19 |\n7 | 물리(델타) | 1,2학년 | 20 |\n8 | 미술반(DM) | 1,2학년 | 11 |\n9 | 방송반 | 1,2학년 | 17 |\n10 | "
         },
@@ -230,9 +230,9 @@
             "FILE_SEQ": "4"
           },
           "sizeBytes": 135680,
-          "localFilePath": "files\\19_2026_2_4.hwp",
+          "localFilePath": "files/19_2026_2_4.hwp",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\19_2026_2_4.txt",
+          "textFilePath": "attachments-text/19_2026_2_4.txt",
           "textLength": 1266,
           "textPreview": "2026 창체 동아리 운영 계획\n1. 목 표\n가. 동아리 활동을 내실화하여 학생들의 다양한 희망을 수용하고 소질과 적성을 계발한다.\n나. 풍부한 정서를 함양하고 올바른 인성을 갖추어 학교생활의 즐거움과 소속감을 갖게 한다.\n다. 취미와 특기를 계발하여 자아실현을 위한 기초를 다지고 스스로 진로를 탐색하는 능력과 태도를\n갖게 한다.\n2. 기본 방침 및 운영 내용\n가. 학생들에게 다양한 창의적 체험활동 기회 제공을 위해 학생, 교사의 희망을 받아 동아리 개설\n나. 지도의 전문성 신장을 위해 외부 강사 및 시설 활용 적극 권장\n다. 동아"
         }
@@ -244,7 +244,7 @@
       "year": "2025",
       "chasu": "2",
       "label": "(2차) 2025년 05월",
-      "fetchedAt": "2026-12-13T09:29:18.358Z",
+      "fetchedAt": "2026-12-20T21:59:49.333Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b19_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=19&GS_HANGMOK_NO=15-%EB%82%98&GS_HANGMOK_NM=%EB%8F%99%EC%95%84%EB%A6%AC+%ED%99%9C%EB%8F%99+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG130&JG_BURYU_CD=JG150&JG_HANGMOK_CD=56&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=2&POP_YN=",
       "hasData": true,
       "disclosureMeta": {},
@@ -407,9 +407,9 @@
             "FILE_SEQ": "2"
           },
           "sizeBytes": 145920,
-          "localFilePath": "files\\19_2025_2_2.hwp",
+          "localFilePath": "files/19_2025_2_2.hwp",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\19_2025_2_2.txt",
+          "textFilePath": "attachments-text/19_2025_2_2.txt",
           "textLength": 1763,
           "textPreview": "2025 창체 동아리 운영 계획\n1. 목 표\n가. 동아리활동을 내실화하여 학생들의 다양한 희망을 수용하고 소질과 적성을 계발한다.\n나. 풍부한 정서를 함양하고 올바른 인성을 갖추어 학교생활의 즐거움과 소속감을 갖게 한다.\n다. 취미와 특기를 계발하여 자아실현을 위한 기초를 다지고 스스로 진로를 탐색하는 능력과 태도를\n갖게 한다.\n2. 기본 방침 및 운영 내용\n가. 학생들에게 다양한 창의적 체험활동 기회 제공을 위해 학생, 교사의 희망을 받아 동아리 개설\n나. 지도의 전문성 신장을 위해 외부 강사 및 시설 활용 적극 권장\n다. 동아리"
         },
@@ -436,9 +436,9 @@
             "FILE_SEQ": "3"
           },
           "sizeBytes": 13828,
-          "localFilePath": "files\\19_2025_2_3.xlsx",
+          "localFilePath": "files/19_2025_2_3.xlsx",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\19_2025_2_3.txt",
+          "textFilePath": "attachments-text/19_2025_2_3.txt",
           "textLength": 3527,
           "textPreview": "=== Sheet: 2024 창체동아리 조직 ===\n2025학년도 창체 동아리 조직표(03.28) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |\n | 동아리명(*상설) | 지도교사 | 학년 | 인원 | 집합 및 활동장소 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |\n1 | *융합탐구(쎈)1,2 | 임*라 | 1,2 | 17 | 개방형 603호 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |\n2 |"
         }
@@ -450,7 +450,7 @@
       "year": "2024",
       "chasu": "2",
       "label": "(2차) 2024년 05월",
-      "fetchedAt": "2026-12-13T09:29:18.433Z",
+      "fetchedAt": "2026-12-20T21:59:49.540Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b19_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=19&GS_HANGMOK_NO=15-%EB%82%98&GS_HANGMOK_NM=%EB%8F%99%EC%95%84%EB%A6%AC+%ED%99%9C%EB%8F%99+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG130&JG_BURYU_CD=JG150&JG_HANGMOK_CD=56&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=2&POP_YN=",
       "hasData": true,
       "disclosureMeta": {},
@@ -613,9 +613,9 @@
             "FILE_SEQ": "0"
           },
           "sizeBytes": 160256,
-          "localFilePath": "files\\19_2024_2_0.hwp",
+          "localFilePath": "files/19_2024_2_0.hwp",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\19_2024_2_0.txt",
+          "textFilePath": "attachments-text/19_2024_2_0.txt",
           "textLength": 1688,
           "textPreview": "2024 창체 정규동아리 운영 계획\n1. 목 표\n가. 동아리활동을 내실화하여 학생들의 다양한 희망을 수용하고 소질과 적성을 계발한다.\n나. 풍부한 정서를 함양하고 올바른 인성을 갖추어 학교생활의 즐거움과 소속감을 갖게 한다.\n다. 취미와 특기를 계발하여 자아실현을 위한 기초를 다지고 스스로 진로를 탐색하는 능력과 태도를\n갖게 한다.\n2. 기본 방침 및 운영 내용\n가. 학생들에게 다양한 창의적 체험활동 기회 제공을 위해 학생, 교사의 희망을 받아 동아리 개설\n나. 지도의 전문성 신장을 위해 외부 강사 및 시설 활용 적극 권장\n다. 동"
         },
@@ -642,9 +642,9 @@
             "FILE_SEQ": "1"
           },
           "sizeBytes": 11521,
-          "localFilePath": "files\\19_2024_2_1.xlsx",
+          "localFilePath": "files/19_2024_2_1.xlsx",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\19_2024_2_1.txt",
+          "textFilePath": "attachments-text/19_2024_2_1.txt",
           "textLength": 2779,
           "textPreview": "=== Sheet: 시트1 ===\n2024학년도 창체 동아리 운영 현황(05.01) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |\n연번 | 부서명(*상설) | 학년 | 인원 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |\n1 | *VCY | 1,2 | 24 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |\n2 | *틴솔 | 1,2 | 16 |  |  |  |  |  |  |  |  |  |  |  |  |  |"
         }

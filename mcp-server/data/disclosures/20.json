@@ -11,7 +11,7 @@
     "jgHangmokCd": "67",
     "jgGubun": "1"
   },
-  "syncedAt": "2026-12-13T09:30:19.229Z",
+  "syncedAt": "2026-12-20T21:59:41.621Z",
   "availableRounds": [
     {
       "value": "20261",
@@ -38,7 +38,7 @@
       "year": "2026",
       "chasu": "1",
       "label": "(1차) 2026년 04월",
-      "fetchedAt": "2026-12-13T09:30:19.592Z",
+      "fetchedAt": "2026-12-20T21:59:46.044Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b20_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=20&GS_HANGMOK_NO=2-%EB%9D%BC&GS_HANGMOK_NM=%EA%B5%90%EC%9C%A1%EC%9A%B4%EC%98%81+%ED%8A%B9%EC%83%89%EC%82%AC%EC%97%85+%EA%B3%84%ED%9A%8D&GS_BURYU_CD=JG130&JG_BURYU_CD=JG020&JG_HANGMOK_CD=67&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single",
       "hasData": true,
       "disclosureMeta": {},
@@ -176,9 +176,9 @@
             "FILE_SEQ": "0"
           },
           "sizeBytes": 585485,
-          "localFilePath": "files\\20_2026_1_0.pdf",
+          "localFilePath": "files/20_2026_1_0.pdf",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\20_2026_1_0.txt",
+          "textFilePath": "attachments-text/20_2026_1_0.txt",
           "textLength": 15911,
           "textPreview": "--- Page 1 ---\nI. I. I. 원묵 특색 프로그램 원묵 특색 프로그램 원묵 특색 프로그램\n1. 창의상상 심화아카데미(인문사회)\n2. 창의상상 심화아카데미(자연과학)\n3. 학생 자율주제 진로탐구활동 ‘몽땅 프로젝트’\n4. 일상에서 실천하는 생활화된 봉사활동\n5. 학생의 흥미•진로•적성을 반영한 학생 선택 교육과정 운영\n6. 학교 자율교육과정 운영\n7. 서로 소통하는 협력적 교직원 문화 조성\n8. ‘나눔•성장 수업 문화 확산’을 위한 자율장학 지원\n9. 함께 성장하는 자발적인 교원 연구 문화 조성\n10. 자율적 학교규정 준"
         }
@@ -190,7 +190,7 @@
       "year": "2025",
       "chasu": "1",
       "label": "(1차) 2025년 04월",
-      "fetchedAt": "2026-12-13T09:30:19.669Z",
+      "fetchedAt": "2026-12-20T21:59:46.236Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b20_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=20&GS_HANGMOK_NO=2-%EB%9D%BC&GS_HANGMOK_NM=%EA%B5%90%EC%9C%A1%EC%9A%B4%EC%98%81+%ED%8A%B9%EC%83%89%EC%82%AC%EC%97%85+%EA%B3%84%ED%9A%8D&GS_BURYU_CD=JG130&JG_BURYU_CD=JG020&JG_HANGMOK_CD=67&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=",
       "hasData": true,
       "disclosureMeta": {},
@@ -328,9 +328,9 @@
             "FILE_SEQ": "1"
           },
           "sizeBytes": 627044,
-          "localFilePath": "files\\20_2025_1_1.pdf",
+          "localFilePath": "files/20_2025_1_1.pdf",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\20_2025_1_1.txt",
+          "textFilePath": "attachments-text/20_2025_1_1.txt",
           "textLength": 21614,
           "textPreview": "--- Page 1 ---\n- 1 -\nI. I. I. 원묵 특색 프로그램 원묵 특색 프로그램 원묵 특색 프로그램\n1. 창의상상 심화아카데미(인문사회)\n2. 창의상상 심화아카데미(자연과학)\n3. 학생 자율주제 진로탐구활동 ‘몽땅 프로젝트’\n4. 일상에서 실천하는 생활화된 봉사활동\n5. 학생의 흥미•진로•적성을 반영한 학생 선택 교육과정 운영\n6. 학교 자율교육과정 운영\n7. 토론이 있는 교직원 문화 조성 관리 지원\n8. ‘나눔•성장 수업 문화 확산’을 위한 자율장학 지원\n9. 함께 연구하고 성장하는 교원학습공동체 활성화\n10. 상벌점"
         }
@@ -342,7 +342,7 @@
       "year": "2024",
       "chasu": "1",
       "label": "(1차) 2024년 04월",
-      "fetchedAt": "2026-12-13T09:30:19.727Z",
+      "fetchedAt": "2026-12-20T21:59:46.434Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b20_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=20&GS_HANGMOK_NO=2-%EB%9D%BC&GS_HANGMOK_NM=%EA%B5%90%EC%9C%A1%EC%9A%B4%EC%98%81+%ED%8A%B9%EC%83%89%EC%82%AC%EC%97%85+%EA%B3%84%ED%9A%8D&GS_BURYU_CD=JG130&JG_BURYU_CD=JG020&JG_HANGMOK_CD=67&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=1&POP_YN=",
       "hasData": true,
       "disclosureMeta": {},
@@ -480,9 +480,9 @@
             "FILE_SEQ": "0"
           },
           "sizeBytes": 409072,
-          "localFilePath": "files\\20_2024_1_0.pdf",
+          "localFilePath": "files/20_2024_1_0.pdf",
           "extractionStatus": "extracted",
-          "textFilePath": "attachments-text\\20_2024_1_0.txt",
+          "textFilePath": "attachments-text/20_2024_1_0.txt",
           "textLength": 16405,
           "textPreview": "--- Page 1 ---\nSelf-confident Student\nMulti-dimensional Service\nAuthoritative Teacher\nReflective Interaction\nTop of the public Schools\nⅢ\nP A R T\nS 〮 M 〮 A 〮 R 〮 T\n원묵 특색 프로그램\nwonmook.sen.hs.kr\n2024학년도\n원묵고등학교\n학교교육계획\n모두가 행복한 학교, 함께 성장하는 학교\n\n--- Page 2 ---\n43 원묵고등학교 42 모두가 행복한 학교, 함께 성장하는 학교\n2024 학교교육계획"
         }
