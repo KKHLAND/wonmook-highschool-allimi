@@ -11,7 +11,7 @@
     "jgHangmokCd": "58",
     "jgGubun": "1"
   },
-  "syncedAt": "2026-12-20T21:59:41.621Z",
+  "syncedAt": "2026-12-27T22:42:18.191Z",
   "availableRounds": [
     {
       "value": "20262",
@@ -38,7 +38,7 @@
       "year": "2026",
       "chasu": "2",
       "label": "(2차) 2026년 05월",
-      "fetchedAt": "2026-12-20T21:59:53.704Z",
+      "fetchedAt": "2026-12-27T22:42:30.890Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b38_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=38&GS_HANGMOK_NO=15-%EB%8B%A4&GS_HANGMOK_NM=%ED%95%99%EA%B5%90%EB%8F%84%EC%84%9C%EA%B4%80+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG180&JG_BURYU_CD=JG150&JG_HANGMOK_CD=58&JG_GUBUN=1&JG_YEAR=2026&JG_YEAR2=2026&CHOSEN_JG_YEAR=2026&PRE_JG_YEAR=2026&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single",
       "hasData": true,
       "disclosureMeta": {},
@@ -286,7 +286,7 @@
       "year": "2025",
       "chasu": "2",
       "label": "(2차) 2025년 05월",
-      "fetchedAt": "2026-12-20T21:59:53.904Z",
+      "fetchedAt": "2026-12-27T22:42:31.088Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b38_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=38&GS_HANGMOK_NO=15-%EB%8B%A4&GS_HANGMOK_NM=%ED%95%99%EA%B5%90%EB%8F%84%EC%84%9C%EA%B4%80+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG180&JG_BURYU_CD=JG150&JG_HANGMOK_CD=58&JG_GUBUN=1&JG_YEAR=2025&JG_YEAR2=2025&CHOSEN_JG_YEAR=2025&PRE_JG_YEAR=2025&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=2&POP_YN=",
       "hasData": true,
       "disclosureMeta": {},
@@ -534,7 +534,7 @@
       "year": "2024",
       "chasu": "2",
       "label": "(2차) 2024년 05월",
-      "fetchedAt": "2026-12-20T21:59:54.092Z",
+      "fetchedAt": "2026-12-27T22:42:31.288Z",
       "sourceUrl": "https://www.schoolinfo.go.kr/ei/pp/Pneipp_b38_s0p.do?SHL_IDF_CD=c764ee83-d85c-4315-ac07-fd28c83d2463&HG_NM=%EC%9B%90%EB%AC%B5%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90&GS_HANGMOK_CD=38&GS_HANGMOK_NO=15-%EB%8B%A4&GS_HANGMOK_NM=%ED%95%99%EA%B5%90%EB%8F%84%EC%84%9C%EA%B4%80+%ED%98%84%ED%99%A9&GS_BURYU_CD=JG180&JG_BURYU_CD=JG150&JG_HANGMOK_CD=58&JG_GUBUN=1&JG_YEAR=2024&JG_YEAR2=2024&CHOSEN_JG_YEAR=2024&PRE_JG_YEAR=2024&GS_TYPE=Y&SORT=BR&LOAD_TYPE=single&JG_CHASU=2&POP_YN=",
       "hasData": true,
       "disclosureMeta": {},
