@@ -50,7 +50,7 @@ export function HeroBanner({
   const studentNum = studentMatch ? studentMatch[1] : '638';
 
   return (
-    <>
+    <div className="landing">
       <section className="hero" aria-label="원묵고등학교 학교알리미 MCP 소개">
         <div className="hero-slides">
           {SLIDES.map((s, idx) => (
@@ -189,6 +189,6 @@ export function HeroBanner({
           </span>
         </div>
       </div>
-    </>
+    </div>
   );
 }
