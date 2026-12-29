@@ -283,7 +283,18 @@ button, input, select, textarea { font-family: inherit; }
 .btn-sm { padding: 0.46rem 0.85rem; font-size: 0.8rem; }
 
 /* ---------- Hero Banner ---------- */
+/* First screen: top bar + hero + marquee fill the viewport; grows if content is taller */
+.landing {
+  --topbar-h: 69px;
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - var(--topbar-h));
+  min-height: calc(100svh - var(--topbar-h));
+}
 .hero {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
   position: relative;
   color: var(--band-ink);
   background: var(--band);
@@ -314,9 +325,15 @@ button, input, select, textarea { font-family: inherit; }
     linear-gradient(90deg, rgba(6, 24, 18, 0.5) 0%, rgba(6, 24, 18, 0.16) 58%, rgba(6, 24, 18, 0.06) 100%);
 }
 .hero-inner {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
   padding-block: clamp(42px, 6vw, 76px) clamp(28px, 4vw, 44px);
 }
 .hero-eyebrow {
+  margin-top: auto;
   color: var(--band-gold);
   display: inline-flex;
   align-items: center;
@@ -365,6 +382,7 @@ button, input, select, textarea { font-family: inherit; }
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  width: 100%;
   margin-top: 1.45rem;
   max-width: 720px;
   background: rgba(255, 255, 255, 0.97);
@@ -404,7 +422,7 @@ button, input, select, textarea { font-family: inherit; }
   display: flex;
   flex-wrap: wrap;
   gap: 0.45rem;
-  margin-top: 0.85rem;
+  margin-block: 0.85rem 2rem;
 }
 .hero-chip {
   border: 1px solid rgba(255, 255, 255, 0.22);
@@ -425,7 +443,8 @@ button, input, select, textarea { font-family: inherit; }
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr)) auto;
   gap: 0.75rem 1.25rem;
-  margin-top: 2rem;
+  width: 100%;
+  margin-top: auto;
   padding-top: 1.2rem;
   border-top: 1px solid rgba(255, 255, 255, 0.18);
   align-items: end;
@@ -929,6 +948,7 @@ mark.hl {
   .hero-dots { grid-column: 1 / -1; align-items: flex-start; }
 }
 @media (max-width: 720px) {
+  .landing { --topbar-h: 165px; }
   .topbar-inner { flex-wrap: wrap; padding-block: 0.6rem; }
   .nav-tabs { order: 3; width: 100%; margin-left: 0; padding-bottom: 0.25rem; }
   .topbar-right { margin-left: auto; }
